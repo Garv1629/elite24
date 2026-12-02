@@ -20,12 +20,29 @@ export const SelectedProjects: React.FC<SelectedProjectsProps> = ({
 
   const filteredProjects = PROJECTS_DATA.filter((p) => {
     if (filter === 'all') return true;
-    if (filter === 'apartments') return p.typology.includes('2') || p.typology.includes('3');
-    if (filter === 'villas') return p.typology.includes('4') || p.typology.includes('Sky') || p.typology.includes('Villa');
+    if (filter === 'apartments') return p.typology.includes('1 BHK') || p.typology.includes('Residential');
+    if (filter === 'villas') return p.typology.includes('Office') || p.typology.includes('3 BHK') || p.typology.includes('Commercial');
     return true;
   });
 
-  const currentProject = PROJECTS_DATA.find((p) => p.id === selectedProjectId) || PROJECTS_DATA[0];
+  const handleFilterChange = (nextFilter: string) => {
+    setFilter(nextFilter);
+    setActiveRoomIndex(0);
+    const nextFiltered = PROJECTS_DATA.filter((p) => {
+      if (nextFilter === 'all') return true;
+      if (nextFilter === 'apartments') return p.typology.includes('1 BHK') || p.typology.includes('Residential');
+      if (nextFilter === 'villas') return p.typology.includes('Office') || p.typology.includes('3 BHK') || p.typology.includes('Commercial');
+      return true;
+    });
+    if (nextFiltered.length > 0 && !nextFiltered.some((p) => p.id === selectedProjectId)) {
+      setSelectedProjectId(nextFiltered[0].id);
+    }
+  };
+
+  const currentProject =
+    filteredProjects.find((p) => p.id === selectedProjectId) ||
+    filteredProjects[0] ||
+    PROJECTS_DATA[0];
   const currentRoom = (currentProject?.rooms && currentProject.rooms[activeRoomIndex]) ||
     (currentProject?.rooms && currentProject.rooms[0]) || {
     name: currentProject?.title || 'Residence',
@@ -47,46 +64,46 @@ export const SelectedProjects: React.FC<SelectedProjectsProps> = ({
               </span>
               <span className="text-[#111111]/25">|</span>
               <span className="text-[10px] uppercase tracking-[0.2em] text-[#E09290] font-mono">
-                ANDHERI WEST & MUMBAI 2025–2027
+                GAUR CITY 2 & NOIDA EXTENSION
               </span>
             </div>
             <h2 className="font-serif text-4xl sm:text-6xl lg:text-7xl text-[#111111] font-normal leading-[1.03]">
               Residences shaped <br />
-              <span className="italic font-serif text-[#111111]/50">by verified pedigree.</span>
+              <span className="italic font-serif text-[#111111]/50">for your budget.</span>
             </h2>
             <p className="text-base sm:text-lg text-[#111111]/80 font-light font-sans">
-              A curated collection of verified residential flats and studio apartments across Andheri West, Lokhandwala, Azad Nagar & Versova.
+              A curated collection of Residential Flat Rentals, 1 BHK Flat Rentals, and Office Spaces across 14th Avenue, Gaur City 2 and the Noida Extension region.
             </p>
           </div>
 
           {/* Segmented Filter Buttons */}
           <div className="flex items-center gap-1 p-1 bg-[#FAF8EE] border border-[#111111]/15 self-start md:self-end shadow-sm rounded-full">
             <button
-              onClick={() => setFilter('all')}
+              onClick={() => handleFilterChange('all')}
               className={`px-5 py-2 text-xs uppercase tracking-wider transition-all font-sans rounded-full ${filter === 'all'
                 ? 'bg-[#111111] text-[#F2EED8] font-semibold shadow-sm'
                 : 'text-[#111111]/70 hover:text-[#111111]'
                 }`}
             >
-              All Projects
+              All Listings
             </button>
             <button
-              onClick={() => setFilter('apartments')}
+              onClick={() => handleFilterChange('apartments')}
               className={`px-5 py-2 text-xs uppercase tracking-wider transition-all font-sans rounded-full ${filter === 'apartments'
                 ? 'bg-[#111111] text-[#F2EED8] font-semibold shadow-sm'
                 : 'text-[#111111]/70 hover:text-[#111111]'
                 }`}
             >
-              2 & 3 BHK Homes
+              1 BHK & Flats
             </button>
             <button
-              onClick={() => setFilter('villas')}
+              onClick={() => handleFilterChange('villas')}
               className={`px-5 py-2 text-xs uppercase tracking-wider transition-all font-sans rounded-full ${filter === 'villas'
                 ? 'bg-[#111111] text-[#F2EED8] font-semibold shadow-sm'
                 : 'text-[#111111]/70 hover:text-[#111111]'
                 }`}
             >
-              4 BHK & Sky Mansions
+              Office & Family Spaces
             </button>
           </div>
         </div>
@@ -139,7 +156,7 @@ export const SelectedProjects: React.FC<SelectedProjectsProps> = ({
             <div className="p-6 bg-[#FAF8EE] border border-[#111111]/10 space-y-4">
               <div className="flex items-center justify-between">
                 <span className="text-[10px] uppercase tracking-[0.25em] text-[#E09290] font-bold font-mono">
-                  MahaRERA & Project Status
+                  Location & Availability
                 </span>
                 <span className="text-xs font-mono text-[#111111]/60">{currentProject.year}</span>
               </div>
@@ -292,4 +309,3 @@ export const SelectedProjects: React.FC<SelectedProjectsProps> = ({
     </section>
   );
 };
-

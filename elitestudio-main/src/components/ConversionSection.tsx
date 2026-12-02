@@ -19,7 +19,7 @@ export const ConversionSection: React.FC<ConversionSectionProps> = ({ onOpenCons
           sizes="(max-width: 768px) 100vw, 1200px"
           loading="lazy"
           decoding="async"
-          alt="Al-Barkat Estate Agents residential properties in Mumbai"
+          alt="Bhardwaj Properties residential and office spaces in Gaur City 2, Ghaziabad"
           className="w-full h-full object-cover scale-105"
         />
         <div className="absolute inset-0 bg-grain opacity-40" />
@@ -42,7 +42,7 @@ export const ConversionSection: React.FC<ConversionSectionProps> = ({ onOpenCons
 
         {/* Supporting Copy */}
         <p className="text-base sm:text-xl md:text-2xl text-[#111111]/80 font-light max-w-2xl mx-auto leading-relaxed font-sans">
-          Tell us your preferred Mumbai location, budget, and configuration. Visit our office at Apna Bazar Rd, Dhake Colony in Andheri West or connect directly with Mr. Mohammed Saud and the Al-Barkat team.
+          Share your preferred configuration, budget, and move-in timeline. Connect with Bhardwaj Properties at 14th Avenue, Gaur City 2, Ghaziabad – 201009 (Noida Extension region) — Open 24 hours.
         </p>
 
         {/* Primary and Secondary CTA buttons */}
@@ -60,9 +60,9 @@ export const ConversionSection: React.FC<ConversionSectionProps> = ({ onOpenCons
           <Button
             variant="glass"
             size="lg"
-            href={getWhatsAppUrl("Hello Al-Barkat team, I would like to schedule an advisory consultation for properties in Andheri West, Mumbai.")}
+            href={getWhatsAppUrl("Hello Bhardwaj Properties team, I would like property search assistance in Gaur City 2, Noida Extension.")}
             target="_blank"
-            className="w-full sm:w-auto"
+            className="w-full sm:w-auto text-[#111111] border-[#111111]/20 bg-[#FAF8EE]/75"
             icon={<MessageCircle className="w-4 h-4 text-[#E09290]" />}
             iconPosition="left"
           >
@@ -74,11 +74,11 @@ export const ConversionSection: React.FC<ConversionSectionProps> = ({ onOpenCons
         <div className="pt-12 border-t border-[#111111]/15 grid grid-cols-1 sm:grid-cols-3 gap-6 text-xs text-[#111111]/70 font-sans">
           <div className="space-y-1 text-center sm:text-left">
             <p className="text-[#111111] uppercase tracking-wider font-semibold font-mono">Office Location</p>
-            <p>Apna Bazar Rd, Dhake Colony, Andheri West, Mumbai 400053</p>
+            <p>14th Avenue, Gaur City 2, Ghaziabad, Uttar Pradesh – 201009, India</p>
           </div>
           <div className="space-y-1 text-center">
-            <p className="text-[#111111] uppercase tracking-wider font-semibold font-mono">Visiting Hours</p>
-            <p>Mon – Sun: 10:00 AM – 7:30 PM</p>
+            <p className="text-[#111111] uppercase tracking-wider font-semibold font-mono">Operating Hours</p>
+            <p>Open 24 hours</p>
           </div>
           <div className="space-y-1 text-center sm:text-right">
             <p className="text-[#111111] uppercase tracking-wider font-semibold font-mono">Direct Telephone</p>
@@ -91,4 +91,3 @@ export const ConversionSection: React.FC<ConversionSectionProps> = ({ onOpenCons
     </section>
   );
 };
-

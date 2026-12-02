@@ -1,122 +1,214 @@
-import React, { useEffect, useState } from 'react';
-import { motion, useMotionValue, useSpring } from 'motion/react';
-import { safeAddMediaQueryListener } from '../utils/lifecycleFixes';
+import React, { useEffect, useRef, useState } from 'react';
+
+const INTERACTIVE_SELECTOR = 'button, a, input, select, textarea, [role="button"], [data-cursor]';
+const CURSOR_SRC = '/cursor.png';
 
 export const CustomCursor: React.FC = () => {
-  const [isVisible, setIsVisible] = useState(false);
-  const [isHovered, setIsHovered] = useState(false);
-  const [hoverText, setHoverText] = useState('');
-  const [isTouch, setIsTouch] = useState(false);
-
-  const mouseX = useMotionValue(-100);
-  const mouseY = useMotionValue(-100);
-
-  const springConfig = { damping: 25, stiffness: 350, mass: 0.5 };
-  const cursorX = useSpring(mouseX, springConfig);
-  const cursorY = useSpring(mouseY, springConfig);
+  const cursorRef = useRef<HTMLDivElement>(null);
+  const imgRef = useRef<HTMLImageElement>(null);
+  const [imageReady, setImageReady] = useState(false);
 
   useEffect(() => {
-    if (typeof window === 'undefined') return;
+    const img = imgRef.current;
+    if (img && img.complete && img.naturalWidth > 0) {
+      setImageReady(true);
+    }
+  }, []);
 
-    // Detect touch-only / coarse pointer devices
-    const mql = window.matchMedia('(pointer: coarse)');
-    const updateCoarse = () => {
-      if (mql.matches) {
-        setIsTouch(true);
-        setIsVisible(false);
-      }
-    };
-    updateCoarse();
-    const removeMqlListener = safeAddMediaQueryListener(mql, updateCoarse);
+  useEffect(() => {
+    if (typeof window === 'undefined' || !imageReady) return;
 
-    // Disable cursor whenever a touch event is detected (hybrid laptops, mobile, tablets)
-    const handleTouchStart = () => {
-      setIsTouch(true);
-      setIsVisible(false);
-    };
+    const root = document.documentElement;
+    const el = cursorRef.current;
+    if (!el) return;
 
-    let hasShown = false;
-    const handleMouseMove = (e: MouseEvent) => {
-      if (isTouch) {
-        setIsTouch(false);
-      }
-      mouseX.set(e.clientX);
-      mouseY.set(e.clientY);
-      if (!hasShown) {
-        hasShown = true;
-        setIsVisible(true);
-      }
+    root.classList.add('custom-cursor-active');
+
+    let targetX = -200;
+    let targetY = -200;
+    let currentX = -200;
+    let currentY = -200;
+    let rafId: number | null = null;
+    let touchHideTimer: ReturnType<typeof setTimeout> | null = null;
+    let isTouchInput = false;
+    let isVisible = false;
+
+    const scheduleFrame = () => {
+      if (rafId !== null) return;
+      rafId = window.requestAnimationFrame(renderFrame);
     };
 
-    const handleMouseLeave = () => setIsVisible(false);
-    const handleWindowBlur = () => setIsVisible(false);
+    const renderFrame = () => {
+      rafId = null;
 
-    const handleElementHover = (e: MouseEvent) => {
-      try {
-        const target = e.target as HTMLElement | null;
-        const interactiveEl = target?.closest('[data-cursor]');
-        const clickableEl = target?.closest('button, a, input, select, textarea, [role="button"]');
-
-        if (interactiveEl) {
-          setIsHovered(true);
-          setHoverText(interactiveEl.getAttribute('data-cursor') || 'VIEW');
-        } else if (clickableEl) {
-          setIsHovered(true);
-          setHoverText('');
+      if (isTouchInput) {
+        currentX = targetX;
+        currentY = targetY;
+      } else {
+        const dx = targetX - currentX;
+        const dy = targetY - currentY;
+        if (Math.abs(dx) < 0.25 && Math.abs(dy) < 0.25) {
+          currentX = targetX;
+          currentY = targetY;
         } else {
-          setIsHovered(false);
-          setHoverText('');
+          currentX += dx * 0.45;
+          currentY += dy * 0.45;
+          scheduleFrame();
         }
-      } catch {
-        // Guard against detached DOM nodes
+      }
+
+      const offsetX = isTouchInput ? -22 : 2;
+      const offsetY = isTouchInput ? -38 : 2;
+      el.style.transform = `translate3d(${currentX + offsetX}px, ${currentY + offsetY}px, 0)`;
+    };
+
+    const showCursor = (x: number, y: number, touchMode: boolean) => {
+      isTouchInput = touchMode;
+      targetX = x;
+      targetY = y;
+
+      if (!isVisible) {
+        currentX = x;
+        currentY = y;
+        isVisible = true;
+        el.setAttribute('data-visible', 'true');
+      }
+
+      scheduleFrame();
+    };
+
+    const hideCursor = () => {
+      isVisible = false;
+      el.setAttribute('data-visible', 'false');
+      el.removeAttribute('data-hovered');
+      el.removeAttribute('data-pressed');
+    };
+
+    const clearTouchTimer = () => {
+      if (touchHideTimer !== null) {
+        clearTimeout(touchHideTimer);
+        touchHideTimer = null;
       }
     };
 
+    const scheduleTouchHide = () => {
+      clearTouchTimer();
+      touchHideTimer = setTimeout(() => {
+        if (isTouchInput) {
+          hideCursor();
+        }
+      }, 850);
+    };
+
+    const updateHoverState = (target: EventTarget | null) => {
+      if (isTouchInput) {
+        el.removeAttribute('data-hovered');
+        return;
+      }
+      const node = target as Element | null;
+      if (node && typeof node.closest === 'function' && node.closest(INTERACTIVE_SELECTOR)) {
+        el.setAttribute('data-hovered', 'true');
+      } else {
+        el.removeAttribute('data-hovered');
+      }
+    };
+
+    const handlePointerMove = (e: PointerEvent) => {
+      const touchMode = e.pointerType === 'touch';
+      if (touchMode) {
+        clearTouchTimer();
+      }
+      showCursor(e.clientX, e.clientY, touchMode);
+      updateHoverState(e.target);
+    };
+
+    const handlePointerDown = (e: PointerEvent) => {
+      const touchMode = e.pointerType === 'touch';
+      clearTouchTimer();
+      showCursor(e.clientX, e.clientY, touchMode);
+      el.setAttribute('data-pressed', 'true');
+      updateHoverState(e.target);
+    };
+
+    const handlePointerUp = (e: PointerEvent) => {
+      el.removeAttribute('data-pressed');
+      if (e.pointerType === 'touch') {
+        scheduleTouchHide();
+      }
+    };
+
+    const handleTouchStart = (e: TouchEvent) => {
+      const touch = e.touches[0];
+      if (!touch) return;
+      clearTouchTimer();
+      showCursor(touch.clientX, touch.clientY, true);
+      el.setAttribute('data-pressed', 'true');
+    };
+
+    const handleTouchMove = (e: TouchEvent) => {
+      const touch = e.touches[0];
+      if (!touch) return;
+      clearTouchTimer();
+      showCursor(touch.clientX, touch.clientY, true);
+    };
+
+    const handleTouchEnd = () => {
+      el.removeAttribute('data-pressed');
+      scheduleTouchHide();
+    };
+
+    const handleMouseLeave = () => hideCursor();
+    const handleWindowBlur = () => hideCursor();
+    const handleVisibilityChange = () => {
+      if (document.hidden) hideCursor();
+    };
+
+    window.addEventListener('pointermove', handlePointerMove, { passive: true });
+    window.addEventListener('pointerdown', handlePointerDown, { passive: true });
+    window.addEventListener('pointerup', handlePointerUp, { passive: true });
+    window.addEventListener('pointercancel', handleTouchEnd, { passive: true });
     window.addEventListener('touchstart', handleTouchStart, { passive: true });
-    window.addEventListener('mousemove', handleMouseMove, { passive: true });
+    window.addEventListener('touchmove', handleTouchMove, { passive: true });
+    window.addEventListener('touchend', handleTouchEnd, { passive: true });
+    window.addEventListener('touchcancel', handleTouchEnd, { passive: true });
     document.addEventListener('mouseleave', handleMouseLeave);
     window.addEventListener('blur', handleWindowBlur);
-    window.addEventListener('mouseover', handleElementHover, { passive: true });
+    document.addEventListener('visibilitychange', handleVisibilityChange);
 
     return () => {
-      removeMqlListener();
+      root.classList.remove('custom-cursor-active');
+      if (rafId !== null) window.cancelAnimationFrame(rafId);
+      clearTouchTimer();
+      window.removeEventListener('pointermove', handlePointerMove);
+      window.removeEventListener('pointerdown', handlePointerDown);
+      window.removeEventListener('pointerup', handlePointerUp);
+      window.removeEventListener('pointercancel', handleTouchEnd);
       window.removeEventListener('touchstart', handleTouchStart);
-      window.removeEventListener('mousemove', handleMouseMove);
+      window.removeEventListener('touchmove', handleTouchMove);
+      window.removeEventListener('touchend', handleTouchEnd);
+      window.removeEventListener('touchcancel', handleTouchEnd);
       document.removeEventListener('mouseleave', handleMouseLeave);
       window.removeEventListener('blur', handleWindowBlur);
-      window.removeEventListener('mouseover', handleElementHover);
+      document.removeEventListener('visibilitychange', handleVisibilityChange);
     };
-  }, [mouseX, mouseY, isTouch]);
-
-  if (!isVisible || isTouch) return null;
+  }, [imageReady]);
 
   return (
-    <motion.div
-      className="fixed top-0 left-0 pointer-events-none z-[9998] flex items-center justify-center -translate-x-1/2 -translate-y-1/2"
-      style={{
-        x: cursorX,
-        y: cursorY,
-      }}
+    <div
+      ref={cursorRef}
+      aria-hidden="true"
+      className="png-custom-cursor"
     >
-      <motion.div
-        animate={{
-          scale: isHovered ? (hoverText ? 3.2 : 1.8) : 1,
-          backgroundColor: isHovered ? (hoverText ? 'rgba(224, 146, 144, 0.95)' : 'rgba(242, 238, 216, 0.4)') : 'rgba(224, 146, 144, 0.45)',
-          borderColor: isHovered ? '#111111' : 'rgba(17, 17, 17, 0.3)',
-        }}
-        transition={{ duration: 0.2, ease: 'easeOut' }}
-        className="w-7 h-7 rounded-full border flex items-center justify-center backdrop-blur-[1px]"
-      >
-        {hoverText && (
-          <motion.span
-            initial={{ opacity: 0, scale: 0.5 }}
-            animate={{ opacity: 1, scale: 1 }}
-            className="text-[4px] font-sans font-bold tracking-widest text-[#111111] uppercase"
-          >
-            {hoverText}
-          </motion.span>
-        )}
-      </motion.div>
-    </motion.div>
+      <img
+        ref={imgRef}
+        src={CURSOR_SRC}
+        alt=""
+        draggable={false}
+        decoding="async"
+        onLoad={() => setImageReady(true)}
+        onError={() => setImageReady(false)}
+        className="png-custom-cursor__img"
+      />
+    </div>
   );
 };

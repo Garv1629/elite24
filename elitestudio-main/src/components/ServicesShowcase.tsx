@@ -16,8 +16,8 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
   const turnkey = SERVICES_DATA[0];
   const kitchen = SERVICES_DATA[1];
   const furniture = SERVICES_DATA[2];
-  const decor = SERVICES_DATA[3];
-  const wardrobes = SERVICES_DATA[4];
+  const wardrobes = SERVICES_DATA[3];
+  const decor = SERVICES_DATA[4];
 
   return (
     <section id="services" className="bg-[#FAF8EE] text-[#111111] border-t border-[#111111]/15">
@@ -28,11 +28,11 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
             <div className="flex items-center gap-3">
               <span className="w-2 h-2 rounded-full bg-[#E09290]" />
               <span className="text-xs uppercase tracking-[0.25em] text-[#111111]/70 font-semibold font-sans">
-                CHAPTER 03 // FIVE ADVISORY DISCIPLINES
+                CHAPTER 03 // FIVE CORE SERVICES
               </span>
               <span className="text-[#111111]/25">|</span>
               <span className="text-[10px] uppercase tracking-[0.2em] text-[#E09290] font-mono">
-                REAL ESTATE ADVISORY & FLAT FINDING
+                REAL ESTATE CONSULTANT · OPEN 24 HOURS
               </span>
             </div>
             <h2 className="font-serif text-4xl sm:text-6xl lg:text-7xl text-[#111111] font-normal leading-[1.03]">
@@ -40,7 +40,7 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
               <span className="italic font-serif text-[#111111]/50">disciplines.</span>
             </h2>
             <p className="text-base sm:text-lg text-[#111111]/80 font-light leading-relaxed font-sans">
-              Every property hunt requires dedicated care and attention. Explore our 5 core advisory disciplines, each delivered with courteous guidance, honest landlord negotiations, and complete transparency.
+              From Residential Flat Rentals and 1 BHK Flat Rentals to Budget-Based Property Assistance and Office Space Assistance in Gaur City 2 and Noida Extension.
             </p>
           </div>
 
@@ -59,7 +59,7 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                   : 'bg-[#FAF8EE] text-[#111111]/60 hover:text-[#111111] border-[#111111]/15'
                   }`}
               >
-                0{idx + 1} · {srv.title.split(' ')[0]}
+                0{idx + 1} · {srv.title.startsWith('1 BHK') ? '1 BHK' : srv.title.split(' ')[0]}
               </button>
             ))}
           </div>
@@ -68,15 +68,15 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
 
       {/* 5 Unique Architectural Compositions */}
       <div className="divide-y divide-[#111111]/15">
-        {/* Chapter 01: Turnkey Interior Solutions — Cream Canvas with Dusty Rose Accent */}
+        {/* Chapter 01: Residential Flat Rentals */}
         <div id="service-chapter-0" className="py-24 lg:py-32 px-6 lg:px-12 bg-[#FAF8EE]">
           <div className="max-w-7xl mx-auto space-y-10">
             <div className="flex items-center justify-between border-b border-[#111111]/10 pb-4">
               <span className="font-mono text-xs text-[#E09290] font-bold tracking-[0.25em] uppercase">
-                Chapter 01 · Zero-Brokerage Advisory
+                Chapter 01 · Residential Flat Rentals
               </span>
               <span className="text-xs text-[#111111]/60 uppercase tracking-widest font-mono">
-                Direct Developer Allotment
+                14th Avenue · Gaur City 2
               </span>
             </div>
 
@@ -93,7 +93,7 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/70 via-transparent to-transparent" />
                 <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider uppercase px-4 py-2 bg-[#111111]/70 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
-                  Primary Developer Inventories · West & East Pune
+                  Gaur City 2 · Noida Extension Region
                 </div>
               </div>
 
@@ -128,7 +128,7 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                     data-cursor="DISCUSS"
                     icon={<ArrowUpRight className="w-3.5 h-3.5" />}
                   >
-                    Discuss Primary Properties
+                    Inquire About Flat Rentals
                   </Button>
                 </div>
               </div>
@@ -136,15 +136,15 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
           </div>
         </div>
 
-        {/* Chapter 02: MahaRERA Due Diligence — Dusty Rose Cinematic Scene */}
+        {/* Chapter 02: 1 BHK Flat Rentals */}
         <div id="service-chapter-1" className="py-24 lg:py-32 px-6 lg:px-12 bg-[#E09290] text-[#111111]">
           <div className="max-w-7xl mx-auto space-y-10">
             <div className="flex items-center justify-between border-b border-[#111111]/15 pb-4">
               <span className="font-mono text-xs text-[#111111] font-bold tracking-[0.25em] uppercase">
-                Chapter 02 · MahaRERA Due Diligence
+                Chapter 02 · 1 BHK Flat Rentals
               </span>
               <span className="text-xs text-[#111111]/75 uppercase tracking-widest font-mono font-semibold">
-                Statutory Reg: A52100003268
+                Ghaziabad, UP – 201009
               </span>
             </div>
 
@@ -177,7 +177,7 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                     data-cursor="DISCUSS"
                     icon={<ArrowUpRight className="w-3.5 h-3.5" />}
                   >
-                    Request Legal & RERA Audit
+                    Find 1 BHK Flat Rentals
                   </Button>
                 </div>
               </div>
@@ -194,22 +194,22 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/70 via-transparent to-transparent" />
                 <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider uppercase px-4 py-2 bg-[#111111]/70 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
-                  MahaRERA Audited · 70% Escrow & Title Verification
+                  14th Avenue · Ready-to-Move 1 BHK Options
                 </div>
               </div>
             </div>
           </div>
         </div>
 
-        {/* Chapter 03: Custom Wooden Furniture — Cream Quiet Luxury */}
+        {/* Chapter 03: Property Search Assistance */}
         <div id="service-chapter-2" className="py-24 lg:py-32 px-6 lg:px-12 bg-[#FAF8EE]">
           <div className="max-w-7xl mx-auto space-y-10">
             <div className="flex items-center justify-between border-b border-[#111111]/10 pb-4">
               <span className="font-mono text-xs text-[#E09290] font-bold tracking-[0.25em] uppercase">
-                Chapter 03 · Assisted Site Visits
+                Chapter 03 · Property Search Assistance
               </span>
               <span className="text-xs text-[#111111]/60 uppercase tracking-widest font-mono">
-                Bavdhan · Baner · Balewadi · Hinjawadi
+                Gaur City 2 · Noida Extension Region
               </span>
             </div>
 
@@ -226,7 +226,7 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/70 via-transparent to-transparent" />
                 <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider uppercase px-4 py-2 bg-[#111111]/70 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
-                  Chaperoned Developer Tours · Usable Carpet Verification
+                  Guided Property Tours · Open 24 Hours
                 </div>
               </div>
 
@@ -258,7 +258,7 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                     data-cursor="DISCUSS"
                     icon={<ArrowUpRight className="w-3.5 h-3.5" />}
                   >
-                    Schedule Assisted Site Visit
+                    Start Property Search
                   </Button>
                 </div>
               </div>
@@ -266,15 +266,15 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
           </div>
         </div>
 
-        {/* Chapter 04: Wardrobes -> Home Loan & Registration — Cream Scene with Rose Accents */}
+        {/* Chapter 04: Budget-Based Property Assistance */}
         <div id="service-chapter-3" className="py-24 lg:py-32 px-6 lg:px-12 bg-[#F2EED8]">
           <div className="max-w-7xl mx-auto space-y-10">
             <div className="flex items-center justify-between border-b border-[#111111]/15 pb-4">
               <span className="font-mono text-xs text-[#E09290] font-bold tracking-[0.25em] uppercase">
-                Chapter 04 · Loan & Registration Support
+                Chapter 04 · Budget-Based Property Assistance
               </span>
               <span className="text-xs text-[#111111]/60 uppercase tracking-widest font-mono">
-                SBI · HDFC · ICICI · Axis Bank Liaison
+                14th Avenue · Gaur City 2 · Noida Extension
               </span>
             </div>
 
@@ -310,7 +310,7 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                     data-cursor="DISCUSS"
                     icon={<ArrowUpRight className="w-3.5 h-3.5" />}
                   >
-                    Consult on Loan & Registration
+                    Share Your Target Budget
                   </Button>
                 </div>
               </div>
@@ -327,22 +327,22 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/70 via-transparent to-transparent" />
                 <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider uppercase px-4 py-2 bg-[#111111]/70 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
-                  Sanction to Sub-Registrar Sale Deed Registration
+                  Value-Aligned Properties · Transparent Terms
                 </div>
               </div>
             </div>
           </div>
         </div>
 
-        {/* Chapter 05: Home Décor -> Micro-Market Research — Editorial Split */}
+        {/* Chapter 05: Office Space Assistance */}
         <div id="service-chapter-4" className="py-24 lg:py-32 px-6 lg:px-12 bg-[#FAF8EE]">
           <div className="max-w-7xl mx-auto space-y-10">
             <div className="flex items-center justify-between border-b border-[#111111]/10 pb-4">
               <span className="font-mono text-xs text-[#E09290] font-bold tracking-[0.25em] uppercase">
-                Chapter 05 · Capital Intelligence
+                Chapter 05 · Office Space Assistance
               </span>
               <span className="text-xs text-[#111111]/60 uppercase tracking-widest font-mono">
-                Pune Metro Line 3 · Ring Road · Arterial Infrastructure
+                Gaur City 2 · Techzone 4 · Noida Extension
               </span>
             </div>
 
@@ -359,7 +359,7 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/70 via-transparent to-transparent" />
                 <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider uppercase px-4 py-2 bg-[#111111]/70 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
-                  Infrastructure Impact Analysis · High Rental Yield Corridors
+                  Commercial & Office Suites · Noida Extension
                 </div>
               </div>
 
@@ -394,7 +394,7 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                     data-cursor="DISCUSS"
                     icon={<ArrowUpRight className="w-3.5 h-3.5" />}
                   >
-                    Request Micro-Market Report
+                    Inquire About Office Spaces
                   </Button>
                 </div>
               </div>
@@ -405,4 +405,3 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
     </section>
   );
 };
-

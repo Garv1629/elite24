@@ -31,44 +31,44 @@ export interface StudioInfo {
 }
 
 export const STUDIO_INFO: StudioInfo = {
-  name: "Al-Barkat Estate Agents",
-  hindiName: "अल-बरकत एस्टेट एजेंट्स",
-  tagline: "Trusted Real Estate Agent · Andheri West, Mumbai",
-  eyebrow: "REAL ESTATE AGENT · ANDHERI WEST · MUMBAI",
-  website: "https://maps.google.com/?q=Al-Barkat+Estate+Agents+Andheri+West+Mumbai",
+  name: "Bhardwaj Properties",
+  hindiName: "भारद्वाज प्रोपर्टीज",
+  tagline: "Real Estate Consultant · Gaur City 2, Noida Extension",
+  eyebrow: "REAL ESTATE CONSULTANT · GAUR CITY 2 · NOIDA EXTENSION",
+  website: "https://maps.google.com/?q=Bhardwaj+Properties+14th+Avenue+Gaur+City+2+Ghaziabad+Uttar+Pradesh+201009",
   address: {
-    line1: "Apna Bazar Rd, Dhake Colony",
-    line2: "Sahakar Nagar, Azad Nagar",
-    mall: "Apna Bazar Rd",
-    area: "Andheri West",
-    city: "Mumbai",
-    state: "Maharashtra",
-    pincode: "400053",
-    fullAddress: "Apna Bazar Rd, Dhake Colony, Sahakar Nagar, Azad Nagar, Andheri West, Mumbai, Maharashtra 400053",
-    plusCode: "4RHJ+6W Mumbai, Maharashtra",
-    googleMapsUrl: "https://maps.google.com/?q=Al-Barkat+Estate+Agents+Apna+Bazar+Rd+Dhake+Colony+Sahakar+Nagar+Azad+Nagar+Andheri+West+Mumbai+400053"
+    line1: "14th Avenue, Gaur City 2",
+    line2: "Noida Extension Region",
+    mall: "14th Avenue",
+    area: "Gaur City 2",
+    city: "Ghaziabad",
+    state: "Uttar Pradesh",
+    pincode: "201009",
+    fullAddress: "14th Avenue, Gaur City 2, Ghaziabad, Uttar Pradesh – 201009, India",
+    plusCode: "Gaur City 2, Noida Extension Region",
+    googleMapsUrl: "https://maps.google.com/?q=Bhardwaj+Properties+14th+Avenue+Gaur+City+2+Ghaziabad+Uttar+Pradesh+201009"
   },
-  phone: "+918369132945",
-  displayPhone: "083691 32945",
-  whatsappNumber: "918369132945",
-  email: "contact@albarkatestate.com",
-  hours: "Monday – Sunday: 10:00 AM – 7:30 PM",
+  phone: "+918506867107",
+  displayPhone: "+91 85068 67107",
+  whatsappNumber: "918506867107",
+  email: "contact@bhardwajproperties.in",
+  hours: "Open 24 hours",
   rating: {
-    score: 4.7,
-    count: 102,
-    source: "Google Maps Reviews"
+    score: 4.8,
+    count: 202,
+    source: "Google Reviews"
   },
   serviceAreas: [
-    "Andheri West & Lokhandwala",
-    "Azad Nagar & Sahakar Nagar",
-    "Dhake Colony & Apna Bazar",
-    "DN Nagar & Versova Corridor",
-    "Juhu & Western Suburbs Mumbai"
+    "14th Avenue, Gaur City 2",
+    "Gaur City 1 & Gaur City 2",
+    "Noida Extension Region",
+    "Greater Noida West & Techzone 4",
+    "Ghaziabad – 201009 Corridor"
   ]
 };
 
 export const getWhatsAppUrl = (message?: string): string => {
-  const defaultText = "Hello Al-Barkat Estate Agents team, I am looking for flats and residential properties in Andheri West, Mumbai and would like to connect.";
+  const defaultText = "Hello Bhardwaj Properties team, I am looking for residential flat rentals, 1 BHK flats, or office space assistance in Gaur City 2, Noida Extension and would like to connect.";
   const encodedText = encodeURIComponent(message || defaultText);
   return `https://wa.me/${STUDIO_INFO.whatsappNumber}?text=${encodedText}`;
 };

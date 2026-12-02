@@ -28,10 +28,10 @@ export const TestimonialsSection: React.FC = () => {
               <span className="italic text-[#111111]/70">remember.</span>
             </h2>
             <div className="flex flex-wrap items-center gap-2 pt-2">
-              <span className="text-[11px] bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">budget-friendly (9)</span>
-              <span className="text-[11px] bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">beautiful house (8)</span>
-              <span className="text-[11px] bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">flat finding (5)</span>
-              <span className="text-[11px] bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">quick response (8)</span>
+              <span className="text-[11px] bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">Residential Flat Rentals</span>
+              <span className="text-[11px] bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">1 BHK Flat Rentals</span>
+              <span className="text-[11px] bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">Budget-Based Assistance</span>
+              <span className="text-[11px] bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">Office Space Assistance</span>
             </div>
           </div>
 
@@ -78,17 +78,18 @@ export const TestimonialsSection: React.FC = () => {
           {/* Review Index Badges */}
           <div className="lg:col-span-4 space-y-4">
             <p className="text-xs uppercase tracking-[0.2em] text-[#111111]/75 font-mono font-bold">
-              Verified Homeowner Stories:
+              Client Highlights · Gaur City 2:
             </p>
             <div className="space-y-2">
               {REVIEWS_DATA.map((rev, idx) => (
                 <div
                   key={rev.id}
                   onClick={() => setActiveIdx(idx)}
-                  className={`p-4 rounded-2xl cursor-pointer border transition-all text-left ${activeIdx === idx
+                  className={`p-4 rounded-2xl cursor-pointer border transition-all text-left ${
+                    activeIdx === idx
                       ? 'bg-[#FAF8EE] border-[#111111] text-[#111111] shadow-sm'
                       : 'bg-[#FAF8EE]/60 border-[#111111]/10 text-[#111111]/70 hover:bg-[#FAF8EE]'
-                    }`}
+                  }`}
                 >
                   <div className="flex items-center justify-between text-xs">
                     <span className="font-bold text-[#111111] font-sans">{rev.author}</span>
@@ -109,4 +110,3 @@ export const TestimonialsSection: React.FC = () => {
     </section>
   );
 };
-

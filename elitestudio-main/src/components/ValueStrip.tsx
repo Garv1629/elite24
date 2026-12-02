@@ -6,27 +6,27 @@ export const ValueStrip: React.FC = () => {
   const credentials = [
     {
       icon: Award,
-      title: "4.7 Google Rating",
+      title: "4.8 Google Rating",
       subtitle: `${STUDIO_INFO.rating.count} Verified Reviews`,
-      detail: "Client satisfaction across Andheri West, Azad Nagar & Lokhandwala"
+      detail: "Trusted Real Estate Consultant across Gaur City 2 & Noida Extension"
     },
     {
       icon: ShieldCheck,
-      title: "Key Agent",
-      subtitle: "Mr Mohammed Saud",
-      detail: "Courteous conversations, smooth house hunting & landlord advocacy"
+      title: "Business Contact",
+      subtitle: "Piyush Bhardwaj",
+      detail: "Mentioned in customer reviews (ownership not independently verified)"
     },
     {
       icon: Clock,
-      title: "Quick Response",
-      subtitle: "Budget-Friendly Finding",
-      detail: "Attentive flat finding tailored to your exact budget & lifestyle"
+      title: "Operating Hours",
+      subtitle: "Open 24 Hours",
+      detail: "Round-the-clock Property Search & Budget-Based Assistance"
     },
     {
       icon: MapPin,
       title: "Prime Location",
-      subtitle: "Apna Bazar Rd, Dhake Colony",
-      detail: "Andheri West, Mumbai · In-person advisory & property visits"
+      subtitle: "14th Avenue, Gaur City 2",
+      detail: "Ghaziabad, Uttar Pradesh – 201009 · Noida Extension region"
     }
   ];
 
@@ -67,4 +67,3 @@ export const ValueStrip: React.FC = () => {
     </section>
   );
 };
-

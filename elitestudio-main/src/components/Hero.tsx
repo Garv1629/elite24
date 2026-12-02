@@ -52,7 +52,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenConsultation, onExploreWork })
             src={getOptimizedImageUrl("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0", 1920, 85)}
             srcSet={getImageSrcSet("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0")}
             sizes="100vw"
-            alt="Al-Barkat Estate Agents residential properties in Andheri West Mumbai"
+            alt="Bhardwaj Properties real estate consultant in Gaur City 2 Ghaziabad"
             className="w-full h-full object-cover object-center brightness-[0.88] contrast-[1.04]"
             loading="eager"
             fetchPriority="high"
@@ -85,11 +85,11 @@ export const Hero: React.FC<HeroProps> = ({ onOpenConsultation, onExploreWork })
             transition={{ duration: 0.8, delay: 0.1 }}
             className="inline-flex flex-wrap items-center gap-2.5 px-4 py-2 rounded-full bg-[#111111]/70 backdrop-blur-md border border-[#FAF8ED]/20 text-xs font-mono text-[#FAF8ED]"
           >
-            <span className="text-[#E09290] font-bold">4.7 ★ (102 reviews)</span>
+            <span className="text-[#E09290] font-bold">4.8 ★ (202 reviews)</span>
             <span className="text-[#FAF8ED]/40">·</span>
-            <span className="font-sans font-medium">Real estate agent</span>
+            <span className="font-sans font-medium">Real Estate Consultant</span>
             <span className="text-[#FAF8ED]/40">·</span>
-            <span className="text-[#FAF8ED]/85">अल-बरकत एस्टेट एजेंट्स</span>
+            <span className="text-[#FAF8ED]/85">भारद्वाज प्रोपर्टीज</span>
           </motion.div>
 
           {/* High-Contrast Luxury Serif Headline with Clean Proportional Fit */}
@@ -126,7 +126,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenConsultation, onExploreWork })
             transition={{ duration: 0.9, delay: 0.5, ease: 'easeOut' }}
             className="text-base sm:text-xl md:text-2xl text-[#F2EED8]/90 font-light max-w-2xl leading-relaxed font-sans"
           >
-            Trusted real estate agency, flat finding, and verified residential properties across Andheri West, Lokhandwala, Azad Nagar & Versova.
+            Trusted Real Estate Consultant at 14th Avenue, Gaur City 2, Ghaziabad (Noida Extension region). Open 24 hours for Residential Flat Rentals, 1 BHK Flat Rentals, Budget-Based Property & Office Space Assistance.
           </motion.p>
 
           {/* CTAs */}

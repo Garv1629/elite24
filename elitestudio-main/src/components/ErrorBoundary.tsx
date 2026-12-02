@@ -137,7 +137,7 @@ export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundarySt
             </div>
 
             <div className="text-[11px] text-[#111111]/40 font-mono pt-4 border-t border-[#111111]/10">
-              Elite24 Property Consulting · Pune RERA Advisory
+              Bhardwaj Properties · Gaur City 2, Ghaziabad (Noida Extension)
             </div>
           </div>
         </section>
@@ -147,4 +147,3 @@ export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundarySt
     return this.props.children;
   }
 }
-

@@ -4,7 +4,7 @@ if exist "elitestudio-main" (
     cd elitestudio-main
 )
 echo ==============================================
-echo  Starting Al-Barkat Estate Agents Server...
+echo  Starting Bhardwaj Properties Server...
 echo ==============================================
 timeout /t 2 /nobreak >nul
 start "" "http://localhost:5173"

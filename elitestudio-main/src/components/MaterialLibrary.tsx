@@ -7,7 +7,7 @@ import { Button } from './Button';
 import { getOptimizedImageUrl, getImageSrcSet } from '../utils/imageUrl';
 
 export const MaterialLibrary: React.FC = () => {
-  const [activeMaterialId, setActiveMaterialId] = useState<string>('dhake-colony');
+  const [activeMaterialId, setActiveMaterialId] = useState<string>('gaur-city-2');
   const activeMaterial = MATERIALS_DATA.find((m) => m.id === activeMaterialId) || MATERIALS_DATA[0];
 
   return (
@@ -19,7 +19,7 @@ export const MaterialLibrary: React.FC = () => {
             <div className="flex items-center gap-3">
               <span className="w-2 h-2 rounded-full bg-[#E09290]" />
               <span className="text-xs uppercase tracking-[0.25em] text-[#111111]/70 font-semibold font-sans">
-                CHAPTER 04 // PRIME ANDHERI WEST CORRIDORS
+                CHAPTER 04 // PRIME NOIDA EXTENSION CORRIDORS
               </span>
               <span className="text-[#111111]/25">|</span>
               <span className="text-[10px] uppercase tracking-[0.2em] text-[#E09290] font-mono">
@@ -31,13 +31,13 @@ export const MaterialLibrary: React.FC = () => {
               <span className="italic font-serif text-[#111111]/50">mapped by value.</span>
             </h2>
             <p className="text-base sm:text-lg text-[#111111]/80 font-light font-sans">
-              We analyze Andheri West and Mumbai's key residential hubs to provide transparent flat options, budget-friendly homes, and verified properties.
+              We cover 14th Avenue, Gaur City 2, and key Noida Extension & Ghaziabad micro-markets to provide Residential Flat Rentals, 1 BHK Flats, Budget-Based Properties, and Office Spaces.
             </p>
           </div>
 
           <div className="text-xs text-[#111111]/60 self-start md:self-end font-mono">
-            Advisory Office at <br />
-            <span className="text-[#111111] font-semibold">Apna Bazar Rd, Dhake Colony, Andheri West</span>
+            Consultant Office at <br />
+            <span className="text-[#111111] font-semibold">14th Avenue, Gaur City 2, Ghaziabad 201009</span>
           </div>
         </div>
 
@@ -152,7 +152,7 @@ export const MaterialLibrary: React.FC = () => {
               <Button
                 variant="secondary"
                 size="md"
-                href={getWhatsAppUrl(`Hi Elite24, I would like to inquire about properties and price trends in ${activeMaterial.label}.`)}
+                href={getWhatsAppUrl(`Hi Bhardwaj Properties, I would like to inquire about residential flats and office spaces in ${activeMaterial.label}.`)}
                 target="_blank"
                 data-cursor="SWATCH"
                 icon={<ArrowUpRight className="w-3.5 h-3.5 text-[#E09290]" />}
@@ -166,4 +166,3 @@ export const MaterialLibrary: React.FC = () => {
     </section>
   );
 };
-

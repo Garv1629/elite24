@@ -10,24 +10,24 @@ interface WhyEliteProps {
 export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
   const pillars = [
     {
-      title: "Courteous & Pleasant Service",
-      tagline: "Rare quality in the real estate world.",
-      description: "Our clients consistently highlight Mr. Mohammed Saud and the Al-Barkat team for courteous, pleasant, and respectful conversations throughout the house hunt."
+      title: "Open 24 Hours",
+      tagline: "Always available when you need assistance.",
+      description: "Bhardwaj Properties operates 24 hours so you can reach out at +91 85068 67107 or WhatsApp anytime for property search and rental inquiries."
     },
     {
-      title: "4.7 Google Rating",
-      tagline: "102 Verified Client Reviews.",
-      description: "Highly rated by local guides and homeowners. Proven excellence in flat finding, studio apartments, and client satisfaction in Andheri West."
+      title: "4.8 Google Rating",
+      tagline: "202 Verified Reviews.",
+      description: "Rated 4.8 out of 5 across 202 reviews on Google for residential flat rentals, 1 BHK flats, and office space assistance in Gaur City 2."
     },
     {
-      title: "Landlord Advocacy",
-      tagline: "Speaking on your behalf with landlords.",
-      description: "We do not just show properties; we advocate for our clients with landlords to secure fair terms, smooth move-ins, and comfortable living spaces."
+      title: "Budget-Based Assistance",
+      tagline: "Properties matched to your exact budget.",
+      description: "Dedicated budget-based property assistance ensuring you only view practical residential flats and office spaces that fit your target budget."
     },
     {
-      title: "Andheri West Focus",
-      tagline: "Dhake Colony, Azad Nagar & Sahakar Nagar.",
-      description: "Hyper-local micro-market knowledge across Apna Bazar Rd, Lokhandwala, DN Nagar, and Mumbai's Western Suburbs for budget-friendly homes."
+      title: "Gaur City 2 Focus",
+      tagline: "14th Avenue & Noida Extension Region.",
+      description: "Focused local knowledge across 14th Avenue, Gaur City 2, Ghaziabad – 201009, and surrounding Noida Extension corridors."
     }
   ];
 
@@ -40,15 +40,15 @@ export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
             <div className="flex items-center gap-3">
               <span className="w-2.5 h-2.5 rounded-full bg-[#E09290]" />
               <span className="text-xs uppercase tracking-[0.25em] text-[#111111]/70 font-semibold font-sans">
-                Chapter 06 · Verified Advisory Principles
+                Chapter 06 · Real Estate Consultant Principles
               </span>
             </div>
             <h2 className="font-serif text-4xl sm:text-6xl lg:text-7xl text-[#111111] font-normal leading-[1.05]">
               Advised transparently. <br />
-              <span className="italic font-serif text-[#111111]/60">Purchased with certainty.</span>
+              <span className="italic font-serif text-[#111111]/60">Chosen with certainty.</span>
             </h2>
             <p className="text-base sm:text-lg text-[#111111]/80 font-light leading-relaxed font-sans">
-              Al-Barkat Estate Agents pairs deep Andheri West micro-market intelligence with dedicated client advocacy and smooth house hunting.
+              Bhardwaj Properties pairs local Gaur City 2 and Noida Extension knowledge with responsive, budget-based property search assistance.
             </p>
           </div>
 
@@ -75,7 +75,7 @@ export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
 
                 <div className="pt-4 border-t border-[#111111]/10 flex items-center gap-2 text-[11px] text-[#111111]/60 font-mono">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#E09290]" />
-                  <span>Guaranteed Al-Barkat Standard</span>
+                  <span>Bhardwaj Properties Standard</span>
                 </div>
               </div>
             ))}
@@ -87,20 +87,20 @@ export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
           <div className="lg:col-span-6 space-y-6">
             <div className="space-y-2">
               <span className="text-xs uppercase tracking-[0.25em] text-[#E09290] block font-mono font-bold">
-                The Al-Barkat Philosophy
+                About Bhardwaj Properties
               </span>
               <h3 className="font-serif text-3xl sm:text-5xl text-[#111111] leading-tight">
                 Behind every home <br />
-                <span className="italic font-serif text-[#111111]/60">is a family's future.</span>
+                <span className="italic font-serif text-[#111111]/60">is the right guidance.</span>
               </h3>
             </div>
 
             <p className="text-sm sm:text-base text-[#111111]/85 font-light leading-relaxed font-sans">
-              Al-Barkat Estate Agents (अल-बरकत एस्टेट एजेंट्स) is an Andheri West, Mumbai-based real estate advisory firm specializing in residential flats, studio apartments, and family house hunts across Mumbai's Western Suburbs. Rated 4.7 stars across 102 verified Google reviews, we bring courteous conversations, honest landlord negotiations, and attentive guidance under one roof.
+              Bhardwaj Properties (भारद्वाज प्रोपर्टीज) is a Real Estate Consultant specializing in Residential Flat Rentals, 1 BHK Flat Rentals, Property Search Assistance, Budget-Based Property Assistance, and Office Space Assistance across Gaur City 2 and the Noida Extension region. Rated 4.8/5 across 202 Google reviews and open 24 hours.
             </p>
 
             <p className="text-xs sm:text-sm text-[#111111]/65 leading-relaxed font-sans">
-              We operate our office at <strong className="text-[#111111] font-semibold">Apna Bazar Rd, Dhake Colony, Sahakar Nagar, Azad Nagar, Andheri West, Mumbai 400053</strong>. Led by Mr. Mohammed Saud, our team provides attentive property hunting, smooth transitions, and reliable advice.
+              We are located at <strong className="text-[#111111] font-semibold">14th Avenue, Gaur City 2, Ghaziabad, Uttar Pradesh – 201009, India</strong>. Business contact: Piyush Bhardwaj (name mentioned in customer reviews; ownership not independently verified). Listed on WhatsApp, Facebook, and Google Maps.
             </p>
 
             <div className="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -117,6 +117,7 @@ export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
                 variant="glass"
                 size="md"
                 href="#studio"
+                className="text-[#111111] border-[#111111]/20 bg-[#FAF8EE]/75"
               >
                 View Office Details
               </Button>
@@ -130,7 +131,7 @@ export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
               sizes="(max-width: 768px) 100vw, 600px"
               loading="lazy"
               decoding="async"
-              alt="Al-Barkat Estate Agents Office in Andheri West Mumbai"
+              alt="Bhardwaj Properties Office in Gaur City 2 Ghaziabad"
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/80 via-transparent to-transparent" />
@@ -140,15 +141,15 @@ export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
                   Office Location
                 </p>
                 <p className="font-serif text-xl text-[#F2EED8]">
-                  Apna Bazar Rd, Dhake Colony
+                  14th Avenue, Gaur City 2
                 </p>
                 <p className="text-xs text-[#F2EED8]/70 font-sans">
-                  Andheri West, Mumbai, Maharashtra 400053
+                  Ghaziabad, Uttar Pradesh – 201009, India
                 </p>
               </div>
 
               <div className="glass-badge text-xs text-[#111111] px-4 py-1.5 font-mono font-bold rounded-full">
-                4.7 ★ (102 Reviews)
+                4.8 ★ (202 Reviews)
               </div>
             </div>
           </div>
@@ -157,4 +158,3 @@ export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
     </section>
   );
 };
-

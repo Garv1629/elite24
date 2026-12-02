@@ -28,7 +28,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
               <span className="italic font-serif text-[#E09290]">worth calling your own?</span>
             </h3>
             <p className="text-sm text-[#F2EED8]/75 font-light font-sans">
-              Visit our office at Apna Bazar Rd, Dhake Colony, Sahakar Nagar, Azad Nagar, Andheri West, Mumbai, or schedule an assisted property visit across Andheri West, Lokhandwala & Versova.
+              Connect with Bhardwaj Properties (भारद्वाज प्रोपर्टीज) at 14th Avenue, Gaur City 2, Ghaziabad, Uttar Pradesh – 201009, India (Noida Extension region) — Open 24 hours.
             </p>
           </div>
 
@@ -39,7 +39,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
               onClick={onOpenConsultation}
               className="shadow-md text-center"
             >
-              Book Advisory Consultation
+              Book Consultation
             </Button>
             <Button
               variant="glass"
@@ -62,44 +62,43 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
                 {STUDIO_INFO.name}
               </span>
               <p className="text-[11px] uppercase tracking-[0.25em] text-[#F2EED8]/60 font-mono">
-                {STUDIO_INFO.eyebrow}
+                {STUDIO_INFO.hindiName} · {STUDIO_INFO.eyebrow}
               </p>
             </div>
             <p className="text-xs text-[#F2EED8]/75 font-light max-w-sm leading-relaxed font-sans">
-              Trusted real estate agency, flat finding, budget-friendly homes, and residential property advisory across Andheri West and Western Suburbs of Mumbai.
+              Real Estate Consultant offering Residential Flat Rentals, 1 BHK Flat Rentals, Property Search Assistance, Budget-Based Property Assistance, and Office Space Assistance in Gaur City 2, Noida Extension region.
             </p>
             <div className="pt-2 text-[11px] text-[#E09290] font-mono font-bold">
-              Google Maps: 4.7 ★ (102 Reviews) · Real Estate Agent
+              Google Rating: 4.8/5 (202 reviews) · Open 24 hours
             </div>
           </div>
 
           {/* Micro-Markets */}
           <div className="space-y-3 font-sans">
             <p className="text-[11px] uppercase tracking-[0.2em] text-[#F2EED8] font-bold font-mono">
-              Prime Micro-Markets
+              Locations Covered
             </p>
             <ul className="space-y-2 text-xs text-[#F2EED8]/70">
-              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Dhake Colony & Apna Bazar</a></li>
-              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Azad Nagar Corridor</a></li>
-              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Lokhandwala Complex</a></li>
-              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Sahakar Nagar & D.N. Nagar</a></li>
-              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Versova & Beach Corridor</a></li>
-              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Andheri West Prime</a></li>
+              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">14th Avenue, Gaur City 2</a></li>
+              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Noida Extension Region</a></li>
+              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Gaur City 1 & Gaur Chowk</a></li>
+              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Techzone 4 & Office Hubs</a></li>
+              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Ghaziabad – 201009 Corridor</a></li>
             </ul>
           </div>
 
           {/* Advisory Services */}
           <div className="space-y-3 font-sans">
             <p className="text-[11px] uppercase tracking-[0.2em] text-[#F2EED8] font-bold font-mono">
-              Advisory Services
+              Business Services
             </p>
             <ul className="space-y-2 text-xs text-[#F2EED8]/70">
-              <li><a href="#services" className="hover:text-[#E09290] transition-colors">Flat Finding & Advisory</a></li>
-              <li><a href="#services" className="hover:text-[#E09290] transition-colors">Property Verification & NOC</a></li>
-              <li><a href="#services" className="hover:text-[#E09290] transition-colors">Assisted Site Visits</a></li>
-              <li><a href="#estimator" className="hover:text-[#E09290] transition-colors">Budget & Price Estimator</a></li>
-              <li><a href="#services" className="hover:text-[#E09290] transition-colors">Move-In & Handover Support</a></li>
-              <li><a href={`tel:${STUDIO_INFO.phone}`} className="hover:text-[#E09290] transition-colors">Direct Desk ({STUDIO_INFO.displayPhone})</a></li>
+              <li><a href="#services" className="hover:text-[#E09290] transition-colors">Residential Flat Rentals</a></li>
+              <li><a href="#services" className="hover:text-[#E09290] transition-colors">1 BHK Flat Rentals</a></li>
+              <li><a href="#services" className="hover:text-[#E09290] transition-colors">Property Search Assistance</a></li>
+              <li><a href="#services" className="hover:text-[#E09290] transition-colors">Budget-Based Property Assistance</a></li>
+              <li><a href="#services" className="hover:text-[#E09290] transition-colors">Office Space Assistance</a></li>
+              <li><a href={`tel:${STUDIO_INFO.phone}`} className="hover:text-[#E09290] transition-colors">Call {STUDIO_INFO.displayPhone}</a></li>
             </ul>
           </div>
 
@@ -109,19 +108,22 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
               Office Address
             </p>
             <p className="text-xs text-[#F2EED8]/85 leading-relaxed">
-              Apna Bazar Rd, Dhake Colony, <br />
-              Sahakar Nagar, Azad Nagar, <br />
-              Andheri West, Mumbai 400053
+              14th Avenue, Gaur City 2, <br />
+              Ghaziabad, Uttar Pradesh – 201009, <br />
+              India (Noida Extension region)
             </p>
             <p className="text-[11px] text-[#F2EED8]/60 pt-1 font-mono">
-              Mon – Sun: 10:00 AM – 7:30 PM
+              Operating Hours: Open 24 hours
             </p>
             <p className="text-xs text-[#F2EED8] font-semibold">
               {STUDIO_INFO.displayPhone}
             </p>
+            <p className="text-[11px] text-[#F2EED8]/70 font-sans">
+              Online Presence: WhatsApp · Facebook · Google Maps
+            </p>
             <p className="text-[11px] text-[#E09290] pt-1 font-mono">
-              <a href="https://maps.google.com/?q=Al-Barkat+Estate+Agents+Andheri+West+Mumbai" target="_blank" rel="noopener noreferrer" className="hover:underline">
-                Google Maps Profile ↗
+              <a href={STUDIO_INFO.address.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="hover:underline">
+                Google Maps Listing ↗
               </a>
             </p>
           </div>
@@ -130,7 +132,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
         {/* Legal Disclaimer */}
         <div className="pt-10 border-t border-[#F2EED8]/10 space-y-4 font-sans text-[11px] leading-relaxed text-[#F2EED8]/60">
           <p>
-            <strong className="text-[#F2EED8]/90 font-semibold">Al-Barkat Estate Agents:</strong> Al-Barkat Estate Agents (अल-बरकत एस्टेट एजेंट्स) is a premier real estate advisory firm located at Apna Bazar Rd, Dhake Colony, Sahakar Nagar, Azad Nagar, Andheri West, Mumbai, Maharashtra 400053. Rated 4.7 stars across 102 verified reviews, specializing in flat finding, budget-friendly homes, studio apartments, and residential properties across Andheri West and Mumbai's Western Suburbs. Contact: 083691 32945.
+            <strong className="text-[#F2EED8]/90 font-semibold">Bhardwaj Properties (भारद्वाज प्रोपर्टीज):</strong> Real Estate Consultant located at 14th Avenue, Gaur City 2, Ghaziabad, Uttar Pradesh – 201009, India (Noida Extension region). Google Rating: 4.8/5 (202 reviews). Open 24 hours. Services: Residential Flat Rentals, 1 BHK Flat Rentals, Property Search Assistance, Budget-Based Property Assistance, Office Space Assistance. Contact: +91 85068 67107. Business Contact: Piyush Bhardwaj (name mentioned in customer reviews; ownership not independently verified).
           </p>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2 pt-1 text-[11px] text-[#F2EED8]/75">
             <button
@@ -148,19 +150,19 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
             </button>
             <span className="text-[#F2EED8]/25">·</span>
             <a
-              href="https://maps.google.com/?q=Al-Barkat+Estate+Agents+Andheri+West+Mumbai"
+              href={STUDIO_INFO.address.googleMapsUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-[#E09290] transition-colors underline-offset-4 hover:underline"
             >
-              Verified Google Listing (4.7 ★) ↗
+              Google Maps Listing (4.8 ★ · 202 Reviews) ↗
             </a>
           </div>
         </div>
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-[#F2EED8]/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] font-sans">
-          <p>© {new Date().getFullYear()} Al-Barkat Estate Agents. All rights reserved. Apna Bazar Rd, Dhake Colony, Sahakar Nagar, Azad Nagar, Andheri West, Mumbai 400053. Phone: 083691 32945.</p>
+          <p>© {new Date().getFullYear()} Bhardwaj Properties. 14th Avenue, Gaur City 2, Ghaziabad, Uttar Pradesh – 201009, India. Contact: +91 85068 67107.</p>
 
           <button
             onClick={scrollToTop}
@@ -195,16 +197,16 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
                 </h3>
                 <div className="space-y-3 text-xs text-[#111111]/80 leading-relaxed">
                   <p>
-                    <strong>Al-Barkat Estate Agents</strong> operates in accordance with applicable data privacy regulations across India. We collect only necessary contact information (name, phone number, email address, and property preferences) submitted voluntarily through our consultation forms, phone inquiries, and WhatsApp channels.
+                    <strong>Bhardwaj Properties</strong> collects only necessary contact information (name, phone number, email address, and property preferences) submitted voluntarily through our consultation forms, phone inquiries, and WhatsApp channels.
                   </p>
                   <p>
-                    <strong>Purpose of Data Collection:</strong> Your data is used exclusively to facilitate personalized real estate advisory, flat finding, schedule property visits, and assist with landlord conversations.
+                    <strong>Purpose of Data Collection:</strong> Your data is used exclusively to provide Residential Flat Rentals, 1 BHK Flat Rentals, Property Search Assistance, Budget-Based Property Assistance, and Office Space Assistance in Gaur City 2 and the Noida Extension region.
                   </p>
                   <p>
-                    <strong>No Spam or Third-Party Reselling:</strong> We do not sell, rent, or distribute your private contact details to unverified third-party brokers or external marketing agencies.
+                    <strong>No Spam or Third-Party Reselling:</strong> We do not sell, rent, or distribute your private contact details to unverified external marketing agencies.
                   </p>
                   <p>
-                    <strong>Contact:</strong> For privacy requests or queries, reach out to <a href="tel:08369132945" className="text-[#E09290] underline">083691 32945</a> or visit our office at Apna Bazar Rd, Dhake Colony, Sahakar Nagar, Azad Nagar, Andheri West, Mumbai, Maharashtra 400053.
+                    <strong>Contact:</strong> For privacy requests or queries, reach out at <a href="tel:+918506867107" className="text-[#E09290] underline">+91 85068 67107</a> or visit 14th Avenue, Gaur City 2, Ghaziabad, Uttar Pradesh – 201009, India.
                   </p>
                 </div>
               </div>
@@ -217,17 +219,17 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
                   <span>Terms of Service</span>
                 </div>
                 <h3 className="font-serif text-3xl text-[#111111]">
-                  Real Estate Advisory Terms
+                  Real Estate Consultant Terms
                 </h3>
                 <div className="space-y-3 text-xs text-[#111111]/80 leading-relaxed">
                   <p>
-                    <strong>Professional Advisory:</strong> Al-Barkat Estate Agents provides dedicated real estate agent services for residential flats, studio apartments, and house hunting across Andheri West and Mumbai's Western Suburbs.
+                    <strong>Real Estate Consultant Services:</strong> Bhardwaj Properties provides Residential Flat Rentals, 1 BHK Flat Rentals, Property Search Assistance, Budget-Based Property Assistance, and Office Space Assistance across Gaur City 2 and the Noida Extension region.
                   </p>
                   <p>
-                    <strong>Client Advocacy:</strong> Our team, led by Mr. Mohammed Saud, represents clients with utmost courtesy, attentive communication, and honest landlord negotiations.
+                    <strong>Business Contact:</strong> Piyush Bhardwaj (name mentioned in customer reviews; ownership not independently verified).
                   </p>
                   <p>
-                    <strong>Jurisdiction:</strong> All real estate advisory transactions and inquiries are governed under the jurisdiction of courts in Mumbai, Maharashtra.
+                    <strong>Jurisdiction:</strong> All inquiries and real estate consultancy services are governed under the jurisdiction of Ghaziabad, Uttar Pradesh.
                   </p>
                 </div>
               </div>
@@ -237,27 +239,27 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
               <div className="space-y-5 text-left font-sans">
                 <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-[0.25em] text-[#E09290] font-bold">
                   <ShieldCheck className="w-4 h-4" />
-                  <span>Real Estate Agent Verification</span>
+                  <span>Business Profile</span>
                 </div>
                 <h3 className="font-serif text-3xl text-[#111111]">
-                  Agency Details
+                  Bhardwaj Properties Details
                 </h3>
                 <div className="space-y-3 text-xs text-[#111111]/80 leading-relaxed">
                   <div className="p-4 bg-[#F2EED8] rounded-xl border border-[#111111]/10 space-y-1">
-                    <p className="font-mono text-xs text-[#111111]"><strong>Agency Name:</strong> Al-Barkat Estate Agents (अल-बरकत एस्टेट एजेंट्स)</p>
-                    <p className="font-mono text-xs text-[#E09290] font-bold"><strong>Rating:</strong> 4.7 ★ (102 Google Reviews)</p>
-                    <p className="font-mono text-xs text-[#111111]"><strong>Office Address:</strong> Apna Bazar Rd, Dhake Colony, Sahakar Nagar, Azad Nagar, Andheri West, Mumbai, Maharashtra 400053</p>
-                    <p className="font-mono text-xs text-[#111111]"><strong>Plus Code:</strong> 4RHJ+6W Mumbai, Maharashtra</p>
-                    <p className="font-mono text-xs text-[#111111]"><strong>Phone:</strong> 083691 32945</p>
+                    <p className="font-mono text-xs text-[#111111]"><strong>Business Name:</strong> Bhardwaj Properties (भारद्वाज प्रोपर्टीज)</p>
+                    <p className="font-mono text-xs text-[#E09290] font-bold"><strong>Google Rating:</strong> 4.8/5 (202 reviews)</p>
+                    <p className="font-mono text-xs text-[#111111]"><strong>Address:</strong> 14th Avenue, Gaur City 2, Ghaziabad, Uttar Pradesh – 201009, India</p>
+                    <p className="font-mono text-xs text-[#111111]"><strong>Hours:</strong> Open 24 hours</p>
+                    <p className="font-mono text-xs text-[#111111]"><strong>Phone:</strong> +91 85068 67107</p>
                   </div>
                   <p>
-                    Al-Barkat Estate Agents assists clients across Andheri West and Western Suburbs with:
+                    Bhardwaj Properties assists clients in Gaur City 2 & the Noida Extension region with:
                   </p>
                   <ul className="list-disc pl-5 space-y-1">
-                    <li>Budget-friendly 1, 2, 3 BHK & studio apartment searches</li>
-                    <li>Direct landlord coordination and courteous negotiation</li>
-                    <li>Verified residential society options</li>
-                    <li>Dedicated advisory from Mr. Mohammed Saud</li>
+                    <li>Residential Flat Rentals & 1 BHK Flat Rentals</li>
+                    <li>Property Search Assistance</li>
+                    <li>Budget-Based Property Assistance</li>
+                    <li>Office Space Assistance</li>
                   </ul>
                 </div>
               </div>

@@ -4,7 +4,7 @@ if exist "elitestudio-main\node_modules" (
     cd elitestudio-main
 )
 echo ===================================================
-echo   Al-Barkat Estate Agents - Live Local Preview
+echo   Bhardwaj Properties - Live Local Preview
 echo ===================================================
 echo.
 echo Starting Vite Dev Server...

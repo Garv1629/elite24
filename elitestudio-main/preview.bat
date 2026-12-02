@@ -1,7 +1,7 @@
 @echo off
 cd /d "%~dp0"
 echo ===================================================
-echo   Al-Barkat Estate Agents - Live Local Preview
+echo   Bhardwaj Properties - Live Local Preview
 echo ===================================================
 echo.
 echo Starting Vite Dev Server...

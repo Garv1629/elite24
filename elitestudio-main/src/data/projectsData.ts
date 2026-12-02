@@ -29,165 +29,165 @@ export interface Project {
 
 export const PROJECTS_DATA: Project[] = [
   {
-    id: "dhake-colony-residency",
-    title: "Dhake Colony Residences",
-    subTitle: "Apna Bazar Road · Andheri West",
-    typology: "1, 2 & 3 BHK Flats",
-    location: "Andheri West, Mumbai",
-    area: "480 – 1,250 sq ft",
+    id: "14th-avenue-gaur-city-2",
+    title: "14th Avenue · 1 BHK Flat Rentals",
+    subTitle: "14th Avenue, Gaur City 2 · Noida Extension",
+    typology: "1 BHK Flat Rentals",
+    location: "Gaur City 2, Ghaziabad",
+    area: "525 – 750 sq ft",
     year: "Immediate Move-in Available",
     heroImage: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=80",
     aspect: "wide",
-    brief: "Centrally positioned in Dhake Colony right on Apna Bazar Road. Al-Barkat Estate Agents provides verified options, direct landlord advocacy, and smooth relocation assistance.",
-    direction: "Prime Andheri West address: 4RHJ+6W Mumbai. Walking distance to Azad Nagar Metro, vibrant markets, and quiet residential colonies.",
-    materials: ["Dhake Colony", "Apna Bazar Rd", "4.7 ★ Rating", "Budget-Friendly"],
+    brief: "Located directly at 14th Avenue, Gaur City 2, Ghaziabad, Uttar Pradesh – 201009. Bhardwaj Properties provides verified 1 BHK flat rentals, budget-based options, and dedicated property search assistance.",
+    direction: "Prime Gaur City 2 address in the Noida Extension region with daily markets, parks, and 24-hour gated society convenience.",
+    materials: ["14th Avenue", "Gaur City 2", "1 BHK Rentals", "Budget-Based"],
     keyFeatures: [
-      "Direct walking access to Apna Bazar market and daily essentials",
-      "Assisted visits & room setup attention by Mr Mohammed Saud",
-      "Quiet residential society with 24/7 security & water supply",
-      "Seamless connectivity to Azad Nagar Metro & Link Road"
+      "Well-planned 1 BHK flat rentals in 14th Avenue, Gaur City 2",
+      "Open 24 hours advisory & property search assistance",
+      "Gated township with 24/7 security, power backup & water supply",
+      "Close proximity to Gaur Chowk and Noida Extension expressways"
     ],
     rooms: [
       {
-        name: "Studio & 1 BHK Smart Flat",
-        description: "Well-ventilated layout with functional kitchenette and pleasant natural light, perfect for working professionals.",
+        name: "1 BHK Smart Rental Flat",
+        description: "Well-ventilated 1 BHK layout with functional kitchen and natural light, ideal for working professionals and small families.",
         imageUrl: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80",
-        details: ["480 sq ft Usable Carpet", "Ready to Move", "Immediate Possession"]
+        details: ["525 – 650 sq ft", "1 BHK Flat Rental", "Ready to Move"]
       },
       {
-        name: "2 BHK Spacious Home",
-        description: "Spacious living and dining layout with master bedroom wardrobe and cross ventilation.",
+        name: "1 BHK + Study Option",
+        description: "Flexible living and dining configuration with dedicated workspace corner and balcony view.",
         imageUrl: "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80",
-        details: ["750 sq ft Usable Carpet", "Budget-Friendly Terms", "Family Society"]
+        details: ["700 – 750 sq ft", "Budget-Based Terms", "Gated Society"]
       },
       {
-        name: "3 BHK Family Suite",
-        description: "Expansive 3-bedroom apartment with dedicated balconies, ideal for families seeking long-term living.",
+        name: "Furnished 1 BHK Unit",
+        description: "Move-in ready 1 BHK flat with essential wardrobes, modular kitchen fittings, and township amenities.",
         imageUrl: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1200&q=80",
-        details: ["1,250 sq ft Usable Carpet", "Reserved Parking", "Peaceful Colony"]
+        details: ["Immediate Possession", "24/7 Township Security", "14th Avenue"]
       }
     ],
     testimonial: {
-      quote: "My house hunt was smooth. Saud was very courteous and pleasant in his conversations. I find that a rare quality in the real estate world. Highly recommend them.",
-      client: "Victor Pillai",
-      society: "Dhake Colony, Andheri West"
+      quote: "Smooth property search experience in 14th Avenue, Gaur City 2. Piyush Bhardwaj helped us shortlist a great 1 BHK flat right within our budget.",
+      client: "Verified Client (Google Review)",
+      society: "14th Avenue, Gaur City 2"
     }
   },
   {
-    id: "lokhandwala-heights",
-    title: "Lokhandwala Heights",
-    subTitle: "Lokhandwala Complex · Andheri West",
-    typology: "2, 3 & 4 BHK Residences",
-    location: "Lokhandwala, Mumbai",
-    area: "850 – 1,850 sq ft",
+    id: "gaur-city-2-residential",
+    title: "Gaur City 2 Residential Flats",
+    subTitle: "Gaur City 2 · Noida Extension Region",
+    typology: "Residential Flat Rentals (2 & 3 BHK)",
+    location: "Gaur City 2, Noida Extension",
+    area: "900 – 1,550 sq ft",
     year: "Ready to Move",
     heroImage: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1600&q=80",
     aspect: "portrait",
-    brief: "An upscale residential address in Lokhandwala Complex offering spacious layouts, high-street dining proximity, and dedicated real estate guidance by Al-Barkat Estate Agents.",
-    direction: "Cosmopolitan community living close to Joggers Park, high-street cafes, and premier Mumbai entertainment hubs.",
-    materials: ["Lokhandwala Complex", "Andheri West", "Verified Society", "Prime Location"],
+    brief: "Spacious residential flat rentals across Gaur City 2 avenues, offering modern family societies, green parks, schools, and guided property search assistance from Bhardwaj Properties.",
+    direction: "Integrated township living in Gaur City 2, Ghaziabad – 201009 with schools, malls, clinics, and high-street retail nearby.",
+    materials: ["Gaur City 2", "Residential Rentals", "Family Societies", "4.8 ★ Rated"],
     keyFeatures: [
-      "Steps from Lokhandwala market and celebrity high-street dining",
-      "Modern gated society with lift, security & reserved parking",
-      "Courteous landlord negotiations and transparent agreement terms",
-      "Top choice for media executives, artists, and families"
+      "Curated 2 & 3 BHK residential flat rentals across Gaur City 2",
+      "Budget-based property matching tailored to family requirements",
+      "Modern high-rise towers with lift, park & covered parking",
+      "24-hour assistance for visits and documentation"
     ],
     rooms: [
       {
-        name: "2 BHK Contemporary Apartment",
-        description: "Tastefully finished 2 BHK residence with imported marble flooring and modular kitchen.",
+        name: "2 BHK Family Rental Flat",
+        description: "Bright 2 BHK residential apartment with balcony, modular kitchen, and peaceful society views.",
         imageUrl: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80",
-        details: ["850 sq ft Carpet", "Modern Society", "24/7 Security"]
+        details: ["900 – 1,150 sq ft", "Family Society", "24/7 Security"]
       },
       {
-        name: "3 BHK Premium Residence",
-        description: "Expansive 3 BHK home featuring double master suites, open city views, and dedicated parking.",
+        name: "3 BHK Spacious Residence",
+        description: "Expansive 3 BHK residential flat featuring airy bedrooms, multiple balconies, and dedicated parking.",
         imageUrl: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
-        details: ["1,350 sq ft Carpet", "Balcony Deck", "Prime Lokhandwala"]
+        details: ["1,350 – 1,550 sq ft", "Park Facing Options", "Gaur City 2"]
       }
     ],
     testimonial: {
-      quote: "Saud is a very professional agent. Not only did he show excellent properties, he also was kind enough to speak on our behalf to landlords. Always going to recommend him!",
-      client: "Roshni Banerjee",
-      society: "Lokhandwala, Andheri West"
+      quote: "Very responsive team and open round the clock for site visits. Found a verified residential flat in Gaur City 2 without hassle.",
+      client: "Verified Client (Google Review)",
+      society: "Gaur City 2, Ghaziabad"
     }
   },
   {
-    id: "azad-nagar-studios",
-    title: "Azad Nagar Studios & Suites",
-    subTitle: "Metro Line 1 Corridor · Azad Nagar",
-    typology: "Studio Apartments & 1 BHK",
-    location: "Azad Nagar, Mumbai",
-    area: "350 – 620 sq ft",
-    year: "Ready for Possession",
+    id: "noida-extension-budget",
+    title: "Noida Extension Budget Homes",
+    subTitle: "Gaur City 2 & Surrounding Sectors · Ghaziabad 201009",
+    typology: "Budget-Based 1 & 2 BHK Flats",
+    location: "Noida Extension Region",
+    area: "500 – 1,050 sq ft",
+    year: "Budget-Based Options",
     heroImage: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=80",
     aspect: "wide",
-    brief: "Ideal studio apartments and smart flats near Azad Nagar Metro Station. Fast transit, budget-friendly options, and attentive assistance by Mr. Mohammed Saud.",
-    direction: "Immediate walking access to Azad Nagar Metro station connecting Versova and Ghatkopar corridors.",
-    materials: ["Azad Nagar", "Metro Line 1", "Studio Apartments", "Quick Response"],
+    brief: "Dedicated budget-based property assistance across Gaur City 2 and the wider Noida Extension region. Compare value-for-money 1 BHK and 2 BHK flats aligned to your exact monthly budget.",
+    direction: "Practical connectivity to Noida Sector 52, Sector 62, NH-24, and Greater Noida West commercial hubs.",
+    materials: ["Budget-Based", "Noida Extension", "1 & 2 BHK", "Property Search"],
     keyFeatures: [
-      "2 minutes from Azad Nagar Metro Station Line 1",
-      "Dedicated flat finding matching exact student & professional budgets",
-      "Assistance with police verification, NOC, and registered agreements",
-      "High tenant satisfaction with attentive post-move support"
+      "Tailored property search assistance filtered by your exact budget",
+      "Multiple 1 BHK and 2 BHK rental options ready for immediate viewing",
+      "Transparent terms and clear owner coordination",
+      "Round-the-clock availability (Open 24 hours)"
     ],
     rooms: [
       {
-        name: "Cozy Studio Apartment",
-        description: "Functional and cozy studio flat with compact kitchen and clean modern bathroom.",
+        name: "Budget 1 BHK Apartment",
+        description: "Cost-effective 1 BHK flat rental with clean modern fittings and convenient daily-needs access.",
         imageUrl: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80",
-        details: ["350 sq ft Carpet", "Budget-Friendly", "Near Metro"]
+        details: ["500 – 620 sq ft", "Budget-Friendly", "Gaur City 2"]
       },
       {
-        name: "1 BHK Urban Suite",
-        description: "Smartly planned 1 BHK flat with separate bedroom, airy living area, and daily market convenience.",
+        name: "Value 2 BHK Residential Flat",
+        description: "Well-maintained 2 BHK unit balancing spacious interiors and economical monthly rent.",
         imageUrl: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
-        details: ["520 sq ft Carpet", "Airy & Well-Lit", "Gated Security"]
+        details: ["850 – 1,050 sq ft", "Airy & Well-Lit", "Gated Security"]
       }
     ],
     testimonial: {
-      quote: "I had an excellent experience working with my estate agent Mr Mohammed Saud while searching for a studio apartment. From the very beginning, they were professional, responsive, and genuinely attentive to my requirements.",
-      client: "Shalini Bhaumik",
-      society: "Azad Nagar, Andheri West"
+      quote: "Great budget-based property assistance in the Noida Extension region. Piyush Bhardwaj understood our requirements quickly.",
+      client: "Verified Client (Google Review)",
+      society: "Noida Extension, Ghaziabad"
     }
   },
   {
-    id: "versova-coastal-homes",
-    title: "Versova Coastal Homes",
-    subTitle: "Yari Road · Versova Beach Corridor",
-    typology: "2 & 3 BHK Seaside Flats",
-    location: "Versova, Mumbai",
-    area: "780 – 1,450 sq ft",
-    year: "Ready to Move",
-    heroImage: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1600&q=80",
+    id: "gaur-city-office-spaces",
+    title: "Gaur City Commercial & Office Suites",
+    subTitle: "Gaur City 2 & Noida Extension Commercial Hubs",
+    typology: "Office Space Assistance & Commercial",
+    location: "Gaur City 2, Noida Extension",
+    area: "350 – 2,200 sq ft",
+    year: "Immediate Lease / Occupancy",
+    heroImage: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80",
     aspect: "landscape",
-    brief: "Relaxed coastal residential living near Versova beach. Verified paperwork, quiet societies, and courteous representation by the Al-Barkat team.",
-    direction: "Serene seaside atmosphere with artisan cafes, Versova beach, and close Metro connectivity.",
-    materials: ["Versova Beach", "Yari Road", "Quiet Societies", "Landlord Advocacy"],
+    brief: "Dedicated office space assistance for startups, consultants, clinics, and businesses seeking accessible commercial suites in Gaur City 2 and the Noida Extension corridor.",
+    direction: "High-visibility commercial access near 14th Avenue, Gaur Chowk, and Noida Extension arterial roads.",
+    materials: ["Office Space", "Commercial Suites", "Gaur City 2", "Open 24 Hours"],
     keyFeatures: [
-      "Walking access to Versova beachfront promenade and cafes",
-      "Quiet residential society with ample trees & sea breeze",
-      "Direct negotiation with verified owners for transparent agreements",
-      "Full assistance from first viewing to key handover"
+      "Office space assistance for teams, clinics, and independent practices",
+      "Options ranging from compact cabins to open-floor commercial suites",
+      "Budget-aligned lease terms and quick site tour scheduling",
+      "Direct connectivity to Ghaziabad, Noida & Greater Noida West"
     ],
     rooms: [
       {
-        name: "2 BHK Breezy Coastal Flat",
-        description: "Serene 780 sq ft flat with natural cross-ventilation, open layout, and quiet surroundings.",
-        imageUrl: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80",
-        details: ["780 sq ft Carpet", "Sea Breeze", "Quiet Lane"]
+        name: "Compact Office Studio",
+        description: "Practical 350–600 sq ft commercial workspace suited for consultants, agencies, and remote-hybrid teams.",
+        imageUrl: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80",
+        details: ["350 – 600 sq ft", "High-Speed Ready", "Prime Access"]
       },
       {
-        name: "3 BHK Seaside Residence",
-        description: "1,450 sq ft spacious residence with double balconies and calm residential ambiance.",
-        imageUrl: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=80",
-        details: ["1,450 sq ft Carpet", "Balcony Views", "Covered Parking"]
+        name: "Multi-Desk Commercial Suite",
+        description: "Flexible 1,000–2,200 sq ft office floorplate with reception zone, meeting room potential, and parking.",
+        imageUrl: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=80",
+        details: ["1,000 – 2,200 sq ft", "Commercial Tower", "Visitor Parking"]
       }
     ],
     testimonial: {
-      quote: "Great service great experience with al-barkat team as my real estate advisor. Super helpful with all the work that comes along with moving into a new space.",
-      client: "Google Verified Reviewer",
-      society: "Versova, Andheri West"
+      quote: "Helpful office space assistance in Gaur City 2. Quick coordination and clear options suited to our team size and budget.",
+      client: "Verified Client (Google Review)",
+      society: "Gaur City 2, Noida Extension"
     }
   }
 ];

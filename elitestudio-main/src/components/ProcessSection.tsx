@@ -6,33 +6,33 @@ export const ProcessSection: React.FC = () => {
     {
       number: "01",
       title: "DISCOVER",
-      headline: "Consultation & Budget Alignment",
-      description: "We assess your lifestyle needs, preferred micro-markets (Andheri West, Azad Nagar, Sahakar Nagar, Lokhandwala), budget, and target configurations.",
-      focus: "Requirement brief & property shortlisting",
+      headline: "Requirement & Budget Alignment",
+      description: "We understand your space needs—whether Residential Flat Rentals, 1 BHK Flat Rentals, or Office Space—and align strictly with your budget in Gaur City 2 & Noida Extension.",
+      focus: "Budget-based property shortlisting",
       icon: Compass
     },
     {
       number: "02",
-      title: "VERIFY",
-      headline: "Property & Landlord Due Diligence",
-      description: "Every shortlisted flat or studio is verified for genuine ownership, fair society terms, and transparent paperwork before you commit.",
-      focus: "Property verification & title scrutiny",
+      title: "SHORTLIST",
+      headline: "Curated Gaur City 2 Options",
+      description: "Every shortlisted flat or office space across 14th Avenue, Gaur City 2, and Ghaziabad – 201009 is screened for society facilities, connectivity, and transparent terms.",
+      focus: "Property search assistance & clear terms",
       icon: Sparkles
     },
     {
       number: "03",
       title: "INSPECT",
-      headline: "Chaperoned Site & Floorplan Tours",
-      description: "We accompany you on private property viewings across Andheri West, evaluating layout efficiency, room setup, natural sunlight, and transparent agreement terms.",
-      focus: "Assisted visits & courteous landlord negotiations",
+      headline: "24-Hour Flexible Site Visits",
+      description: "Being open 24 hours, we coordinate property viewings across Gaur City 2 and the Noida Extension region at your convenience to evaluate layout, ventilation, and amenities.",
+      focus: "Guided visits & owner coordination",
       icon: Wrench
     },
     {
       number: "04",
       title: "HANDOVER",
-      headline: "Allotment, Loan & Key Handover",
-      description: "We coordinate registered agreements, society NOC paperwork, police verification, and provide on-ground assistance during room setup and final key handover.",
-      focus: "Registration assistance & smooth relocation delivery",
+      headline: "Documentation & Move-In Support",
+      description: "We assist with agreement coordination, society move-in formalities, and key handover so you settle into your flat or office smoothly.",
+      focus: "Smooth relocation & move-in delivery",
       icon: KeyRound
     }
   ];
@@ -57,7 +57,7 @@ export const ProcessSection: React.FC = () => {
               <span className="italic text-[#111111]/60">key handover.</span>
             </h2>
             <p className="text-base sm:text-lg text-[#111111]/80 font-light leading-relaxed font-sans">
-              A structured, transparent four-stage advisory methodology ensuring verified properties, landlord advocacy, and smooth relocation.
+              A structured, transparent four-stage process for Residential Flat Rentals, 1 BHK Flat Rentals, Budget-Based Property Search, and Office Space Assistance in Gaur City 2.
             </p>
           </div>
 
@@ -120,4 +120,3 @@ export const ProcessSection: React.FC = () => {
     </section>
   );
 };
-

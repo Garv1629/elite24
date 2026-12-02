@@ -19,6 +19,10 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
   const [selectedRoomIdx, setSelectedRoomIdx] = useState(0);
 
   useEffect(() => {
+    setSelectedRoomIdx(0);
+  }, [project?.id]);
+
+  useEffect(() => {
     if (project) {
       const originalOverflow = document.body.style.overflow;
       document.body.style.overflow = 'hidden';
@@ -110,7 +114,7 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
                 Development Overview
               </p>
               <p className="text-sm sm:text-base text-[#F2EED8] font-light font-sans">
-                {project.location} · 100% MahaRERA Verified Advisory by Elite24
+                {project.location} · Bhardwaj Properties (4.8 ★ · Open 24 hours)
               </p>
             </div>
           </div>
@@ -120,10 +124,10 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
             {/* 01 The Brief */}
             <div className="space-y-3">
               <span className="text-xs uppercase tracking-[0.25em] text-[#E09290] block font-mono font-bold">
-                01 · THE PROJECT
+                01 · THE PROPERTY
               </span>
               <h4 className="font-serif text-2xl text-[#111111]">
-                Developer & Location
+                Location & Overview
               </h4>
               <p className="text-sm text-[#111111]/80 leading-relaxed font-sans font-light">
                 {project.brief}
@@ -133,10 +137,10 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
             {/* 02 The Direction */}
             <div className="space-y-3">
               <span className="text-xs uppercase tracking-[0.25em] text-[#E09290] block font-mono font-bold">
-                02 · STATUTORY & PRICING
+                02 · CONNECTIVITY & ACCESS
               </span>
               <h4 className="font-serif text-2xl text-[#111111]">
-                MahaRERA & Pricing
+                Noida Extension Region
               </h4>
               <p className="text-sm text-[#111111]/80 leading-relaxed font-sans font-light">
                 {project.direction}
@@ -149,7 +153,7 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
                 03 · KEY HIGHLIGHTS
               </span>
               <h4 className="font-serif text-2xl text-[#111111]">
-                Builder & Status
+                Status & Features
               </h4>
               <div className="flex flex-wrap gap-2 pt-1">
                 {project.materials.map((mat) => (
@@ -194,8 +198,8 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
                     key={room.name}
                     onClick={() => setSelectedRoomIdx(idx)}
                     className={`text-xs uppercase tracking-wider px-4 py-2 rounded-full transition-all font-sans ${selectedRoomIdx === idx
-                        ? 'bg-[#111111] text-[#F2EED8] font-semibold shadow-sm'
-                        : 'text-[#111111]/70 hover:text-[#111111] hover:bg-[#F2EED8]'
+                      ? 'bg-[#111111] text-[#F2EED8] font-semibold shadow-sm'
+                      : 'text-[#111111]/70 hover:text-[#111111] hover:bg-[#F2EED8]'
                       }`}
                   >
                     {room.name}
@@ -287,13 +291,13 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
           <div className="p-8 sm:p-12 bg-[#E09290] border border-[#111111]/20 rounded-3xl flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-lg">
             <div className="space-y-2 max-w-xl">
               <span className="text-xs uppercase tracking-[0.25em] text-[#111111] font-mono font-bold">
-                100% MahaRERA Verified · 0% Brokerage
+                4.8 ★ (202 Reviews) · Open 24 Hours
               </span>
               <h4 className="font-serif text-3xl sm:text-4xl text-[#111111]">
                 Interested in {project.title}?
               </h4>
               <p className="text-xs sm:text-sm text-[#111111]/85 font-sans leading-relaxed">
-                Schedule an assisted site visit with an Al-Barkat property advisor or visit our office at Apna Bazar Rd, Dhake Colony in Andheri West to review verified options.
+                Connect with Bhardwaj Properties at 14th Avenue, Gaur City 2, Ghaziabad – 201009 (+91 85068 67107) to arrange a site visit or review budget-based options.
               </p>
             </div>
 
@@ -301,9 +305,9 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
               <Button
                 variant="glass"
                 size="md"
-                href={getWhatsAppUrl(`Hi Al-Barkat Estate Agents, I am interested in ${project.title} (${project.location}) and would like to review property details and book an assisted visit.`)}
+                href={getWhatsAppUrl(`Hi Bhardwaj Properties, I am interested in ${project.title} (${project.location}) and would like to review details and book a visit.`)}
                 target="_blank"
-                className="font-semibold text-center"
+                className="font-semibold text-center text-[#111111] border-[#111111]/25 bg-[#FAF8EE]/80"
               >
                 Ask on WhatsApp
               </Button>
