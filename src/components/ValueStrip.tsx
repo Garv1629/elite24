@@ -6,27 +6,27 @@ export const ValueStrip: React.FC = () => {
   const credentials = [
     {
       icon: Award,
-      title: "5.0 Verified Rating",
-      subtitle: `${STUDIO_INFO.rating.count} Client Reviews`,
-      detail: "Client satisfaction across Bavdhan, Baner & Hinjawadi"
+      title: "4.8 Google Rating",
+      subtitle: `${STUDIO_INFO.rating.count} Verified Reviews`,
+      detail: "Trusted Real Estate Consultant across Gaur City 2 & Noida Extension"
     },
     {
       icon: ShieldCheck,
-      title: "100% MahaRERA",
-      subtitle: "MahaRERA: A52100003268",
-      detail: "Statutory title deed & 70% escrow account verification"
+      title: "Business Contact",
+      subtitle: "Piyush Bhardwaj",
+      detail: "Mentioned in customer reviews (ownership not independently verified)"
     },
     {
       icon: Clock,
-      title: "0% Brokerage",
-      subtitle: "Direct Builder Pricing",
-      detail: "Zero agency fees for homebuyers on primary inventories"
+      title: "Operating Hours",
+      subtitle: "Open 24 Hours",
+      detail: "Round-the-clock Property Search & Budget-Based Assistance"
     },
     {
       icon: MapPin,
-      title: "Registered Office",
-      subtitle: "U-7 Runwal Platinum",
-      detail: "Bavdhan, Pune · In-person advisory & site coordination"
+      title: "Prime Location",
+      subtitle: "14th Avenue, Gaur City 2",
+      detail: "Ghaziabad, Uttar Pradesh – 201009 · Noida Extension region"
     }
   ];
 

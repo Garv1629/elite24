@@ -28,7 +28,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
               <span className="italic font-serif text-[#E09290]">worth calling your own?</span>
             </h3>
             <p className="text-sm text-[#F2EED8]/75 font-light font-sans">
-              Visit our registered office at U-7 Runwal Platinum in Bavdhan, Pune, or schedule an assisted site visit across Baner, Bavdhan, Balewadi & Hinjawadi.
+              Visit our office at Apna Bazar Rd, Dhake Colony, Sahakar Nagar, Azad Nagar, Andheri West, Mumbai, or schedule an assisted property visit across Andheri West, Lokhandwala & Versova.
             </p>
           </div>
 
@@ -66,10 +66,10 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
               </p>
             </div>
             <p className="text-xs text-[#F2EED8]/75 font-light max-w-sm leading-relaxed font-sans">
-              Zero-brokerage property consulting, direct builder pricing, and MahaRERA-verified luxury residences across Pune's prime residential corridors.
+              Trusted real estate agency, flat finding, budget-friendly homes, and residential property advisory across Andheri West and Western Suburbs of Mumbai.
             </p>
             <div className="pt-2 text-[11px] text-[#E09290] font-mono font-bold">
-              MahaRERA: A52100003268 · 100% Verified Properties
+              Google Maps: 4.7 ★ (102 Reviews) · Real Estate Agent
             </div>
           </div>
 
@@ -79,12 +79,12 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
               Prime Micro-Markets
             </p>
             <ul className="space-y-2 text-xs text-[#F2EED8]/70">
-              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Bavdhan Corridor</a></li>
-              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Baner Platinum Belt</a></li>
-              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Balewadi High Street</a></li>
-              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Hinjawadi IT Park</a></li>
-              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Wakad Growth Zone</a></li>
-              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Kharadi & East Pune</a></li>
+              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Dhake Colony & Apna Bazar</a></li>
+              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Azad Nagar Corridor</a></li>
+              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Lokhandwala Complex</a></li>
+              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Sahakar Nagar & D.N. Nagar</a></li>
+              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Versova & Beach Corridor</a></li>
+              <li><a href="#materials" className="hover:text-[#E09290] transition-colors">Andheri West Prime</a></li>
             </ul>
           </div>
 
@@ -94,24 +94,24 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
               Advisory Services
             </p>
             <ul className="space-y-2 text-xs text-[#F2EED8]/70">
-              <li><a href="#services" className="hover:text-[#E09290] transition-colors">Zero-Brokerage Advisory</a></li>
-              <li><a href="#services" className="hover:text-[#E09290] transition-colors">MahaRERA Due Diligence</a></li>
+              <li><a href="#services" className="hover:text-[#E09290] transition-colors">Flat Finding & Advisory</a></li>
+              <li><a href="#services" className="hover:text-[#E09290] transition-colors">Property Verification & NOC</a></li>
               <li><a href="#services" className="hover:text-[#E09290] transition-colors">Assisted Site Visits</a></li>
               <li><a href="#estimator" className="hover:text-[#E09290] transition-colors">Budget & Price Estimator</a></li>
-              <li><a href="#services" className="hover:text-[#E09290] transition-colors">Home Loan Assistance</a></li>
-              <li><a href="tel:+918856947020" className="hover:text-[#E09290] transition-colors">Direct Phone Desk</a></li>
+              <li><a href="#services" className="hover:text-[#E09290] transition-colors">Move-In & Handover Support</a></li>
+              <li><a href={`tel:${STUDIO_INFO.phone}`} className="hover:text-[#E09290] transition-colors">Direct Desk ({STUDIO_INFO.displayPhone})</a></li>
             </ul>
           </div>
 
           {/* Location & Contact */}
           <div className="space-y-3 font-sans">
             <p className="text-[11px] uppercase tracking-[0.2em] text-[#F2EED8] font-bold font-mono">
-              Registered Office
+              Office Address
             </p>
             <p className="text-xs text-[#F2EED8]/85 leading-relaxed">
-              U-7 Runwal Platinum, <br />
-              NDA Road, Bavdhan, <br />
-              Pune, Maharashtra 411021
+              Apna Bazar Rd, Dhake Colony, <br />
+              Sahakar Nagar, Azad Nagar, <br />
+              Andheri West, Mumbai 400053
             </p>
             <p className="text-[11px] text-[#F2EED8]/60 pt-1 font-mono">
               Mon – Sun: 10:00 AM – 7:30 PM
@@ -120,17 +120,17 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
               {STUDIO_INFO.displayPhone}
             </p>
             <p className="text-[11px] text-[#E09290] pt-1 font-mono">
-              <a href="https://elite24.co/" target="_blank" rel="noopener noreferrer" className="hover:underline">
-                https://elite24.co/
+              <a href="https://maps.google.com/?q=Al-Barkat+Estate+Agents+Andheri+West+Mumbai" target="_blank" rel="noopener noreferrer" className="hover:underline">
+                Google Maps Profile ↗
               </a>
             </p>
           </div>
         </div>
 
-        {/* MahaRERA Compliance and Statutory Legal Disclaimer */}
+        {/* Legal Disclaimer */}
         <div className="pt-10 border-t border-[#F2EED8]/10 space-y-4 font-sans text-[11px] leading-relaxed text-[#F2EED8]/60">
           <p>
-            <strong className="text-[#F2EED8]/90 font-semibold">MahaRERA Compliance & Statutory Disclaimer:</strong> Elite24 Property Consulting Company is an authorized real estate consulting and channel partner firm registered under the Maharashtra Real Estate Regulatory Authority (MahaRERA Registration No: <span className="text-[#E09290] font-mono font-bold">A52100003268</span>). Registered Office: U-7 Runwal Platinum, Bavdhan, Pune, Maharashtra 411021. Elite24 provides 100% MahaRERA-verified zero-brokerage advisory on primary developer inventories with direct builder pricing. All project details, floor plans, configurations, carpet areas, prices, and possession timelines are sourced directly from registered builders and are subject to statutory verification under MahaRERA guidelines. Prices mentioned are indicative starting rates and exclude statutory stamp duty, registration charges, and government taxes.
+            <strong className="text-[#F2EED8]/90 font-semibold">Al-Barkat Estate Agents:</strong> Al-Barkat Estate Agents (अल-बरकत एस्टेट एजेंट्स) is a premier real estate advisory firm located at Apna Bazar Rd, Dhake Colony, Sahakar Nagar, Azad Nagar, Andheri West, Mumbai, Maharashtra 400053. Rated 4.7 stars across 102 verified reviews, specializing in flat finding, budget-friendly homes, studio apartments, and residential properties across Andheri West and Mumbai's Western Suburbs. Contact: 083691 32945.
           </p>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2 pt-1 text-[11px] text-[#F2EED8]/75">
             <button
@@ -147,27 +147,20 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
               Terms of Service
             </button>
             <span className="text-[#F2EED8]/25">·</span>
-            <button
-              onClick={() => setActiveLegalModal('rera')}
-              className="hover:text-[#E09290] transition-colors underline-offset-4 hover:underline cursor-pointer"
-            >
-              MahaRERA Registration (A52100003268)
-            </button>
-            <span className="text-[#F2EED8]/25">·</span>
             <a
-              href="https://elite24.co/"
+              href="https://maps.google.com/?q=Al-Barkat+Estate+Agents+Andheri+West+Mumbai"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-[#E09290] transition-colors underline-offset-4 hover:underline"
             >
-              Official Website: elite24.co ↗
+              Verified Google Listing (4.7 ★) ↗
             </a>
           </div>
         </div>
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-[#F2EED8]/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] font-sans">
-          <p>© {new Date().getFullYear()} Elite24 Property Consulting Company. All rights reserved. MahaRERA Registration No: A52100003268. Registered Office: U-7 Runwal Platinum, Bavdhan, Pune 411021.</p>
+          <p>© {new Date().getFullYear()} Al-Barkat Estate Agents. All rights reserved. Apna Bazar Rd, Dhake Colony, Sahakar Nagar, Azad Nagar, Andheri West, Mumbai 400053. Phone: 083691 32945.</p>
 
           <button
             onClick={scrollToTop}
@@ -202,16 +195,16 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
                 </h3>
                 <div className="space-y-3 text-xs text-[#111111]/80 leading-relaxed">
                   <p>
-                    <strong>Elite24 Property Consulting Company</strong> operates in accordance with applicable data privacy regulations across India. We collect only necessary contact information (name, phone number, email address, and property preferences) submitted voluntarily through our consultation forms, phone inquiries, and WhatsApp channels.
+                    <strong>Al-Barkat Estate Agents</strong> operates in accordance with applicable data privacy regulations across India. We collect only necessary contact information (name, phone number, email address, and property preferences) submitted voluntarily through our consultation forms, phone inquiries, and WhatsApp channels.
                   </p>
                   <p>
-                    <strong>Purpose of Data Collection:</strong> Your data is used exclusively to facilitate personalized real estate advisory, schedule assisted developer sales lounge visits, share RERA-verified cost sheets, and provide home loan assistance.
+                    <strong>Purpose of Data Collection:</strong> Your data is used exclusively to facilitate personalized real estate advisory, flat finding, schedule property visits, and assist with landlord conversations.
                   </p>
                   <p>
                     <strong>No Spam or Third-Party Reselling:</strong> We do not sell, rent, or distribute your private contact details to unverified third-party brokers or external marketing agencies.
                   </p>
                   <p>
-                    <strong>Contact:</strong> For privacy requests or data deletion, reach out to <a href="mailto:connect@elite24.co" className="text-[#E09290] underline">connect@elite24.co</a> or visit our registered office at U-7 Runwal Platinum, Bavdhan, Pune, 411021.
+                    <strong>Contact:</strong> For privacy requests or queries, reach out to <a href="tel:08369132945" className="text-[#E09290] underline">083691 32945</a> or visit our office at Apna Bazar Rd, Dhake Colony, Sahakar Nagar, Azad Nagar, Andheri West, Mumbai, Maharashtra 400053.
                   </p>
                 </div>
               </div>
@@ -224,20 +217,17 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
                   <span>Terms of Service</span>
                 </div>
                 <h3 className="font-serif text-3xl text-[#111111]">
-                  Advisory & Channel Partnership Terms
+                  Real Estate Advisory Terms
                 </h3>
                 <div className="space-y-3 text-xs text-[#111111]/80 leading-relaxed">
                   <p>
-                    <strong>Zero-Brokerage Guarantee:</strong> Elite24 Property Consulting Company provides 100% zero-brokerage buyer advisory services for primary market developer inventories in Pune. Homebuyers incur zero consulting, advisory, or agency charges.
+                    <strong>Professional Advisory:</strong> Al-Barkat Estate Agents provides dedicated real estate agent services for residential flats, studio apartments, and house hunting across Andheri West and Mumbai's Western Suburbs.
                   </p>
                   <p>
-                    <strong>Channel Partner Role:</strong> Elite24 operates as an authorized real estate channel partner and consultant for institutional Grade-A builders under MahaRERA registration number <strong>A52100003268</strong>.
+                    <strong>Client Advocacy:</strong> Our team, led by Mr. Mohammed Saud, represents clients with utmost courtesy, attentive communication, and honest landlord negotiations.
                   </p>
                   <p>
-                    <strong>Developer Sanctions & Pricing:</strong> All project layouts, unit availability, carpet areas, and prices are subject to developer allotment terms and statutory approvals. Elite24 coordinates direct developer pricing without intermediary markups.
-                  </p>
-                  <p>
-                    <strong>Jurisdiction:</strong> All real estate advisory transactions and disputes are governed under the jurisdiction of courts in Pune, Maharashtra.
+                    <strong>Jurisdiction:</strong> All real estate advisory transactions and inquiries are governed under the jurisdiction of courts in Mumbai, Maharashtra.
                   </p>
                 </div>
               </div>
@@ -247,30 +237,28 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
               <div className="space-y-5 text-left font-sans">
                 <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-[0.25em] text-[#E09290] font-bold">
                   <ShieldCheck className="w-4 h-4" />
-                  <span>MahaRERA Compliance</span>
+                  <span>Real Estate Agent Verification</span>
                 </div>
                 <h3 className="font-serif text-3xl text-[#111111]">
-                  MahaRERA Registration Details
+                  Agency Details
                 </h3>
                 <div className="space-y-3 text-xs text-[#111111]/80 leading-relaxed">
                   <div className="p-4 bg-[#F2EED8] rounded-xl border border-[#111111]/10 space-y-1">
-                    <p className="font-mono text-xs text-[#111111]"><strong>Entity Name:</strong> Elite24 Property Consulting Company</p>
-                    <p className="font-mono text-xs text-[#E09290] font-bold"><strong>Agent Registration No:</strong> A52100003268</p>
-                    <p className="font-mono text-xs text-[#111111]"><strong>Registered Office:</strong> U-7 Runwal Platinum, Bavdhan, Pune, 411021</p>
-                    <p className="font-mono text-xs text-[#111111]"><strong>Official Portal:</strong> <a href="https://elite24.co/" target="_blank" rel="noopener noreferrer" className="underline">https://elite24.co/</a></p>
+                    <p className="font-mono text-xs text-[#111111]"><strong>Agency Name:</strong> Al-Barkat Estate Agents (अल-बरकत एस्टेट एजेंट्स)</p>
+                    <p className="font-mono text-xs text-[#E09290] font-bold"><strong>Rating:</strong> 4.7 ★ (102 Google Reviews)</p>
+                    <p className="font-mono text-xs text-[#111111]"><strong>Office Address:</strong> Apna Bazar Rd, Dhake Colony, Sahakar Nagar, Azad Nagar, Andheri West, Mumbai, Maharashtra 400053</p>
+                    <p className="font-mono text-xs text-[#111111]"><strong>Plus Code:</strong> 4RHJ+6W Mumbai, Maharashtra</p>
+                    <p className="font-mono text-xs text-[#111111]"><strong>Phone:</strong> 083691 32945</p>
                   </div>
                   <p>
-                    Under the Real Estate (Regulation and Development) Act, 2016, Elite24 audits every project before recommending it to buyers, confirming:
+                    Al-Barkat Estate Agents assists clients across Andheri West and Western Suburbs with:
                   </p>
                   <ul className="list-disc pl-5 space-y-1">
-                    <li>Valid MahaRERA registration and project sanction numbers</li>
-                    <li>70% statutory escrow account adherence for construction funds</li>
-                    <li>Commencement Certificates (CC) and municipal approvals</li>
-                    <li>Clear title reports and statutory possession milestones</li>
+                    <li>Budget-friendly 1, 2, 3 BHK & studio apartment searches</li>
+                    <li>Direct landlord coordination and courteous negotiation</li>
+                    <li>Verified residential society options</li>
+                    <li>Dedicated advisory from Mr. Mohammed Saud</li>
                   </ul>
-                  <p className="text-[11px] text-[#111111]/60 pt-2 font-mono">
-                    Verify certificates on the official MahaRERA portal: <a href="https://maharera.mahaonline.gov.in" target="_blank" rel="noopener noreferrer" className="text-[#E09290] underline">maharera.mahaonline.gov.in</a>
-                  </p>
                 </div>
               </div>
             )}

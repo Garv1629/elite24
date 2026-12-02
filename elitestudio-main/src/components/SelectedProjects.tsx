@@ -47,7 +47,7 @@ export const SelectedProjects: React.FC<SelectedProjectsProps> = ({
               </span>
               <span className="text-[#111111]/25">|</span>
               <span className="text-[10px] uppercase tracking-[0.2em] text-[#E09290] font-mono">
-                PUNE PRIME 2025–2027
+                ANDHERI WEST & MUMBAI 2025–2027
               </span>
             </div>
             <h2 className="font-serif text-4xl sm:text-6xl lg:text-7xl text-[#111111] font-normal leading-[1.03]">
@@ -55,7 +55,7 @@ export const SelectedProjects: React.FC<SelectedProjectsProps> = ({
               <span className="italic font-serif text-[#111111]/50">by verified pedigree.</span>
             </h2>
             <p className="text-base sm:text-lg text-[#111111]/80 font-light font-sans">
-              A curated collection of MahaRERA-verified luxury projects and sky mansions across Bavdhan, Baner, Balewadi & Hinjawadi.
+              A curated collection of verified residential flats and studio apartments across Andheri West, Lokhandwala, Azad Nagar & Versova.
             </p>
           </div>
 

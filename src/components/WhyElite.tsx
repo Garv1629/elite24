@@ -10,24 +10,24 @@ interface WhyEliteProps {
 export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
   const pillars = [
     {
-      title: "Guaranteed 0% Brokerage",
-      tagline: "Direct builder transactions with ₹0 agency fee.",
-      description: "We charge zero commission to homebuyers. Our compensation is paid directly by institutional developers as authorized channel partners without adding a single rupee to your cost."
+      title: "Open 24 Hours",
+      tagline: "Always available when you need assistance.",
+      description: "Bhardwaj Properties operates 24 hours so you can reach out at +91 85068 67107 or WhatsApp anytime for property search and rental inquiries."
     },
     {
-      title: "100% MahaRERA Verified",
-      tagline: "Registration: A52100003268.",
-      description: "Every listed project undergoes strict statutory audits: Commencement Certificates, clear title ownership, sanction plans, and 70% escrow account compliance."
+      title: "4.8 Google Rating",
+      tagline: "202 Verified Reviews.",
+      description: "Rated 4.8 out of 5 across 202 reviews on Google for residential flat rentals, 1 BHK flats, and office space assistance in Gaur City 2."
     },
     {
-      title: "Direct Builder Pricing",
-      tagline: "Transparent cost sheets with zero markups.",
-      description: "Gain direct access to genuine developer price sheets, launch payment schemes, and builder negotiations without intermediary interference."
+      title: "Budget-Based Assistance",
+      tagline: "Properties matched to your exact budget.",
+      description: "Dedicated budget-based property assistance ensuring you only view practical residential flats and office spaces that fit your target budget."
     },
     {
-      title: "Pune Micro-Market Focus",
-      tagline: "Bavdhan, Baner, Balewadi & Hinjawadi.",
-      description: "Deep neighborhood expertise across Western Pune. From infrastructure impacts like Pune Metro Line 3 to hyper-local capital appreciation patterns."
+      title: "Gaur City 2 Focus",
+      tagline: "14th Avenue & Noida Extension Region.",
+      description: "Focused local knowledge across 14th Avenue, Gaur City 2, Ghaziabad – 201009, and surrounding Noida Extension corridors."
     }
   ];
 
@@ -40,15 +40,15 @@ export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
             <div className="flex items-center gap-3">
               <span className="w-2.5 h-2.5 rounded-full bg-[#E09290]" />
               <span className="text-xs uppercase tracking-[0.25em] text-[#111111]/70 font-semibold font-sans">
-                Chapter 06 · Verified Advisory Principles
+                Chapter 06 · Real Estate Consultant Principles
               </span>
             </div>
             <h2 className="font-serif text-4xl sm:text-6xl lg:text-7xl text-[#111111] font-normal leading-[1.05]">
               Advised transparently. <br />
-              <span className="italic font-serif text-[#111111]/60">Purchased with certainty.</span>
+              <span className="italic font-serif text-[#111111]/60">Chosen with certainty.</span>
             </h2>
             <p className="text-base sm:text-lg text-[#111111]/80 font-light leading-relaxed font-sans">
-              Elite24 Property Consulting Company pairs deep Pune micro-market intelligence with strict MahaRERA due diligence and direct builder pricing.
+              Bhardwaj Properties pairs local Gaur City 2 and Noida Extension knowledge with responsive, budget-based property search assistance.
             </p>
           </div>
 
@@ -75,7 +75,7 @@ export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
 
                 <div className="pt-4 border-t border-[#111111]/10 flex items-center gap-2 text-[11px] text-[#111111]/60 font-mono">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#E09290]" />
-                  <span>Guaranteed Elite24 Standard</span>
+                  <span>Bhardwaj Properties Standard</span>
                 </div>
               </div>
             ))}
@@ -87,20 +87,20 @@ export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
           <div className="lg:col-span-6 space-y-6">
             <div className="space-y-2">
               <span className="text-xs uppercase tracking-[0.25em] text-[#E09290] block font-mono font-bold">
-                The Elite24 Philosophy
+                About Bhardwaj Properties
               </span>
               <h3 className="font-serif text-3xl sm:text-5xl text-[#111111] leading-tight">
                 Behind every home <br />
-                <span className="italic font-serif text-[#111111]/60">is a family's future.</span>
+                <span className="italic font-serif text-[#111111]/60">is the right guidance.</span>
               </h3>
             </div>
 
             <p className="text-sm sm:text-base text-[#111111]/85 font-light leading-relaxed font-sans">
-              Elite24 Property Consulting Company is a Pune-based real estate advisory firm specializing in primary residential developments, new launches, and luxury residences across West Pune. Backed by MahaRERA Registration A52100003268, we bring institutional clarity, verified developer track records, and zero-brokerage advisory together under one roof.
+              Bhardwaj Properties (भारद्वाज प्रोपर्टीज) is a Real Estate Consultant specializing in Residential Flat Rentals, 1 BHK Flat Rentals, Property Search Assistance, Budget-Based Property Assistance, and Office Space Assistance across Gaur City 2 and the Noida Extension region. Rated 4.8/5 across 202 Google reviews and open 24 hours.
             </p>
 
             <p className="text-xs sm:text-sm text-[#111111]/65 leading-relaxed font-sans">
-              We operate our registered office at <strong className="text-[#111111] font-semibold">U-7 Runwal Platinum, Bavdhan, Pune, 411021</strong>. Unlike unorganized brokers who push speculative projects, our certified property advisors provide unbiased comparisons across Grade-A builders including Goel Ganga, Kolte Patil, Rohan Builders, and VTP Realty.
+              We are located at <strong className="text-[#111111] font-semibold">14th Avenue, Gaur City 2, Ghaziabad, Uttar Pradesh – 201009, India</strong>. Business contact: Piyush Bhardwaj (name mentioned in customer reviews; ownership not independently verified). Listed on WhatsApp, Facebook, and Google Maps.
             </p>
 
             <div className="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -117,6 +117,7 @@ export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
                 variant="glass"
                 size="md"
                 href="#studio"
+                className="text-[#111111] border-[#111111]/20 bg-[#FAF8EE]/75"
               >
                 View Office Details
               </Button>
@@ -130,25 +131,25 @@ export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
               sizes="(max-width: 768px) 100vw, 600px"
               loading="lazy"
               decoding="async"
-              alt="Elite24 Property Consulting Office in Bavdhan Pune"
+              alt="Bhardwaj Properties Office in Gaur City 2 Ghaziabad"
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/80 via-transparent to-transparent" />
             <div className="absolute bottom-6 left-6 right-6 flex items-end justify-between">
               <div>
                 <p className="text-xs uppercase tracking-widest text-[#E09290] font-mono font-bold">
-                  Registered Corporate Office
+                  Office Location
                 </p>
                 <p className="font-serif text-xl text-[#F2EED8]">
-                  U-7 Runwal Platinum
+                  14th Avenue, Gaur City 2
                 </p>
                 <p className="text-xs text-[#F2EED8]/70 font-sans">
-                  Bavdhan, Pune, Maharashtra 411021
+                  Ghaziabad, Uttar Pradesh – 201009, India
                 </p>
               </div>
 
               <div className="glass-badge text-xs text-[#111111] px-4 py-1.5 font-mono font-bold rounded-full">
-                MahaRERA A52100003268
+                4.8 ★ (202 Reviews)
               </div>
             </div>
           </div>

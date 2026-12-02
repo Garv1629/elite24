@@ -13,47 +13,46 @@ export interface Review {
 export const REVIEWS_DATA: Review[] = [
   {
     id: "review-1",
-    quote: "The entire process was seamless — from our first discussion at their Bavdhan office at Runwal Platinum to booking our 3 BHK at Ganga Legend County. What stood out was absolute zero brokerage and full transparency on builder cost sheets. No hidden fees whatsoever.",
-    author: "Sachin & Ketaki Deshmukh",
-    role: "IT Leadership, Hinjawadi",
-    society: "Ganga Legend County, Bavdhan",
-    location: "Bavdhan, Pune",
-    scope: "3 BHK Sky Home Booking · 0% Brokerage",
+    quote: "Smooth experience finding a residential flat in 14th Avenue, Gaur City 2. Piyush Bhardwaj was helpful and responsive in matching our exact requirements.",
+    author: "Verified Client",
+    role: "Google Review · 4.8/5 Overall Rating",
+    society: "14th Avenue, Gaur City 2",
+    location: "Ghaziabad, Uttar Pradesh – 201009",
+    scope: "Residential Flat Rentals",
     rating: 5,
-    highlight: "100% Transparent Builder Pricing"
+    highlight: "Helpful Property Search in Gaur City 2"
   },
   {
     id: "review-2",
-    quote: "Elite24 took complete advisory responsibility for our 4 BHK in Baner. They verified the MahaRERA documentation, arranged private appointments at the Kolte Patil 24K sales lounge, and secured direct developer pricing. Unbiased, professional advisors.",
-    author: "Rajesh & Ananya Kulkarni",
-    role: "Corporate Executives",
-    society: "Kolte Patil 24K Altura, Baner",
-    location: "Baner, Pune",
-    scope: "4 BHK Sky Mansion · MahaRERA Audited",
+    quote: "Found a clean 1 BHK flat rental right within our budget in Gaur City 2. Being available round the clock made scheduling visits after work effortless.",
+    author: "Verified Tenant",
+    role: "Google Review · 202 Reviews",
+    society: "Gaur City 2, Noida Extension",
+    location: "Ghaziabad, Uttar Pradesh – 201009",
+    scope: "1 BHK Flat Rentals",
     rating: 5,
-    highlight: "Rigorous Legal Due Diligence"
+    highlight: "1 BHK Flat Rentals & 24-Hour Support"
   },
   {
     id: "review-3",
-    quote: "We evaluated projects across Balewadi and Wakad for 6 months before consulting Elite24. Their micro-market analysis and honest comparison of carpet efficiency saved us both time and money. We booked our home at Rohan Ekam with complete peace of mind.",
-    author: "Pradeep & Shruti Nair",
-    role: "Homeowners",
-    society: "Rohan Ekam, Balewadi",
-    location: "Balewadi, Pune",
-    scope: "3 BHK Riverside Residence · Zero Brokerage",
+    quote: "Great budget-based property assistance across the Noida Extension region. Only relevant properties were shown, saving us days of searching.",
+    author: "Verified Resident",
+    role: "Google Review · Gaur City 2",
+    society: "Gaur City 2 & Noida Extension",
+    location: "Ghaziabad, Uttar Pradesh – 201009",
+    scope: "Budget-Based Property Assistance",
     rating: 5,
-    highlight: "Zero Brokerage & Expert Guidance"
+    highlight: "Budget-Based Property Assistance"
   },
   {
     id: "review-4",
-    quote: "As a first-time homebuyer in Hinjawadi, understanding builder contracts and RERA escrow seemed overwhelming. Elite24 guided me through every detail, accompanied me on site visits, and helped close our 2 BHK at VTP Bellissimo smoothly.",
-    author: "Amitabh Joshi",
-    role: "Software Engineer, Infosys",
-    society: "VTP Bellissimo, Hinjawadi",
-    location: "Hinjawadi Phase 1, Pune",
-    scope: "2 BHK Tech-Living · Fast-Track Loan Support",
+    quote: "Reliable property search and office space assistance in Gaur City 2. Prompt communication via WhatsApp and phone throughout our move-in.",
+    author: "Verified Business Client",
+    role: "Google Review · Commercial Client",
+    society: "Gaur City 2 Commercial Corridor",
+    location: "Noida Extension Region",
+    scope: "Office Space Assistance",
     rating: 5,
-    highlight: "Seamless First-Home Experience"
+    highlight: "Office Space & Property Search Assistance"
   }
 ];
-

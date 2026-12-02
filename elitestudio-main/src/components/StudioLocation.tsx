@@ -1,6 +1,6 @@
 import React from 'react';
 import { STUDIO_INFO } from '../data/studioData';
-import { MapPin, Navigation, Clock, Coffee } from 'lucide-react';
+import { MapPin, Navigation, Clock, Coffee, Phone } from 'lucide-react';
 import { Button } from './Button';
 import { getOptimizedImageUrl, getImageSrcSet } from '../utils/imageUrl';
 
@@ -17,14 +17,14 @@ export const StudioLocation: React.FC<StudioLocationProps> = ({ onOpenConsultati
           <div className="flex items-center gap-3">
             <span className="w-2.5 h-2.5 rounded-full bg-[#E09290]" />
             <span className="text-xs uppercase tracking-[0.25em] text-[#111111]/70 font-semibold font-sans">
-              Chapter 09 · Corporate Office & Pune Presence
+              Chapter 09 · Office & Andheri West Presence
             </span>
           </div>
           <h2 className="font-serif text-4xl sm:text-6xl lg:text-7xl text-[#111111] font-normal leading-[1.05]">
             Visit our office.
           </h2>
           <p className="text-base sm:text-lg text-[#111111]/80 font-light leading-relaxed font-sans">
-            Discuss your property requirements with our senior property advisors. Our corporate office at Runwal Platinum in Bavdhan houses our complete archive of verified floor plans, MahaRERA filings, and micro-market intelligence reports.
+            Discuss your property requirements with our senior property advisors. Our office at Apna Bazar Rd, Dhake Colony in Andheri West houses our complete portfolio of verified flats, studio apartments, and residential properties.
           </p>
         </div>
 
@@ -34,11 +34,16 @@ export const StudioLocation: React.FC<StudioLocationProps> = ({ onOpenConsultati
           <div className="lg:col-span-5 bg-[#F2EED8] border border-[#111111]/15 p-8 sm:p-10 flex flex-col justify-between space-y-8 shadow-sm">
             <div className="space-y-6">
               <div className="flex items-center justify-between pb-4 border-b border-[#111111]/15">
-                <span className="font-serif text-2xl sm:text-3xl text-[#111111]">
-                  {STUDIO_INFO.name}
-                </span>
+                <div>
+                  <span className="font-serif text-2xl sm:text-3xl text-[#111111] block">
+                    {STUDIO_INFO.name}
+                  </span>
+                  <span className="text-xs text-[#111111]/70 font-sans">
+                    {STUDIO_INFO.hindiName} · 4.7 ★ (102 reviews)
+                  </span>
+                </div>
                 <span className="text-xs uppercase tracking-wider text-[#E09290] font-mono font-bold">
-                  Bavdhan, Pune
+                  Andheri West, Mumbai
                 </span>
               </div>
 
@@ -51,6 +56,15 @@ export const StudioLocation: React.FC<StudioLocationProps> = ({ onOpenConsultati
                     </p>
                     <p>{STUDIO_INFO.address.line2}</p>
                     <p>{STUDIO_INFO.address.city}, {STUDIO_INFO.address.pincode}</p>
+                    <p className="text-[11px] font-mono text-[#111111]/60 pt-0.5">Plus Code: {STUDIO_INFO.address.plusCode}</p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3 pt-2 border-t border-[#111111]/10">
+                  <Phone className="w-4 h-4 text-[#E09290] mt-0.5 shrink-0" />
+                  <div className="space-y-0.5">
+                    <p className="font-semibold text-[#111111]">Phone Number</p>
+                    <a href={`tel:${STUDIO_INFO.phone}`} className="text-[#111111] font-mono font-bold text-sm hover:text-[#E09290] transition-colors">{STUDIO_INFO.displayPhone}</a>
                   </div>
                 </div>
 
@@ -58,15 +72,15 @@ export const StudioLocation: React.FC<StudioLocationProps> = ({ onOpenConsultati
                   <Clock className="w-4 h-4 text-[#E09290] mt-0.5 shrink-0" />
                   <div className="space-y-0.5">
                     <p className="font-semibold text-[#111111]">Visiting Hours</p>
-                    <p className="text-[#111111]/70">{STUDIO_INFO.hours}</p>
+                    <p className="text-[#111111]/80 font-medium">Open · Closes 7:30 pm (Mon – Sun: 10:00 AM – 7:30 PM)</p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-3 pt-2 border-t border-[#111111]/10">
                   <Coffee className="w-4 h-4 text-[#E09290] mt-0.5 shrink-0" />
                   <div className="space-y-0.5">
-                    <p className="font-semibold text-[#111111]">Property Advisory & Coffee</p>
-                    <p className="text-[#111111]/70">Complimentary 1-on-1 session with our Senior Property Consulting Director.</p>
+                    <p className="font-semibold text-[#111111]">Real Estate Advisor</p>
+                    <p className="text-[#111111]/70">Complimentary 1-on-1 session with Mr Mohammed Saud (Saud) & team.</p>
                   </div>
                 </div>
               </div>
@@ -104,10 +118,10 @@ export const StudioLocation: React.FC<StudioLocationProps> = ({ onOpenConsultati
             <div className="space-y-4">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <span className="text-xs uppercase tracking-[0.2em] text-[#E09290] font-mono font-bold">
-                  Strategic West Pune Location
+                  Strategic Andheri West Location
                 </span>
                 <span className="text-xs text-[#111111]/60 font-mono">
-                  NDA Road / Chandani Chowk Corridor
+                  Apna Bazar Rd / Azad Nagar Corridor
                 </span>
               </div>
 
@@ -118,7 +132,7 @@ export const StudioLocation: React.FC<StudioLocationProps> = ({ onOpenConsultati
                   sizes="(max-width: 768px) 100vw, 700px"
                   loading="lazy"
                   decoding="async"
-                  alt="Runwal Platinum Bavdhan Pune"
+                  alt="Al-Barkat Estate Agents Andheri West Mumbai"
                   className="w-full h-full object-cover opacity-75"
                 />
                 <div className="absolute inset-0 bg-[#111111]/40" />
@@ -129,9 +143,9 @@ export const StudioLocation: React.FC<StudioLocationProps> = ({ onOpenConsultati
                     <MapPin className="w-6 h-6" />
                   </div>
                   <div className="glass-panel px-5 py-2.5 rounded-full shadow-lg">
-                    <p className="font-serif text-lg text-[#111111] font-medium">Elite24 Property Consulting</p>
+                    <p className="font-serif text-lg text-[#111111] font-medium">Al-Barkat Estate Agents</p>
                     <p className="text-[11px] text-[#111111]/70 uppercase tracking-wider font-mono">
-                      U-7 Runwal Platinum · Bavdhan, Pune 411021
+                      Apna Bazar Rd, Dhake Colony · Andheri West, Mumbai 400053
                     </p>
                   </div>
                 </div>
@@ -141,7 +155,7 @@ export const StudioLocation: React.FC<StudioLocationProps> = ({ onOpenConsultati
             {/* Service Coverage Badges */}
             <div className="space-y-2 pt-2 border-t border-[#111111]/10">
               <p className="text-[11px] uppercase tracking-wider text-[#111111]/60 font-mono">
-                Primary Pune Micro-Market Coverage:
+                Primary Mumbai Micro-Market Coverage:
               </p>
               <div className="flex flex-wrap gap-2">
                 {STUDIO_INFO.serviceAreas.map((area) => (

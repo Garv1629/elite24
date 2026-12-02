@@ -19,7 +19,7 @@ export const ConversionSection: React.FC<ConversionSectionProps> = ({ onOpenCons
           sizes="(max-width: 768px) 100vw, 1200px"
           loading="lazy"
           decoding="async"
-          alt="Elite24 Property Consulting luxury residences in Pune"
+          alt="Al-Barkat Estate Agents residential properties in Mumbai"
           className="w-full h-full object-cover scale-105"
         />
         <div className="absolute inset-0 bg-grain opacity-40" />
@@ -42,7 +42,7 @@ export const ConversionSection: React.FC<ConversionSectionProps> = ({ onOpenCons
 
         {/* Supporting Copy */}
         <p className="text-base sm:text-xl md:text-2xl text-[#111111]/80 font-light max-w-2xl mx-auto leading-relaxed font-sans">
-          Tell us your preferred Pune location, budget, and configuration. Visit our registered office at U-7 Runwal Platinum in Bavdhan or schedule an assisted site visit to any Grade-A developer project in Pune.
+          Tell us your preferred Mumbai location, budget, and configuration. Visit our office at Apna Bazar Rd, Dhake Colony in Andheri West or connect directly with Mr. Mohammed Saud and the Al-Barkat team.
         </p>
 
         {/* Primary and Secondary CTA buttons */}
@@ -60,7 +60,7 @@ export const ConversionSection: React.FC<ConversionSectionProps> = ({ onOpenCons
           <Button
             variant="glass"
             size="lg"
-            href={getWhatsAppUrl("Hello Elite24 team, I would like to schedule an advisory consultation for properties in Pune.")}
+            href={getWhatsAppUrl("Hello Al-Barkat team, I would like to schedule an advisory consultation for properties in Andheri West, Mumbai.")}
             target="_blank"
             className="w-full sm:w-auto"
             icon={<MessageCircle className="w-4 h-4 text-[#E09290]" />}
@@ -73,8 +73,8 @@ export const ConversionSection: React.FC<ConversionSectionProps> = ({ onOpenCons
         {/* Verified Location & Contact Strip */}
         <div className="pt-12 border-t border-[#111111]/15 grid grid-cols-1 sm:grid-cols-3 gap-6 text-xs text-[#111111]/70 font-sans">
           <div className="space-y-1 text-center sm:text-left">
-            <p className="text-[#111111] uppercase tracking-wider font-semibold font-mono">Registered Office</p>
-            <p>U-7 Runwal Platinum, Bavdhan, Pune, 411021</p>
+            <p className="text-[#111111] uppercase tracking-wider font-semibold font-mono">Office Location</p>
+            <p>Apna Bazar Rd, Dhake Colony, Andheri West, Mumbai 400053</p>
           </div>
           <div className="space-y-1 text-center">
             <p className="text-[#111111] uppercase tracking-wider font-semibold font-mono">Visiting Hours</p>

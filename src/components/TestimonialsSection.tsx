@@ -27,6 +27,12 @@ export const TestimonialsSection: React.FC = () => {
               What our clients <br />
               <span className="italic text-[#111111]/70">remember.</span>
             </h2>
+            <div className="flex flex-wrap items-center gap-2 pt-2">
+              <span className="text-[11px] bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">Residential Flat Rentals</span>
+              <span className="text-[11px] bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">1 BHK Flat Rentals</span>
+              <span className="text-[11px] bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">Budget-Based Assistance</span>
+              <span className="text-[11px] bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">Office Space Assistance</span>
+            </div>
           </div>
 
           <div className="flex items-center gap-2 self-start md:self-end">
@@ -72,7 +78,7 @@ export const TestimonialsSection: React.FC = () => {
           {/* Review Index Badges */}
           <div className="lg:col-span-4 space-y-4">
             <p className="text-xs uppercase tracking-[0.2em] text-[#111111]/75 font-mono font-bold">
-              Verified Homeowner Stories:
+              Client Highlights · Gaur City 2:
             </p>
             <div className="space-y-2">
               {REVIEWS_DATA.map((rev, idx) => (

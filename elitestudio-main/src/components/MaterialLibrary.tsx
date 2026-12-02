@@ -7,7 +7,7 @@ import { Button } from './Button';
 import { getOptimizedImageUrl, getImageSrcSet } from '../utils/imageUrl';
 
 export const MaterialLibrary: React.FC = () => {
-  const [activeMaterialId, setActiveMaterialId] = useState<string>('bavdhan');
+  const [activeMaterialId, setActiveMaterialId] = useState<string>('dhake-colony');
   const activeMaterial = MATERIALS_DATA.find((m) => m.id === activeMaterialId) || MATERIALS_DATA[0];
 
   return (
@@ -19,11 +19,11 @@ export const MaterialLibrary: React.FC = () => {
             <div className="flex items-center gap-3">
               <span className="w-2 h-2 rounded-full bg-[#E09290]" />
               <span className="text-xs uppercase tracking-[0.25em] text-[#111111]/70 font-semibold font-sans">
-                CHAPTER 04 // PRIME PUNE CORRIDORS
+                CHAPTER 04 // PRIME ANDHERI WEST CORRIDORS
               </span>
               <span className="text-[#111111]/25">|</span>
               <span className="text-[10px] uppercase tracking-[0.2em] text-[#E09290] font-mono">
-                MICRO-MARKETS & PRICE RANGES
+                LOCALITIES & NEIGHBORHOODS
               </span>
             </div>
             <h2 className="font-serif text-4xl sm:text-6xl lg:text-7xl text-[#111111] font-normal leading-[1.03]">
@@ -31,13 +31,13 @@ export const MaterialLibrary: React.FC = () => {
               <span className="italic font-serif text-[#111111]/50">mapped by value.</span>
             </h2>
             <p className="text-base sm:text-lg text-[#111111]/80 font-light font-sans">
-              We analyze Pune's most dynamic residential hubs to provide transparent price ranges, infrastructure growth trends, and verified Grade-A builder developments.
+              We analyze Andheri West and Mumbai's key residential hubs to provide transparent flat options, budget-friendly homes, and verified properties.
             </p>
           </div>
 
           <div className="text-xs text-[#111111]/60 self-start md:self-end font-mono">
-            Corporate Advisory Office at <br />
-            <span className="text-[#111111] font-semibold">U-7 Runwal Platinum, Bavdhan, Pune</span>
+            Advisory Office at <br />
+            <span className="text-[#111111] font-semibold">Apna Bazar Rd, Dhake Colony, Andheri West</span>
           </div>
         </div>
 

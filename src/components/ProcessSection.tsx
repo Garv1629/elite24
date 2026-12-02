@@ -6,33 +6,33 @@ export const ProcessSection: React.FC = () => {
     {
       number: "01",
       title: "DISCOVER",
-      headline: "Consultation & Budget Alignment",
-      description: "We assess your lifestyle needs, preferred micro-markets (Bavdhan, Baner, Balewadi, Hinjawadi), investment horizon, and target configurations.",
-      focus: "Requirement brief & project shortlisting",
+      headline: "Requirement & Budget Alignment",
+      description: "We understand your space needs—whether Residential Flat Rentals, 1 BHK Flat Rentals, or Office Space—and align strictly with your budget in Gaur City 2 & Noida Extension.",
+      focus: "Budget-based property shortlisting",
       icon: Compass
     },
     {
       number: "02",
-      title: "AUDIT",
-      headline: "MahaRERA & Legal Due Diligence",
-      description: "Every shortlisted project is audited against statutory MahaRERA filings (Reg: A52100003268), Commencement Certificates, title deeds, and 70% escrow balances.",
-      focus: "MahaRERA audit & title deed scrutiny",
+      title: "SHORTLIST",
+      headline: "Curated Gaur City 2 Options",
+      description: "Every shortlisted flat or office space across 14th Avenue, Gaur City 2, and Ghaziabad – 201009 is screened for society facilities, connectivity, and transparent terms.",
+      focus: "Property search assistance & clear terms",
       icon: Sparkles
     },
     {
       number: "03",
       title: "INSPECT",
-      headline: "Chaperoned Site & Floorplan Tours",
-      description: "We accompany you on private tours to developer sales lounges, evaluating usable carpet areas, natural sunlight, construction quality, and transparent price sheets.",
-      focus: "Assisted tours & direct builder negotiations",
+      headline: "24-Hour Flexible Site Visits",
+      description: "Being open 24 hours, we coordinate property viewings across Gaur City 2 and the Noida Extension region at your convenience to evaluate layout, ventilation, and amenities.",
+      focus: "Guided visits & owner coordination",
       icon: Wrench
     },
     {
       number: "04",
       title: "HANDOVER",
-      headline: "Allotment, Loan & Key Handover",
-      description: "We facilitate preferred home loan sanctions, coordinate Builder-Buyer Agreements, and provide on-ground assistance during registration and final possession.",
-      focus: "Registration assistance & ₹0 brokerage delivery",
+      headline: "Documentation & Move-In Support",
+      description: "We assist with agreement coordination, society move-in formalities, and key handover so you settle into your flat or office smoothly.",
+      focus: "Smooth relocation & move-in delivery",
       icon: KeyRound
     }
   ];
@@ -57,7 +57,7 @@ export const ProcessSection: React.FC = () => {
               <span className="italic text-[#111111]/60">key handover.</span>
             </h2>
             <p className="text-base sm:text-lg text-[#111111]/80 font-light leading-relaxed font-sans">
-              A structured, transparent four-stage advisory methodology ensuring 100% MahaRERA compliance, direct builder pricing, and zero brokerage.
+              A structured, transparent four-stage process for Residential Flat Rentals, 1 BHK Flat Rentals, Budget-Based Property Search, and Office Space Assistance in Gaur City 2.
             </p>
           </div>
 

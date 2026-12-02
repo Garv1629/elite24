@@ -52,7 +52,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenConsultation, onExploreWork })
             src={getOptimizedImageUrl("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0", 1920, 85)}
             srcSet={getImageSrcSet("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0")}
             sizes="100vw"
-            alt="Elite24 Property Consulting luxury residences in Pune"
+            alt="Al-Barkat Estate Agents residential properties in Andheri West Mumbai"
             className="w-full h-full object-cover object-center brightness-[0.88] contrast-[1.04]"
             loading="eager"
             fetchPriority="high"
@@ -78,6 +78,20 @@ export const Hero: React.FC<HeroProps> = ({ onOpenConsultation, onExploreWork })
         className="relative z-10 max-w-7xl mx-auto w-full my-auto py-12 md:py-24"
       >
         <div className="max-w-5xl space-y-8">
+          {/* Google Maps Verified Agent Pill */}
+          <motion.div
+            initial={{ opacity: 0, y: -10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.1 }}
+            className="inline-flex flex-wrap items-center gap-2.5 px-4 py-2 rounded-full bg-[#111111]/70 backdrop-blur-md border border-[#FAF8ED]/20 text-xs font-mono text-[#FAF8ED]"
+          >
+            <span className="text-[#E09290] font-bold">4.7 ★ (102 reviews)</span>
+            <span className="text-[#FAF8ED]/40">·</span>
+            <span className="font-sans font-medium">Real estate agent</span>
+            <span className="text-[#FAF8ED]/40">·</span>
+            <span className="text-[#FAF8ED]/85">अल-बरकत एस्टेट एजेंट्स</span>
+          </motion.div>
+
           {/* High-Contrast Luxury Serif Headline with Clean Proportional Fit */}
           <h1 className="space-y-2 font-serif text-4xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-[5.5rem] leading-[1.05] tracking-tight font-normal text-[#F2EED8]">
             <span className="block overflow-hidden pb-1">
@@ -112,7 +126,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenConsultation, onExploreWork })
             transition={{ duration: 0.9, delay: 0.5, ease: 'easeOut' }}
             className="text-base sm:text-xl md:text-2xl text-[#F2EED8]/90 font-light max-w-2xl leading-relaxed font-sans"
           >
-            100% MahaRERA verified luxury residences, 0% brokerage advisory, and direct developer pricing across Baner, Bavdhan, Balewadi & Hinjawadi.
+            Trusted real estate agency, flat finding, and verified residential properties across Andheri West, Lokhandwala, Azad Nagar & Versova.
           </motion.p>
 
           {/* CTAs */}

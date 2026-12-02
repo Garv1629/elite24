@@ -1,5 +1,6 @@
 export interface StudioInfo {
   name: string;
+  hindiName?: string;
   tagline: string;
   eyebrow: string;
   reraNumber?: string;
@@ -13,6 +14,7 @@ export interface StudioInfo {
     state: string;
     pincode: string;
     fullAddress: string;
+    plusCode: string;
     googleMapsUrl: string;
   };
   phone: string;
@@ -29,43 +31,44 @@ export interface StudioInfo {
 }
 
 export const STUDIO_INFO: StudioInfo = {
-  name: "Elite24",
-  tagline: "100% MahaRERA Verified. 0% Brokerage.",
-  eyebrow: "PROPERTY CONSULTING · PUNE · MAHARERA A52100003268",
-  reraNumber: "A52100003268",
-  website: "https://elite24.co/",
+  name: "Al-Barkat Estate Agents",
+  hindiName: "अल-बरकत एस्टेट एजेंट्स",
+  tagline: "Trusted Real Estate Agent · Andheri West, Mumbai",
+  eyebrow: "REAL ESTATE AGENT · ANDHERI WEST · MUMBAI",
+  website: "https://maps.google.com/?q=Al-Barkat+Estate+Agents+Andheri+West+Mumbai",
   address: {
-    line1: "U-7 Runwal Platinum",
-    line2: "NDA Road, Bavdhan",
-    mall: "Runwal Platinum",
-    area: "Bavdhan",
-    city: "Pune",
+    line1: "Apna Bazar Rd, Dhake Colony",
+    line2: "Sahakar Nagar, Azad Nagar",
+    mall: "Apna Bazar Rd",
+    area: "Andheri West",
+    city: "Mumbai",
     state: "Maharashtra",
-    pincode: "411021",
-    fullAddress: "U-7 Runwal Platinum, Bavdhan, Pune, Maharashtra 411021",
-    googleMapsUrl: "https://maps.google.com/?q=Runwal+Platinum+Bavdhan+Pune"
+    pincode: "400053",
+    fullAddress: "Apna Bazar Rd, Dhake Colony, Sahakar Nagar, Azad Nagar, Andheri West, Mumbai, Maharashtra 400053",
+    plusCode: "4RHJ+6W Mumbai, Maharashtra",
+    googleMapsUrl: "https://maps.google.com/?q=Al-Barkat+Estate+Agents+Apna+Bazar+Rd+Dhake+Colony+Sahakar+Nagar+Azad+Nagar+Andheri+West+Mumbai+400053"
   },
-  phone: "+918856947020",
-  displayPhone: "+91 88569 47020",
-  whatsappNumber: "918856947020",
-  email: "connect@elite24.co",
+  phone: "+918369132945",
+  displayPhone: "083691 32945",
+  whatsappNumber: "918369132945",
+  email: "contact@albarkatestate.com",
   hours: "Monday – Sunday: 10:00 AM – 7:30 PM",
   rating: {
-    score: 5.0,
-    count: 24,
-    source: "Verified Client Reviews"
+    score: 4.7,
+    count: 102,
+    source: "Google Maps Reviews"
   },
   serviceAreas: [
-    "Bavdhan & Kothrud Corridor",
-    "Baner & Balewadi Prime Residential",
-    "Hinjawadi IT Park & Phase 1-3",
-    "Wakad & Mahalunge Growth Corridors",
-    "Kharadi & East Pune Select Developments"
+    "Andheri West & Lokhandwala",
+    "Azad Nagar & Sahakar Nagar",
+    "Dhake Colony & Apna Bazar",
+    "DN Nagar & Versova Corridor",
+    "Juhu & Western Suburbs Mumbai"
   ]
 };
 
 export const getWhatsAppUrl = (message?: string): string => {
-  const defaultText = "Hello Elite24 team, I am looking for MahaRERA verified properties in Pune and would like to discuss direct builder pricing.";
+  const defaultText = "Hello Al-Barkat Estate Agents team, I am looking for flats and residential properties in Andheri West, Mumbai and would like to connect.";
   const encodedText = encodeURIComponent(message || defaultText);
   return `https://wa.me/${STUDIO_INFO.whatsappNumber}?text=${encodedText}`;
 };

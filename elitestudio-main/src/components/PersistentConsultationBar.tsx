@@ -17,7 +17,7 @@ export const PersistentConsultationBar: React.FC<PersistentConsultationBarProps>
         <Button
           variant="glass"
           size="sm"
-          href={getWhatsAppUrl("Hi Elite24, I would like to consult regarding MahaRERA verified properties in Pune.")}
+          href={getWhatsAppUrl("Hi Al-Barkat Estate Agents, I would like to consult regarding flats and residential properties in Andheri West.")}
           target="_blank"
           className="group text-xs tracking-wider"
           iconPosition="left"
@@ -43,7 +43,7 @@ export const PersistentConsultationBar: React.FC<PersistentConsultationBarProps>
           variant="glass"
           size="sm"
           fullWidth
-          href={getWhatsAppUrl("Hi Elite24, I would like to consult regarding properties in Pune.")}
+          href={getWhatsAppUrl("Hi Al-Barkat Estate Agents, I would like to consult regarding flats and properties in Andheri West.")}
           target="_blank"
           className="font-semibold"
           iconPosition="left"

@@ -11,99 +11,98 @@ export interface ServiceItem {
 
 export const SERVICES_DATA: ServiceItem[] = [
   {
-    id: "zero-brokerage-advisory",
+    id: "residential-flat-rentals",
     number: "01",
-    title: "Zero-Brokerage Primary Advisory",
-    tagline: "Direct builder transactions with 0% brokerage fees.",
-    summary: "We represent the homebuyer with zero consultation or advisory fees on primary developer inventories. Our compensation is paid directly by institutional developers as authorized channel partners without adding a single rupee to your purchase price.",
+    title: "Residential Flat Rentals",
+    tagline: "Verified family and bachelor apartments across Gaur City 2 & Noida Extension.",
+    summary: "Bhardwaj Properties (भारद्वाज प्रोपर्टीज) helps tenants and families find well-maintained residential flat rentals in 14th Avenue, Gaur City 2, and across the Noida Extension region with transparent terms.",
     deliverables: [
-      "Unbiased access to Grade-A developer inventories across West Pune",
-      "Transparent builder cost sheets with no hidden broker markups",
-      "Direct negotiations for exclusive payment plans and subvention schemes",
-      "Zero brokerage guarantee on all under-construction and new launch bookings"
+      "Shortlisted residential flats across Gaur City 2 avenues",
+      "Furnished, semi-furnished, and unfurnished flat rental options",
+      "Transparent rent, security deposit, and maintenance details",
+      "Smooth property visits and owner coordination"
     ],
     specs: [
-      { label: "Advisory Fee", value: "0% Commission (Guaranteed ₹0 Brokerage)" },
-      { label: "Coverage", value: "Grade-A Pune Institutional Builders" },
-      { label: "Pricing Model", value: "Direct Developer Allotment Rates" }
+      { label: "Category", value: "Real Estate Consultant" },
+      { label: "Coverage", value: "Gaur City 2, Noida Extension Region" },
+      { label: "Operating Hours", value: "Open 24 hours" }
     ],
     imageUrl: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
   },
   {
-    id: "maharera-due-diligence",
+    id: "one-bhk-flat-rentals",
     number: "02",
-    title: "MahaRERA Due Diligence & Audits",
-    tagline: "100% verified statutory compliance before you commit capital.",
-    summary: "Rigorous statutory scrutiny for absolute peace of mind. As a MahaRERA-registered consulting firm (Reg: A52100003268), we cross-reference project registrations, 70% statutory escrow account adherence, title clearance certificates, and sanctioned municipal layouts.",
+    title: "1 BHK Flat Rentals",
+    tagline: "Compact, well-connected 1 BHK homes tailored for comfort and convenience.",
+    summary: "Dedicated options for 1 BHK flat rentals in 14th Avenue, Gaur City 2, Ghaziabad – 201009, ideal for working professionals, couples, and individuals seeking gated society living.",
     deliverables: [
-      "MahaRERA project registration and sanctioned floor plan verification",
-      "70% developer escrow account compliance and utilization checks",
-      "Commencement Certificate (CC) and title search audit",
-      "Clear milestone breakdown and realistic possession schedule evaluation"
+      "Curated 1 BHK flat rentals in 14th Avenue & Gaur City 2",
+      "Ready-to-move options with 24/7 security & power backup",
+      "Convenient access to local markets and Noida Extension transit",
+      "Fast viewing schedules available round the clock"
     ],
     specs: [
-      { label: "Regulatory Status", value: "MahaRERA Registered (A52100003268)" },
-      { label: "Audit Scope", value: "Title, CC, 70% Escrow & Layout Sanctions" },
-      { label: "Buyer Assurance", value: "100% Verified Statutory Compliance" }
+      { label: "Consultancy", value: "Bhardwaj Properties" },
+      { label: "Rating", value: "4.8/5 (202 Google Reviews)" },
+      { label: "Address", value: "14th Avenue, Gaur City 2, Ghaziabad 201009" }
     ],
     imageUrl: "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1400&q=85"
   },
   {
-    id: "assisted-site-visits",
+    id: "property-search-assistance",
     number: "03",
-    title: "Assisted Site Visits & Layout Audits",
-    tagline: "Private developer lounge tours with an unbiased expert.",
-    summary: "Never step into a high-pressure builder sales lounge alone. An Elite24 senior property advisor coordinates your private tour, examines carpet area efficiency, inspects sample flat structural quality, and evaluates natural daylight and ventilation orientations.",
+    title: "Property Search Assistance",
+    tagline: "Guided property discovery from first inquiry to final selection.",
+    summary: "Navigating Gaur City 2 and the Noida Extension region is effortless with our dedicated property search assistance. We shortlist matching options, coordinate visits, and keep your search focused.",
     deliverables: [
-      "VIP scheduled appointments at developer experience centers",
-      "Carpet area efficiency calculation (RERA carpet vs. usable area)",
-      "Natural sunlight, ventilation, and floorplate layout inspection",
-      "Objective comparison against adjacent competing micro-market projects"
+      "Requirement mapping for locality, floor, and configuration",
+      "Scheduled property tours across Gaur City 2 & Noida Extension",
+      "Comparison of society amenities and connectivity",
+      "Contact support with Piyush Bhardwaj (mentioned in customer reviews)"
     ],
     specs: [
-      { label: "Chaperoned Visits", value: "Dedicated Senior Property Advisor" },
-      { label: "Transit Logistics", value: "Coordinated Site Logistics across Pune" },
-      { label: "Evaluation", value: "Unbiased Technical & Layout Scrutiny" }
+      { label: "Contact", value: "+91 85068 67107" },
+      { label: "Availability", value: "Open 24 hours" },
+      { label: "Region", value: "Gaur City 2, Noida Extension" }
     ],
     imageUrl: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=85"
   },
   {
-    id: "micro-market-research",
+    id: "budget-based-property-assistance",
     number: "04",
-    title: "Micro-Market Capital Intelligence",
-    tagline: "Data-driven insights across Baner, Bavdhan, Balewadi & Hinjawadi.",
-    summary: "Property purchases should be guided by infrastructure fundamentals, not speculation. We provide detailed micro-market reports evaluating Pune Metro Line 3 corridors, Chandani Chowk flyover impacts, Ring Road arterial developments, and historical capital appreciation rates.",
+    title: "Budget-Based Property Assistance",
+    tagline: "Practical options aligned strictly with your target monthly or purchase budget.",
+    summary: "We filter residential flats, 1 BHK units, and commercial spaces specifically around your budget range so you save time and review only realistic, high-value options in Ghaziabad 201009.",
     deliverables: [
-      "Micro-market price trend analysis across West & East Pune",
-      "Infrastructure impact assessments (Metro Line 3, Ring Road, arterial flyovers)",
-      "Rental yield projections for IT professional tenant corridors",
-      "5-year capital appreciation forecasts based on municipal master plans"
+      "Budget-matched property shortlists without unnecessary upselling",
+      "Clear breakdown of rent, society charges, and deposit terms",
+      "Value comparisons across 14th Avenue and adjacent avenues",
+      "Flexible options for individuals, families, and businesses"
     ],
     specs: [
-      { label: "Micro-Markets", value: "Bavdhan, Baner, Balewadi, Hinjawadi, Wakad" },
-      { label: "Data Modeling", value: "Infrastructure & Price Trend Analysis" },
-      { label: "Orientation", value: "Owner-Occupier & High-Yield Investors" }
+      { label: "Focus", value: "Budget-Based Property Assistance" },
+      { label: "Location", value: "Gaur City 2, Ghaziabad – 201009" },
+      { label: "Online Presence", value: "WhatsApp · Facebook · Google Maps" }
     ],
     imageUrl: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1400&q=85"
   },
   {
-    id: "loan-documentation-support",
+    id: "office-space-assistance",
     number: "05",
-    title: "Home Loan & Registration Support",
-    tagline: "Seamless guidance from sanction to registered sale deed.",
-    summary: "End-to-end transactional peace of mind. We connect you with top banking partners (SBI, HDFC, ICICI, Axis) for fast-track approvals and preferential interest rates, while facilitating complete Builder-Buyer Agreement review and registration at Pune sub-registrar offices.",
+    title: "Office Space Assistance",
+    tagline: "Commercial and workspace solutions in Gaur City 2 & Noida Extension.",
+    summary: "Need a workspace, studio office, or commercial unit? Bhardwaj Properties offers office space assistance across Gaur City 2 and the Noida Extension corridor to help teams set up quickly.",
     deliverables: [
-      "Direct liaison with leading national and private housing finance institutions",
-      "Assistance with loan sanction, eligibility checks, and disbursement stages",
-      "Legal drafting review of Builder-Buyer Agreements (BBA)",
-      "Full on-ground assistance during registration at Pune Sub-Registrar"
+      "Compact office suites and multi-desk commercial spaces",
+      "High-accessibility locations near 14th Avenue & Gaur Chowk",
+      "Budget-aligned commercial lease options",
+      "24/7 phone & WhatsApp assistance at +91 85068 67107"
     ],
     specs: [
-      { label: "Banking Network", value: "SBI, HDFC Bank, ICICI Bank, Axis Bank" },
-      { label: "Legal Scrutiny", value: "Builder-Buyer Agreement Clause Review" },
-      { label: "Closing Service", value: "End-to-End Pune Registration Support" }
+      { label: "Phone Line", value: "+91 85068 67107" },
+      { label: "Hours", value: "Open 24 hours" },
+      { label: "Region", value: "Gaur City 2, Noida Extension" }
     ],
-    imageUrl: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1400&q=85"
+    imageUrl: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1400&q=85"
   }
 ];
-

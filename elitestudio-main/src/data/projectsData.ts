@@ -29,189 +29,165 @@ export interface Project {
 
 export const PROJECTS_DATA: Project[] = [
   {
-    id: "ganga-legend-county",
-    title: "Ganga Legend County",
-    subTitle: "Goel Ganga Developments · Bavdhan",
-    typology: "2, 3 & 3.5 BHK Sky Homes",
-    location: "Bavdhan, Pune",
-    area: "820 – 1,450 sq ft",
-    year: "Possession Dec 2026",
+    id: "dhake-colony-residency",
+    title: "Dhake Colony Residences",
+    subTitle: "Apna Bazar Road · Andheri West",
+    typology: "1, 2 & 3 BHK Flats",
+    location: "Andheri West, Mumbai",
+    area: "480 – 1,250 sq ft",
+    year: "Immediate Move-in Available",
     heroImage: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=80",
     aspect: "wide",
-    brief: "An expansive 30-acre integrated residential landmark nestled against the scenic NDA green belt in Bavdhan. Elite24 provides 0% brokerage advisory, verified title documentation, and direct developer pricing starting at ₹85.50 Lakhs.",
-    direction: "MahaRERA: P52100024567. Direct builder inventory with 70% statutory escrow compliance, dedicated sports arena, and seamless connectivity to Chandani Chowk.",
-    materials: ["Goel Ganga Developments", "MahaRERA P52100024567", "Starting ₹85.50 L", "Possession Dec 2026"],
+    brief: "Centrally positioned in Dhake Colony right on Apna Bazar Road. Al-Barkat Estate Agents provides verified options, direct landlord advocacy, and smooth relocation assistance.",
+    direction: "Prime Andheri West address: 4RHJ+6W Mumbai. Walking distance to Azad Nagar Metro, vibrant markets, and quiet residential colonies.",
+    materials: ["Dhake Colony", "Apna Bazar Rd", "4.7 ★ Rating", "Budget-Friendly"],
     keyFeatures: [
-      "30-acre integrated residential development adjoining NDA green canopy",
-      "Direct builder pricing starting from ₹85.50 Lakhs with 0% brokerage",
-      "3-tier grand clubhouse, Olympic-size sports amenities & sky lounge",
-      "Strategic arterial link to Chandani Chowk, Kothrud & Hinjawadi IT Park"
+      "Direct walking access to Apna Bazar market and daily essentials",
+      "Assisted visits & room setup attention by Mr Mohammed Saud",
+      "Quiet residential society with 24/7 security & water supply",
+      "Seamless connectivity to Azad Nagar Metro & Link Road"
     ],
     rooms: [
       {
-        name: "2 BHK Grand Suite",
-        description: "Smartly configured 820 sq ft layout with zero passage wastage, double-height deck, and direct builder pricing starting at ₹85.50 L.",
+        name: "Studio & 1 BHK Smart Flat",
+        description: "Well-ventilated layout with functional kitchenette and pleasant natural light, perfect for working professionals.",
         imageUrl: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80",
-        details: ["820 sq ft RERA Carpet", "Starting from ₹85.50 Lakhs", "Hill & Forest Facing Balcony"]
+        details: ["480 sq ft Usable Carpet", "Ready to Move", "Immediate Possession"]
       },
       {
-        name: "3 BHK Luxury Sky Home",
-        description: "Spacious 1,150 sq ft residence featuring expansive living and dining layout with panoramic green views of the NDA hills.",
+        name: "2 BHK Spacious Home",
+        description: "Spacious living and dining layout with master bedroom wardrobe and cross ventilation.",
         imageUrl: "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80",
-        details: ["1,150 sq ft RERA Carpet", "Starting from ₹1.18 Cr", "Master bedroom with walk-in wardrobe"]
+        details: ["750 sq ft Usable Carpet", "Budget-Friendly Terms", "Family Society"]
       },
       {
-        name: "3.5 BHK Imperial Sky Residence",
-        description: "Premium 1,450 sq ft layout with dedicated home office/study room and private foyer for corporate executives.",
+        name: "3 BHK Family Suite",
+        description: "Expansive 3-bedroom apartment with dedicated balconies, ideal for families seeking long-term living.",
         imageUrl: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1200&q=80",
-        details: ["1,450 sq ft RERA Carpet", "Starting from ₹1.45 Cr", "Dedicated work-from-home study"]
-      },
-      {
-        name: "Clubhouse & Sports Arena",
-        description: "Over 40,000 sq ft of indoor and outdoor sports facilities, swimming pool, and private screening theater.",
-        imageUrl: "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=1200&q=80",
-        details: ["Olympic-length swimming pool", "Tennis & Squash Courts", "Grand banquet lawn"]
+        details: ["1,250 sq ft Usable Carpet", "Reserved Parking", "Peaceful Colony"]
       }
     ],
     testimonial: {
-      quote: "Elite24 made buying our home in Bavdhan completely transparent. Zero brokerage, honest comparison of floor plans, and direct builder price negotiation.",
-      client: "Sachin & Ketaki Deshmukh",
-      society: "Ganga Legend County, Bavdhan"
+      quote: "My house hunt was smooth. Saud was very courteous and pleasant in his conversations. I find that a rare quality in the real estate world. Highly recommend them.",
+      client: "Victor Pillai",
+      society: "Dhake Colony, Andheri West"
     }
   },
   {
-    id: "kolte-patil-24k-altura",
-    title: "Kolte Patil 24K Altura",
-    subTitle: "Kolte Patil Developers · Baner Prime",
-    typology: "3 & 4 BHK Sky Mansions",
-    location: "Baner, Pune",
-    area: "1,420 – 2,150 sq ft",
-    year: "Possession Mar 2027",
+    id: "lokhandwala-heights",
+    title: "Lokhandwala Heights",
+    subTitle: "Lokhandwala Complex · Andheri West",
+    typology: "2, 3 & 4 BHK Residences",
+    location: "Lokhandwala, Mumbai",
+    area: "850 – 1,850 sq ft",
+    year: "Ready to Move",
     heroImage: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1600&q=80",
     aspect: "portrait",
-    brief: "An ultra-luxury residential address in high-demand Baner crafted by Kolte Patil's signature 24K division. Tailored for corporate leaders and tech entrepreneurs seeking bespoke high-rise living with private foyer access.",
-    direction: "MahaRERA: P52100049978. Direct developer allotment with certified title clearances, 100% statutory escrow compliance, and transparent builder payment schedules starting from ₹1.65 Cr.",
-    materials: ["Kolte Patil Developers", "MahaRERA P52100049978", "Starting ₹1.65 Cr", "Possession Mar 2027"],
+    brief: "An upscale residential address in Lokhandwala Complex offering spacious layouts, high-street dining proximity, and dedicated real estate guidance by Al-Barkat Estate Agents.",
+    direction: "Cosmopolitan community living close to Joggers Park, high-street cafes, and premier Mumbai entertainment hubs.",
+    materials: ["Lokhandwala Complex", "Andheri West", "Verified Society", "Prime Location"],
     keyFeatures: [
-      "Panoramic Baner hill views with private high-speed elevator access",
-      "24K signature concierge amenities, infinity pool & rooftop deck",
-      "Guaranteed direct developer pricing with zero brokerage charge",
-      "Walking distance to high-street retail, dining & Balewadi High Street"
+      "Steps from Lokhandwala market and celebrity high-street dining",
+      "Modern gated society with lift, security & reserved parking",
+      "Courteous landlord negotiations and transparent agreement terms",
+      "Top choice for media executives, artists, and families"
     ],
     rooms: [
       {
-        name: "3 BHK Signature Sky Mansion",
-        description: "1,420 sq ft of refined architectural luxury with 11-foot clear ceiling height and imported marble flooring.",
+        name: "2 BHK Contemporary Apartment",
+        description: "Tastefully finished 2 BHK residence with imported marble flooring and modular kitchen.",
         imageUrl: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80",
-        details: ["1,420 sq ft RERA Carpet", "Starting from ₹1.65 Cr", "Private entrance foyer"]
+        details: ["850 sq ft Carpet", "Modern Society", "24/7 Security"]
       },
       {
-        name: "4 BHK Presidential Sky Suite",
-        description: "Expansive 2,150 sq ft residence featuring double master suites, wrap-around sundeck, and servant quarters.",
+        name: "3 BHK Premium Residence",
+        description: "Expansive 3 BHK home featuring double master suites, open city views, and dedicated parking.",
         imageUrl: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
-        details: ["2,150 sq ft RERA Carpet", "Starting from ₹2.45 Cr", "Servant quarters with separate entry"]
-      },
-      {
-        name: "Rooftop Sky Lounge & Deck",
-        description: "Commanding 360-degree views of the Pune skyline, temperature-controlled infinity pool, and private cabanas.",
-        imageUrl: "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=1200&q=80",
-        details: ["Rooftop infinity edge pool", "Private sky lounge for residents", "Acoustic screening theater"]
+        details: ["1,350 sq ft Carpet", "Balcony Deck", "Prime Lokhandwala"]
       }
     ],
     testimonial: {
-      quote: "Elite24 negotiated direct builder pricing and verified every legal title document before we booked our 4 BHK in Baner. Highly recommended.",
-      client: "Rajesh & Ananya Kulkarni",
-      society: "Kolte Patil 24K Altura, Baner"
+      quote: "Saud is a very professional agent. Not only did he show excellent properties, he also was kind enough to speak on our behalf to landlords. Always going to recommend him!",
+      client: "Roshni Banerjee",
+      society: "Lokhandwala, Andheri West"
     }
   },
   {
-    id: "vtp-bellissimo",
-    title: "VTP Bellissimo",
-    subTitle: "VTP Realty · Hinjawadi Phase 1",
-    typology: "1, 2 & 3 BHK Tech-Living",
-    location: "Hinjawadi, Pune",
-    area: "550 – 1,180 sq ft",
-    year: "Possession Jun 2026",
+    id: "azad-nagar-studios",
+    title: "Azad Nagar Studios & Suites",
+    subTitle: "Metro Line 1 Corridor · Azad Nagar",
+    typology: "Studio Apartments & 1 BHK",
+    location: "Azad Nagar, Mumbai",
+    area: "350 – 620 sq ft",
+    year: "Ready for Possession",
     heroImage: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=80",
     aspect: "wide",
-    brief: "High-yield investment and smart family living within Pune's primary IT hub. Featuring Maximum Livable Area architecture by Pune's leading developer VTP Realty with direct access to Pune Metro Line 3.",
-    direction: "MahaRERA: P52100030730. Direct developer allotment with 0% brokerage. Prime Hinjawadi Phase 1 location with proven high rental yields and statutory escrow protection.",
-    materials: ["VTP Realty", "MahaRERA P52100030730", "Starting ₹68.00 L", "Possession Jun 2026"],
+    brief: "Ideal studio apartments and smart flats near Azad Nagar Metro Station. Fast transit, budget-friendly options, and attentive assistance by Mr. Mohammed Saud.",
+    direction: "Immediate walking access to Azad Nagar Metro station connecting Versova and Ghatkopar corridors.",
+    materials: ["Azad Nagar", "Metro Line 1", "Studio Apartments", "Quick Response"],
     keyFeatures: [
-      "MLA (Maximum Livable Area) architecture with zero wasted passage space",
-      "5 minutes from upcoming Metro Line 3 station & major IT campuses",
-      "Zero brokerage for buyers with fast-track home loan sanction assistance",
-      "High rental demand (4.5% - 5.5% annual yield) from IT workforce"
+      "2 minutes from Azad Nagar Metro Station Line 1",
+      "Dedicated flat finding matching exact student & professional budgets",
+      "Assistance with police verification, NOC, and registered agreements",
+      "High tenant satisfaction with attentive post-move support"
     ],
     rooms: [
       {
-        name: "1 BHK Smart Tech Suite",
-        description: "Ergonomic 550 sq ft smart home designed for tech professionals and high-yield rental returns.",
+        name: "Cozy Studio Apartment",
+        description: "Functional and cozy studio flat with compact kitchen and clean modern bathroom.",
         imageUrl: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80",
-        details: ["550 sq ft RERA Carpet", "Starting from ₹68.00 Lakhs", "Home automation provisions"]
+        details: ["350 sq ft Carpet", "Budget-Friendly", "Near Metro"]
       },
       {
-        name: "2 BHK Premium Residence",
-        description: "Spacious 825 sq ft layout with master bedroom wooden flooring and modular kitchen provisions.",
+        name: "1 BHK Urban Suite",
+        description: "Smartly planned 1 BHK flat with separate bedroom, airy living area, and daily market convenience.",
         imageUrl: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
-        details: ["825 sq ft RERA Carpet", "Starting from ₹86.00 Lakhs", "Dedicated utility dry balcony"]
-      },
-      {
-        name: "3 BHK Grande Family Suite",
-        description: "Well-proportioned 1,180 sq ft residence with three spacious bedrooms and dual wide balconies.",
-        imageUrl: "https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?auto=format&fit=crop&w=1200&q=80",
-        details: ["1,180 sq ft RERA Carpet", "Starting from ₹1.15 Cr", "Dual aspect ventilation"]
+        details: ["520 sq ft Carpet", "Airy & Well-Lit", "Gated Security"]
       }
     ],
     testimonial: {
-      quote: "Found the ideal investment property in Hinjawadi through Elite24. Their team gave honest comparisons between projects without any pushy sales pitch.",
-      client: "Amitabh Joshi",
-      society: "VTP Bellissimo, Hinjawadi"
+      quote: "I had an excellent experience working with my estate agent Mr Mohammed Saud while searching for a studio apartment. From the very beginning, they were professional, responsive, and genuinely attentive to my requirements.",
+      client: "Shalini Bhaumik",
+      society: "Azad Nagar, Andheri West"
     }
   },
   {
-    id: "rohan-ekam",
-    title: "Rohan Ekam",
-    subTitle: "Rohan Builders · Balewadi",
-    typology: "2, 3 & 4 BHK Luxury Residences",
-    location: "Balewadi, Pune",
-    area: "980 – 1,850 sq ft",
-    year: "Possession Dec 2027",
+    id: "versova-coastal-homes",
+    title: "Versova Coastal Homes",
+    subTitle: "Yari Road · Versova Beach Corridor",
+    typology: "2 & 3 BHK Seaside Flats",
+    location: "Versova, Mumbai",
+    area: "780 – 1,450 sq ft",
+    year: "Ready to Move",
     heroImage: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1600&q=80",
     aspect: "landscape",
-    brief: "An iconic luxury development designed around Rohan's patented PLUS home philosophy — Perfect Ventilation, Lively Light, Utmost Privacy, and Smart Space along the serene Mula-Mutha riverfront.",
-    direction: "MahaRERA: P52100052384. 100% verified riverfront residences. Starting from ₹1.25 Cr with direct developer pricing, statutory escrow compliance, and zero brokerage.",
-    materials: ["Rohan Builders", "MahaRERA P52100052384", "Starting ₹1.25 Cr", "Possession Dec 2027"],
+    brief: "Relaxed coastal residential living near Versova beach. Verified paperwork, quiet societies, and courteous representation by the Al-Barkat team.",
+    direction: "Serene seaside atmosphere with artisan cafes, Versova beach, and close Metro connectivity.",
+    materials: ["Versova Beach", "Yari Road", "Quiet Societies", "Landlord Advocacy"],
     keyFeatures: [
-      "Patented PLUS Home design with zero space wastage and cross ventilation",
-      "River-facing panoramic decks & multi-tier landscaped green amenities",
-      "Zero brokerage consulting with private developer sales lounge tours",
-      "Minutes from Balewadi High Street, elite schools and medical hubs"
+      "Walking access to Versova beachfront promenade and cafes",
+      "Quiet residential society with ample trees & sea breeze",
+      "Direct negotiation with verified owners for transparent agreements",
+      "Full assistance from first viewing to key handover"
     ],
     rooms: [
       {
-        name: "2 BHK Riverside Suite",
-        description: "980 sq ft of thoughtful architecture with unobstructed river views and abundant natural cross-breeze.",
+        name: "2 BHK Breezy Coastal Flat",
+        description: "Serene 780 sq ft flat with natural cross-ventilation, open layout, and quiet surroundings.",
         imageUrl: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80",
-        details: ["980 sq ft RERA Carpet", "Starting from ₹1.25 Cr", "PLUS Home ventilation system"]
+        details: ["780 sq ft Carpet", "Sea Breeze", "Quiet Lane"]
       },
       {
-        name: "3 BHK Grand Haven",
-        description: "1,380 sq ft layout with expansive dining salon, master suite, and extended balcony.",
-        imageUrl: "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1200&q=80",
-        details: ["1,380 sq ft RERA Carpet", "Starting from ₹1.72 Cr", "Double-height landscaped deck"]
-      },
-      {
-        name: "4 BHK Sky Villa",
-        description: "1,850 sq ft riverfront residence offering expansive living dimensions and premium privacy.",
-        imageUrl: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=80",
-        details: ["1,850 sq ft RERA Carpet", "Starting from ₹2.30 Cr", "Uninterrupted river & city views"]
+        name: "3 BHK Seaside Residence",
+        description: "1,450 sq ft spacious residence with double balconies and calm residential ambiance.",
+        imageUrl: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=80",
+        details: ["1,450 sq ft Carpet", "Balcony Views", "Covered Parking"]
       }
     ],
     testimonial: {
-      quote: "The Elite24 team arranged a private presentation at the Rohan sales lounge and helped us secure the best river-facing unit at direct developer rates.",
-      client: "Pradeep & Shruti Nair",
-      society: "Rohan Ekam, Balewadi"
+      quote: "Great service great experience with al-barkat team as my real estate advisor. Super helpful with all the work that comes along with moving into a new space.",
+      client: "Google Verified Reviewer",
+      society: "Versova, Andheri West"
     }
   }
 ];

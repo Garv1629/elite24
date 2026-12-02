@@ -17,9 +17,9 @@ export const PersistentConsultationBar: React.FC<PersistentConsultationBarProps>
         <Button
           variant="glass"
           size="sm"
-          href={getWhatsAppUrl("Hi Elite24, I would like to consult regarding MahaRERA verified properties in Pune.")}
+          href={getWhatsAppUrl("Hi Bhardwaj Properties, I would like to consult regarding residential flat rentals, 1 BHK flats, or office spaces in Gaur City 2, Noida Extension.")}
           target="_blank"
-          className="group text-xs tracking-wider"
+          className="group text-xs tracking-wider text-[#111111] border-[#111111]/20 bg-[#FAF8EE]/75"
           iconPosition="left"
           icon={<MessageCircle className="w-4 h-4 text-[#E09290] group-hover:text-[#11110F] transition-colors" />}
         >
@@ -43,9 +43,9 @@ export const PersistentConsultationBar: React.FC<PersistentConsultationBarProps>
           variant="glass"
           size="sm"
           fullWidth
-          href={getWhatsAppUrl("Hi Elite24, I would like to consult regarding properties in Pune.")}
+          href={getWhatsAppUrl("Hi Bhardwaj Properties, I would like to consult regarding flats and office spaces in Gaur City 2, Noida Extension.")}
           target="_blank"
-          className="font-semibold"
+          className="font-semibold text-[#111111] border-[#111111]/20 bg-[#F2EED8]/85"
           iconPosition="left"
           icon={<MessageCircle className="w-4 h-4 text-[#E09290]" />}
         >

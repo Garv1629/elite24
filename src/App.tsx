@@ -70,7 +70,7 @@ export default function App() {
   };
 
   return (
-    <ErrorBoundary fallbackTitle="Elite24 Advisory Experience">
+    <ErrorBoundary fallbackTitle="Bhardwaj Properties Advisory Experience">
       <div className="min-h-screen bg-[#F2EED8] text-[#111111] selection:bg-[#E09290] selection:text-[#111111]">
         {/* Network Handover & Connection Status Pill */}
         <NetworkStatusNotifier />
@@ -135,7 +135,7 @@ export default function App() {
           {/* Scene 08 — Client Testimonials (Verified Homeowner Experiences) */}
           <TestimonialsSection />
 
-          {/* Scene 09 — Office and Location (Runwal Platinum Bavdhan Presence) */}
+          {/* Scene 09 — Office and Location (Apna Bazar Rd, Dhake Colony, Andheri West) */}
           <StudioLocation
             onOpenConsultation={() => handleOpenConsultation(1)}
           />

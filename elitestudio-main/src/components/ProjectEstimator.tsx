@@ -77,23 +77,23 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
   };
 
   const gradeLabels = {
-    'essential': 'Hinjawadi & Wakad (Tech Corridor)',
-    'prime': 'Bavdhan & Balewadi (Prime Residential)',
-    'platinum': 'Baner & Kothrud (Platinum Belt)'
+    'essential': 'Sahakar Nagar & D.N. Nagar',
+    'prime': 'Dhake Colony & Apna Bazar',
+    'platinum': 'Lokhandwala & Azad Nagar'
   };
 
   const activeScopeItems = [
-    scope.township && 'Gated Integrated Township',
-    scope.clubhouse && '3-Tier Clubhouse & Sports Arena',
-    scope.metro && 'Metro Line 3 Proximity (< 10 mins)',
-    scope.hillView && 'Scenic Hill & Green Canopy Facing',
-    scope.directAllotment && 'Direct Builder Allotment (0% Brokerage)',
-    scope.escrowAudit && '100% MahaRERA Escrow Verified'
+    scope.township && 'Gated Residential Society',
+    scope.clubhouse && 'Modern Amenities & Lift',
+    scope.metro && 'Azad Nagar & D.N. Nagar Metro Line 1 (< 5 mins)',
+    scope.hillView && 'Balcony with Open City & Green Views',
+    scope.directAllotment && 'Direct Landlord Advocacy (Fair Terms)',
+    scope.escrowAudit && '100% Verified Ownership & Society NOC'
   ].filter(Boolean) as string[];
 
   const estimateSummaryText = `${propertyLabels[propertyType]} (~${carpetArea} sq ft) · Location: ${gradeLabels[qualityGrade]} · Preferences: ${activeScopeItems.slice(0, 3).join(', ')} · Estimated Price: ${estimate.low} – ${estimate.high}`;
 
-  const whatsappMessage = `Hi Elite24, I used your online property planner for a ${propertyLabels[propertyType]} (~${carpetArea} sq ft) in ${gradeLabels[qualityGrade]}. My estimated price range is ${estimate.low} - ${estimate.high}. I would like to schedule an assisted site visit and review verified builder price sheets.`;
+  const whatsappMessage = `Hi Al-Barkat Estate Agents, I used your online property planner for a ${propertyLabels[propertyType]} (~${carpetArea} sq ft) in ${gradeLabels[qualityGrade]}. My estimated price range is ${estimate.low} - ${estimate.high}. I would like to schedule an assisted property visit.`;
 
   return (
     <section id="estimator" className="py-24 lg:py-32 px-6 lg:px-12 bg-[#F2EED8] border-t border-[#111111]/15 text-[#111111]">
@@ -112,12 +112,12 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
               <span className="italic text-[#111111]/60">property budget.</span>
             </h2>
             <p className="text-sm sm:text-base text-[#111111]/80 font-light font-sans">
-              Get an instant, transparent price forecast for verified residential properties across Bavdhan, Baner, Balewadi & Hinjawadi with 0% brokerage.
+              Get an instant, transparent price forecast for verified flats, studio apartments, and residences across Andheri West and Mumbai's Western Suburbs.
             </p>
           </div>
 
           <div className="text-xs text-[#111111]/60 self-start md:self-end font-mono">
-            100% Transparent · Direct Builder Pricing · 0% Brokerage
+            100% Transparent · Verified Properties · Attentive Advisory
           </div>
         </div>
 
@@ -183,12 +183,12 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
               </label>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 {[
-                  { key: 'township', label: 'Gated 20+ Acre Township' },
-                  { key: 'clubhouse', label: 'Clubhouse & Sports Arena' },
-                  { key: 'metro', label: 'Pune Metro Line 3 Proximity' },
-                  { key: 'hillView', label: 'Scenic Hill & Forest Facing' },
-                  { key: 'directAllotment', label: 'Direct Builder Allotment (0% Fee)' },
-                  { key: 'escrowAudit', label: '100% MahaRERA Escrow Audited' }
+                  { key: 'township', label: 'Gated Residential Society' },
+                  { key: 'clubhouse', label: 'Modern Amenities & Lift' },
+                  { key: 'metro', label: 'Azad Nagar Metro Line 1 Proximity' },
+                  { key: 'hillView', label: 'Balcony with Open City & Green Views' },
+                  { key: 'directAllotment', label: 'Direct Landlord Advocacy (Fair Terms)' },
+                  { key: 'escrowAudit', label: '100% Verified Ownership & Society NOC' }
                 ].map((item) => {
                   const isChecked = scope[item.key as keyof typeof scope];
                   return (
@@ -229,9 +229,9 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
               </label>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
                 {[
-                  { id: 'essential', title: 'Tech Corridor', desc: 'Hinjawadi & Wakad · ₹7,200/sq ft' },
-                  { id: 'prime', title: 'Prime Residential', desc: 'Bavdhan & Balewadi · ₹8,800/sq ft' },
-                  { id: 'platinum', title: 'Platinum Luxury', desc: 'Baner & Kothrud · ₹11,500/sq ft' }
+                  { id: 'essential', title: 'Sahakar Nagar & D.N. Nagar', desc: 'Central Transit Hub · 1 & 2 BHK' },
+                  { id: 'prime', title: 'Dhake Colony & Apna Bazar', desc: 'Prime Residential Colony · 2 & 3 BHK' },
+                  { id: 'platinum', title: 'Lokhandwala & Azad Nagar', desc: 'High Street & Metro Enclave · 2, 3 & 4 BHK' }
                 ].map((tier) => (
                   <button
                     key={tier.id}

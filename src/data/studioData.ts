@@ -1,5 +1,6 @@
 export interface StudioInfo {
   name: string;
+  hindiName?: string;
   tagline: string;
   eyebrow: string;
   reraNumber?: string;
@@ -13,6 +14,7 @@ export interface StudioInfo {
     state: string;
     pincode: string;
     fullAddress: string;
+    plusCode: string;
     googleMapsUrl: string;
   };
   phone: string;
@@ -29,44 +31,44 @@ export interface StudioInfo {
 }
 
 export const STUDIO_INFO: StudioInfo = {
-  name: "Elite24",
-  tagline: "100% MahaRERA Verified. 0% Brokerage.",
-  eyebrow: "PROPERTY CONSULTING · PUNE · MAHARERA A52100003268",
-  reraNumber: "A52100003268",
-  website: "https://elite24.co/",
+  name: "Bhardwaj Properties",
+  hindiName: "भारद्वाज प्रोपर्टीज",
+  tagline: "Real Estate Consultant · Gaur City 2, Noida Extension",
+  eyebrow: "REAL ESTATE CONSULTANT · GAUR CITY 2 · NOIDA EXTENSION",
+  website: "https://maps.google.com/?q=Bhardwaj+Properties+14th+Avenue+Gaur+City+2+Ghaziabad+Uttar+Pradesh+201009",
   address: {
-    line1: "U-7 Runwal Platinum",
-    line2: "NDA Road, Bavdhan",
-    mall: "Runwal Platinum",
-    area: "Bavdhan",
-    city: "Pune",
-    state: "Maharashtra",
-    pincode: "411021",
-    fullAddress: "U-7 Runwal Platinum, Bavdhan, Pune, Maharashtra 411021",
-    googleMapsUrl: "https://maps.google.com/?q=Runwal+Platinum+Bavdhan+Pune"
+    line1: "14th Avenue, Gaur City 2",
+    line2: "Noida Extension Region",
+    mall: "14th Avenue",
+    area: "Gaur City 2",
+    city: "Ghaziabad",
+    state: "Uttar Pradesh",
+    pincode: "201009",
+    fullAddress: "14th Avenue, Gaur City 2, Ghaziabad, Uttar Pradesh – 201009, India",
+    plusCode: "Gaur City 2, Noida Extension Region",
+    googleMapsUrl: "https://maps.google.com/?q=Bhardwaj+Properties+14th+Avenue+Gaur+City+2+Ghaziabad+Uttar+Pradesh+201009"
   },
-  phone: "+918856947020",
-  displayPhone: "+91 88569 47020",
-  whatsappNumber: "918856947020",
-  email: "connect@elite24.co",
-  hours: "Monday – Sunday: 10:00 AM – 7:30 PM",
+  phone: "+918506867107",
+  displayPhone: "+91 85068 67107",
+  whatsappNumber: "918506867107",
+  email: "contact@bhardwajproperties.in",
+  hours: "Open 24 hours",
   rating: {
-    score: 5.0,
-    count: 24,
-    source: "Verified Client Reviews"
+    score: 4.8,
+    count: 202,
+    source: "Google Reviews"
   },
   serviceAreas: [
-    "Bavdhan & Kothrud Corridor",
-    "Baner & Balewadi Prime Residential",
-    "Hinjawadi IT Park & Phase 1-3",
-    "Wakad & Mahalunge Growth Corridors",
-    "Kharadi & East Pune Select Developments"
+    "14th Avenue, Gaur City 2",
+    "Gaur City 1 & Gaur City 2",
+    "Noida Extension Region",
+    "Greater Noida West & Techzone 4",
+    "Ghaziabad – 201009 Corridor"
   ]
 };
 
 export const getWhatsAppUrl = (message?: string): string => {
-  const defaultText = "Hello Elite24 team, I am looking for MahaRERA verified properties in Pune and would like to discuss direct builder pricing.";
+  const defaultText = "Hello Bhardwaj Properties team, I am looking for residential flat rentals, 1 BHK flats, or office space assistance in Gaur City 2, Noida Extension and would like to connect.";
   const encodedText = encodeURIComponent(message || defaultText);
   return `https://wa.me/${STUDIO_INFO.whatsappNumber}?text=${encodedText}`;
 };
-

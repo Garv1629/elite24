@@ -32,7 +32,7 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
               </span>
               <span className="text-[#111111]/25">|</span>
               <span className="text-[10px] uppercase tracking-[0.2em] text-[#E09290] font-mono">
-                ZERO BROKERAGE & DIRECT PRICING
+                REAL ESTATE ADVISORY & FLAT FINDING
               </span>
             </div>
             <h2 className="font-serif text-4xl sm:text-6xl lg:text-7xl text-[#111111] font-normal leading-[1.03]">
@@ -40,7 +40,7 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
               <span className="italic font-serif text-[#111111]/50">disciplines.</span>
             </h2>
             <p className="text-base sm:text-lg text-[#111111]/80 font-light leading-relaxed font-sans">
-              Every property transaction requires uncompromising due diligence. Explore our 5 core advisory disciplines, each delivered with zero brokerage and direct developer transparency.
+              Every property hunt requires dedicated care and attention. Explore our 5 core advisory disciplines, each delivered with courteous guidance, honest landlord negotiations, and complete transparency.
             </p>
           </div>
 
@@ -55,8 +55,8 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                   if (el) el.scrollIntoView({ behavior: 'smooth' });
                 }}
                 className={`px-4 py-2 text-xs font-mono uppercase tracking-wider transition-all border rounded-full ${activeChapter === idx
-                    ? 'bg-[#E09290] text-[#111111] font-bold border-[#E09290] shadow-sm'
-                    : 'bg-[#FAF8EE] text-[#111111]/60 hover:text-[#111111] border-[#111111]/15'
+                  ? 'bg-[#E09290] text-[#111111] font-bold border-[#E09290] shadow-sm'
+                  : 'bg-[#FAF8EE] text-[#111111]/60 hover:text-[#111111] border-[#111111]/15'
                   }`}
               >
                 0{idx + 1} · {srv.title.split(' ')[0]}

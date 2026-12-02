@@ -17,10 +17,10 @@ export const ConsultationFunnel: React.FC<ConsultationFunnelProps> = ({
   initialContext = ""
 }) => {
   const [step, setStep] = useState<number>(initialStep);
-  const [propertyType, setPropertyType] = useState<string>('3 BHK');
-  const [selectedServices, setSelectedServices] = useState<string[]>(['Zero-Brokerage Primary Advisory']);
+  const [propertyType, setPropertyType] = useState<string>('1 BHK Flat Rental');
+  const [selectedServices, setSelectedServices] = useState<string[]>(['Residential Flat Rentals']);
   const [timeline, setTimeline] = useState<string>('Ready to Move (Immediate)');
-  const [consultationMode, setConsultationMode] = useState<string>('Office Visit (U-7 Runwal Platinum, Bavdhan)');
+  const [consultationMode, setConsultationMode] = useState<string>('Office Visit (14th Avenue, Gaur City 2)');
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
@@ -63,11 +63,11 @@ export const ConsultationFunnel: React.FC<ConsultationFunnelProps> = ({
   };
 
   const whatsappInquiryUrl = getWhatsAppUrl(
-    `Hello Elite24! I would like to schedule an advisory consultation for a ${propertyType} in ${formData.society || 'Pune'}.
+    `Hello Bhardwaj Properties! I would like to schedule a consultation for a ${propertyType} in ${formData.society || 'Gaur City 2, Noida Extension'}.
 Scope: ${selectedServices.join(', ')}
 Timeline: ${timeline}
 Preferred Mode: ${consultationMode}
-Client: ${formData.name || 'Homebuyer'} (${formData.phone || 'Phone pending'})`
+Client: ${formData.name || 'Client'} (${formData.phone || 'Phone pending'})`
   );
 
   return (
@@ -87,14 +87,14 @@ Client: ${formData.name || 'Homebuyer'} (${formData.phone || 'Phone pending'})`
             {/* Header */}
             <div className="space-y-2">
               <div className="flex items-center justify-between text-xs text-[#111111]/60 uppercase tracking-[0.25em] font-mono font-bold">
-                <span className="text-[#E09290]">Elite24 Property Advisory</span>
+                <span className="text-[#E09290]">Bhardwaj Properties</span>
                 <span className="glass-badge rounded-full px-3 py-0.5 text-[10px]">Step {step} of 4</span>
               </div>
               <h3 className="font-serif text-3xl sm:text-4xl text-[#111111]">
-                Let's find your Pune property.
+                Find your space in Gaur City 2.
               </h3>
               <p className="text-xs text-[#111111]/65 font-sans">
-                U-7 Runwal Platinum, Bavdhan, Pune, Maharashtra 411021 · MahaRERA: A52100003268
+                14th Avenue, Gaur City 2, Ghaziabad, Uttar Pradesh – 201009 · 4.8 ★ (202 Reviews) · Open 24 hours
               </p>
             </div>
 
@@ -123,12 +123,12 @@ Client: ${formData.name || 'Homebuyer'} (${formData.phone || 'Phone pending'})`
 
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
                   {[
-                    '2 BHK',
-                    '3 BHK',
-                    '3.5 BHK',
-                    '4 BHK Sky Mansion',
-                    'Independent Villa',
-                    'Penthouse'
+                    '1 BHK Flat Rental',
+                    '2 BHK Residential Flat',
+                    '3 BHK Residential Flat',
+                    'Budget-Based Flat',
+                    'Office Space',
+                    'Commercial Unit'
                   ].map((type) => (
                     <button
                       key={type}
@@ -172,12 +172,12 @@ Client: ${formData.name || 'Homebuyer'} (${formData.phone || 'Phone pending'})`
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {[
-                    'Zero-Brokerage Primary Advisory',
-                    'MahaRERA & Legal Due Diligence',
-                    'Assisted Site Visits & Layout Audits',
-                    'Direct Builder Price Negotiation',
-                    'Home Loan Sanction Support',
-                    'Pune Micro-Market Research'
+                    'Residential Flat Rentals',
+                    '1 BHK Flat Rentals',
+                    'Property Search Assistance',
+                    'Budget-Based Property Assistance',
+                    'Office Space Assistance',
+                    'Gaur City 2 Site Visits'
                   ].map((service) => {
                     const isSelected = selectedServices.includes(service);
                     return (
@@ -209,6 +209,7 @@ Client: ${formData.name || 'Homebuyer'} (${formData.phone || 'Phone pending'})`
                     variant="glass"
                     size="sm"
                     onClick={() => setStep(1)}
+                    className="text-[#111111] border-[#111111]/20 bg-[#F2EED8]/80"
                     icon={<ArrowLeft className="w-3.5 h-3.5" />}
                     iconPosition="left"
                   >
@@ -270,9 +271,9 @@ Client: ${formData.name || 'Homebuyer'} (${formData.phone || 'Phone pending'})`
                   </label>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                     {[
-                      'Office Visit (U-7 Runwal Platinum, Bavdhan)',
-                      'Assisted Developer Site Tour',
-                      'Virtual Video Advisory Call'
+                      'Office Visit (14th Avenue, Gaur City 2)',
+                      'Assisted Property Tour',
+                      'Phone / WhatsApp Consultation'
                     ].map((m) => (
                       <button
                         key={m}
@@ -294,6 +295,7 @@ Client: ${formData.name || 'Homebuyer'} (${formData.phone || 'Phone pending'})`
                     variant="glass"
                     size="sm"
                     onClick={() => setStep(2)}
+                    className="text-[#111111] border-[#111111]/20 bg-[#F2EED8]/80"
                     icon={<ArrowLeft className="w-3.5 h-3.5" />}
                     iconPosition="left"
                   >
@@ -320,7 +322,7 @@ Client: ${formData.name || 'Homebuyer'} (${formData.phone || 'Phone pending'})`
                     Step 04
                   </span>
                   <h4 className="font-serif text-2xl text-[#111111]">
-                    Your Details & Preferred Pune Location
+                    Your Details & Preferred Location in Noida Extension
                   </h4>
                 </div>
 
@@ -334,7 +336,7 @@ Client: ${formData.name || 'Homebuyer'} (${formData.phone || 'Phone pending'})`
                       required
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      placeholder="e.g. Vikram Sharma"
+                      placeholder="e.g. Amit Sharma"
                       className="w-full p-3.5 rounded-xl bg-[#FAF8EE] border border-[#111111]/20 text-[#111111] text-xs focus:border-[#E09290] outline-none font-sans"
                     />
                   </div>
@@ -357,14 +359,14 @@ Client: ${formData.name || 'Homebuyer'} (${formData.phone || 'Phone pending'})`
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="space-y-1.5">
                     <label className="text-[11px] uppercase tracking-wider text-[#111111]/60 font-mono">
-                      Preferred Locality / Sector in Pune *
+                      Preferred Area / Avenue *
                     </label>
                     <input
                       type="text"
                       required
                       value={formData.society}
                       onChange={(e) => setFormData({ ...formData, society: e.target.value })}
-                      placeholder="e.g. Bavdhan, Baner, Balewadi, Hinjawadi"
+                      placeholder="e.g. 14th Avenue, Gaur City 2, Noida Extension"
                       className="w-full p-3.5 rounded-xl bg-[#FAF8EE] border border-[#111111]/20 text-[#111111] text-xs focus:border-[#E09290] outline-none font-sans"
                     />
                   </div>
@@ -385,13 +387,13 @@ Client: ${formData.name || 'Homebuyer'} (${formData.phone || 'Phone pending'})`
 
                 <div className="space-y-1.5">
                   <label className="text-[11px] uppercase tracking-wider text-[#111111]/60 font-mono">
-                    Project Notes / Specific Builder Preferences (Optional)
+                    Budget & Specific Requirements (Optional)
                   </label>
                   <textarea
                     rows={2}
                     value={formData.notes}
                     onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
-                    placeholder="Interested in Goel Ganga, Kolte Patil, Rohan Builders, VTP, etc."
+                    placeholder="Share your target budget, furnishing preference, or office size requirement."
                     className="w-full p-3.5 rounded-xl bg-[#FAF8EE] border border-[#111111]/20 text-[#111111] text-xs focus:border-[#E09290] outline-none resize-none font-sans"
                   />
                 </div>
@@ -401,6 +403,7 @@ Client: ${formData.name || 'Homebuyer'} (${formData.phone || 'Phone pending'})`
                     variant="glass"
                     size="sm"
                     onClick={() => setStep(3)}
+                    className="text-[#111111] border-[#111111]/20 bg-[#F2EED8]/80"
                     icon={<ArrowLeft className="w-3.5 h-3.5" />}
                     iconPosition="left"
                   >
@@ -431,17 +434,17 @@ Client: ${formData.name || 'Homebuyer'} (${formData.phone || 'Phone pending'})`
                 Advisory Request Received
               </span>
               <h3 className="font-serif text-3xl sm:text-4xl text-[#111111]">
-                Thank you, {formData.name || 'Homebuyer'}.
+                Thank you, {formData.name || 'Client'}.
               </h3>
               <p className="text-sm text-[#111111]/70 max-w-md mx-auto font-sans">
-                Our Senior Property Advisor will contact you within 2 hours to confirm your consultation or assisted site visit.
+                Bhardwaj Properties (Open 24 hours) will contact you shortly via +91 85068 67107 to confirm your property search or visit in Gaur City 2.
               </p>
             </div>
 
             <div className="p-5 bg-[#F2EED8] border border-[#111111]/15 rounded-2xl max-w-md mx-auto text-xs text-left space-y-2 font-sans">
               <div className="flex justify-between text-[#111111]/60">
                 <span>Property</span>
-                <span className="text-[#111111] font-semibold">{propertyType} ({formData.society || 'Pune'})</span>
+                <span className="text-[#111111] font-semibold">{propertyType} ({formData.society || 'Gaur City 2'})</span>
               </div>
               <div className="flex justify-between text-[#111111]/60">
                 <span>Scope</span>
@@ -459,7 +462,7 @@ Client: ${formData.name || 'Homebuyer'} (${formData.phone || 'Phone pending'})`
                 size="md"
                 href={whatsappInquiryUrl}
                 target="_blank"
-                className="w-full sm:w-auto font-semibold"
+                className="w-full sm:w-auto font-semibold text-[#111111] border-[#111111]/20 bg-[#F2EED8]/80"
                 icon={<MessageCircle className="w-4 h-4 text-[#E09290]" />}
                 iconPosition="left"
               >

@@ -4,13 +4,9 @@ if exist "elitestudio-main" (
     cd elitestudio-main
 )
 echo ==============================================
-echo  Starting Elite24 Development Server...
+echo  Starting Al-Barkat Estate Agents Server...
 echo ==============================================
-if not exist "node_modules" (
-    echo Installing dependencies (first run only)...
-    npm install
-)
-echo Launching Vite Dev Server...
-npm run dev
+timeout /t 2 /nobreak >nul
+start "" "http://localhost:5173"
+call npm run dev
 pause
-

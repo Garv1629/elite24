@@ -29,71 +29,68 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
   });
   const [qualityGrade, setQualityGrade] = useState<'essential' | 'prime' | 'platinum'>('prime');
 
-  // Handle property type changes with realistic Pune sq ft
+  // Handle property type changes with realistic Gaur City 2 / Noida Extension sq ft
   const handlePropertyChange = (type: '2bhk' | '3bhk' | '4bhk' | 'villa') => {
     setPropertyType(type);
-    if (type === '2bhk') setCarpetArea(820);
-    if (type === '3bhk') setCarpetArea(1250);
-    if (type === '4bhk') setCarpetArea(1850);
-    if (type === 'villa') setCarpetArea(2800);
+    if (type === '2bhk') setCarpetArea(600);
+    if (type === '3bhk') setCarpetArea(1050);
+    if (type === '4bhk') setCarpetArea(1450);
+    if (type === 'villa') setCarpetArea(1200);
   };
 
   const calculateEstimate = () => {
-    let baseRate = 8800; // per sq ft base
-    if (qualityGrade === 'essential') baseRate = 7200;
-    if (qualityGrade === 'prime') baseRate = 8800;
-    if (qualityGrade === 'platinum') baseRate = 11500;
+    let baseRate = 18; // monthly rental benchmark per sq ft
+    if (qualityGrade === 'essential') baseRate = 15;
+    if (qualityGrade === 'prime') baseRate = 19;
+    if (qualityGrade === 'platinum') baseRate = 24;
 
     let amenitiesWeight = 0.95;
-    if (scope.township) amenitiesWeight += 0.03;
-    if (scope.clubhouse) amenitiesWeight += 0.02;
-    if (scope.metro) amenitiesWeight += 0.02;
-    if (scope.hillView) amenitiesWeight += 0.02;
+    if (scope.township) amenitiesWeight += 0.04;
+    if (scope.clubhouse) amenitiesWeight += 0.03;
+    if (scope.metro) amenitiesWeight += 0.03;
+    if (scope.hillView) amenitiesWeight += 0.03;
 
     const total = carpetArea * baseRate * amenitiesWeight;
-    const lowLakhs = (total * 0.96) / 100000;
-    const highLakhs = (total * 1.08) / 100000;
+    const low = Math.round((total * 0.92) / 500) * 500;
+    const high = Math.round((total * 1.1) / 500) * 500;
 
-    const formatPrice = (lakhs: number) => {
-      if (lakhs >= 100) {
-        return `₹${(lakhs / 100).toFixed(2)} Cr`;
-      }
-      return `₹${lakhs.toFixed(1)} L`;
+    const formatPrice = (amount: number) => {
+      return `₹${amount.toLocaleString('en-IN')}/mo`;
     };
 
     return {
-      low: formatPrice(lowLakhs),
-      high: formatPrice(highLakhs)
+      low: formatPrice(low),
+      high: formatPrice(high)
     };
   };
 
   const estimate = calculateEstimate();
 
   const propertyLabels = {
-    '2bhk': '2 BHK Apartment',
-    '3bhk': '3 BHK Sky Home',
-    '4bhk': '4 BHK Sky Mansion',
-    'villa': 'Luxury Villa & Penthouse'
+    '2bhk': '1 BHK Flat Rental',
+    '3bhk': '2 BHK Residential Flat',
+    '4bhk': '3 BHK Residential Flat',
+    'villa': 'Office / Commercial Space'
   };
 
   const gradeLabels = {
-    'essential': 'Hinjawadi & Wakad (Tech Corridor)',
-    'prime': 'Bavdhan & Balewadi (Prime Residential)',
-    'platinum': 'Baner & Kothrud (Platinum Belt)'
+    'essential': 'Noida Extension Budget Belt',
+    'prime': '14th Avenue, Gaur City 2',
+    'platinum': 'Gaur City 1 & Techzone 4'
   };
 
   const activeScopeItems = [
-    scope.township && 'Gated Integrated Township',
-    scope.clubhouse && '3-Tier Clubhouse & Sports Arena',
-    scope.metro && 'Metro Line 3 Proximity (< 10 mins)',
-    scope.hillView && 'Scenic Hill & Green Canopy Facing',
-    scope.directAllotment && 'Direct Builder Allotment (0% Brokerage)',
-    scope.escrowAudit && '100% MahaRERA Escrow Verified'
+    scope.township && 'Gated Township Society',
+    scope.clubhouse && '24/7 Power Backup & Security',
+    scope.metro && 'Gaur Chowk & Noida Connectivity',
+    scope.hillView && 'Park-Facing / Well-Ventilated Unit',
+    scope.directAllotment && 'Budget-Based Property Assistance',
+    scope.escrowAudit && 'Property Search & Visit Coordination'
   ].filter(Boolean) as string[];
 
-  const estimateSummaryText = `${propertyLabels[propertyType]} (~${carpetArea} sq ft) · Location: ${gradeLabels[qualityGrade]} · Preferences: ${activeScopeItems.slice(0, 3).join(', ')} · Estimated Price: ${estimate.low} – ${estimate.high}`;
+  const estimateSummaryText = `${propertyLabels[propertyType]} (~${carpetArea} sq ft) · Location: ${gradeLabels[qualityGrade]} · Preferences: ${activeScopeItems.slice(0, 3).join(', ')} · Estimated Budget: ${estimate.low} – ${estimate.high}`;
 
-  const whatsappMessage = `Hi Elite24, I used your online property planner for a ${propertyLabels[propertyType]} (~${carpetArea} sq ft) in ${gradeLabels[qualityGrade]}. My estimated price range is ${estimate.low} - ${estimate.high}. I would like to schedule an assisted site visit and review verified builder price sheets.`;
+  const whatsappMessage = `Hi Bhardwaj Properties, I used your budget planner for a ${propertyLabels[propertyType]} (~${carpetArea} sq ft) in ${gradeLabels[qualityGrade]}. My estimated budget range is ${estimate.low} - ${estimate.high}. I would like property search assistance.`;
 
   return (
     <section id="estimator" className="py-24 lg:py-32 px-6 lg:px-12 bg-[#F2EED8] border-t border-[#111111]/15 text-[#111111]">
@@ -112,12 +109,12 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
               <span className="italic text-[#111111]/60">property budget.</span>
             </h2>
             <p className="text-sm sm:text-base text-[#111111]/80 font-light font-sans">
-              Get an instant, transparent price forecast for verified residential properties across Bavdhan, Baner, Balewadi & Hinjawadi with 0% brokerage.
+              Get an instant, transparent monthly budget forecast for 1 BHK Flat Rentals, Residential Flat Rentals, and Office Spaces across 14th Avenue, Gaur City 2 & the Noida Extension region.
             </p>
           </div>
 
           <div className="text-xs text-[#111111]/60 self-start md:self-end font-mono">
-            100% Transparent · Direct Builder Pricing · 0% Brokerage
+            Open 24 Hours · Budget-Based Assistance · Gaur City 2
           </div>
         </div>
 
@@ -141,10 +138,10 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
                         : 'bg-[#F2EED8] text-[#111111]/70 border-[#111111]/10 hover:border-[#111111]/30'
                     }`}
                   >
-                    {type === '2bhk' && '2 BHK'}
-                    {type === '3bhk' && '3 BHK'}
-                    {type === '4bhk' && '4 BHK'}
-                    {type === 'villa' && 'Sky Villa'}
+                    {type === '2bhk' && '1 BHK Flat'}
+                    {type === '3bhk' && '2 BHK Flat'}
+                    {type === '4bhk' && '3 BHK Flat'}
+                    {type === 'villa' && 'Office Space'}
                   </button>
                 ))}
               </div>
@@ -154,7 +151,7 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
             <div className="space-y-3">
               <div className="flex items-center justify-between text-xs">
                 <span className="uppercase tracking-[0.2em] text-[#E09290] font-mono font-bold">
-                  02 · Approximate Carpet Area (RERA)
+                  02 · Approximate Area
                 </span>
                 <span className="font-mono text-sm text-[#111111] font-bold">
                   {carpetArea.toLocaleString()} sq ft
@@ -162,33 +159,33 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
               </div>
               <input
                 type="range"
-                min={600}
-                max={3500}
+                min={350}
+                max={2500}
                 step={50}
                 value={carpetArea}
                 onChange={(e) => setCarpetArea(Number(e.target.value))}
                 className="w-full accent-[#E09290] bg-[#F2EED8] h-2 cursor-pointer rounded-full"
               />
               <div className="flex justify-between text-[11px] text-[#111111]/60 font-mono">
-                <span>600 sq ft</span>
-                <span>1,800 sq ft</span>
-                <span>3,500+ sq ft</span>
+                <span>350 sq ft</span>
+                <span>1,200 sq ft</span>
+                <span>2,500+ sq ft</span>
               </div>
             </div>
 
             {/* Step 3: Scope Checklist */}
             <div className="space-y-3">
               <label className="text-xs uppercase tracking-[0.2em] text-[#E09290] block font-mono font-bold">
-                03 · Preferred Community Inclusions
+                03 · Preferred Property Inclusions
               </label>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 {[
-                  { key: 'township', label: 'Gated 20+ Acre Township' },
-                  { key: 'clubhouse', label: 'Clubhouse & Sports Arena' },
-                  { key: 'metro', label: 'Pune Metro Line 3 Proximity' },
-                  { key: 'hillView', label: 'Scenic Hill & Forest Facing' },
-                  { key: 'directAllotment', label: 'Direct Builder Allotment (0% Fee)' },
-                  { key: 'escrowAudit', label: '100% MahaRERA Escrow Audited' }
+                  { key: 'township', label: 'Gated Township Society' },
+                  { key: 'clubhouse', label: '24/7 Power Backup & Security' },
+                  { key: 'metro', label: 'Gaur Chowk & Noida Connectivity' },
+                  { key: 'hillView', label: 'Park-Facing / Well-Ventilated Unit' },
+                  { key: 'directAllotment', label: 'Budget-Based Property Assistance' },
+                  { key: 'escrowAudit', label: 'Property Search & Visit Coordination' }
                 ].map((item) => {
                   const isChecked = scope[item.key as keyof typeof scope];
                   return (
@@ -228,14 +225,14 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
                 04 · Micro-Market & Location Tier
               </label>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
-                {[
-                  { id: 'essential', title: 'Tech Corridor', desc: 'Hinjawadi & Wakad · ₹7,200/sq ft' },
-                  { id: 'prime', title: 'Prime Residential', desc: 'Bavdhan & Balewadi · ₹8,800/sq ft' },
-                  { id: 'platinum', title: 'Platinum Luxury', desc: 'Baner & Kothrud · ₹11,500/sq ft' }
-                ].map((tier) => (
+                {([
+                  { id: 'essential', title: 'Noida Extension Belt', desc: 'Budget-Focused · 1 & 2 BHK Flats' },
+                  { id: 'prime', title: '14th Avenue, Gaur City 2', desc: 'Gated Township · 1, 2 & 3 BHK' },
+                  { id: 'platinum', title: 'Gaur City 1 & Techzone 4', desc: 'Prime Residential & Office Hubs' }
+                ] as const).map((tier) => (
                   <button
                     key={tier.id}
-                    onClick={() => setQualityGrade(tier.id as any)}
+                    onClick={() => setQualityGrade(tier.id)}
                     className={`p-4 text-left border transition-all rounded-2xl ${
                       qualityGrade === tier.id
                         ? 'bg-[#E09290] text-[#111111] border-[#E09290] shadow-sm'
@@ -269,13 +266,13 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
               {/* Huge Price Readout */}
               <div className="space-y-2">
                 <p className="text-xs text-[#111111]/60 uppercase tracking-wider font-mono">
-                  Estimated Price Range
+                  Estimated Monthly Budget Range
                 </p>
                 <div className="font-serif text-4xl sm:text-5xl text-[#111111]">
                   {estimate.low} – {estimate.high}
                 </div>
                 <p className="text-xs text-[#111111]/60 font-sans">
-                  *Direct builder pricing with 0% brokerage and verified MahaRERA compliance.
+                  *Indicative range for Gaur City 2 & Noida Extension; varies by furnishing and floor.
                 </p>
               </div>
 
@@ -303,10 +300,10 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
               <div className="p-3.5 bg-[#FAF8EE] border border-[#111111]/10 space-y-1 text-xs shadow-sm">
                 <div className="flex items-center gap-2 text-[#111111]">
                   <ShieldCheck className="w-4 h-4 text-[#E09290]" />
-                  <span className="font-semibold font-sans">100% MahaRERA Verified & 0% Brokerage</span>
+                  <span className="font-semibold font-sans">Budget-Based Assistance · Open 24 Hours</span>
                 </div>
                 <p className="text-[11px] text-[#111111]/70 pl-6 font-sans">
-                  Includes free statutory title search and assisted developer sales lounge tours.
+                  Rated 4.8/5 (202 reviews) · Call +91 85068 67107 for exact availability in 14th Avenue, Gaur City 2.
                 </p>
               </div>
             </div>
@@ -329,7 +326,7 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
                 fullWidth
                 href={getWhatsAppUrl(whatsappMessage)}
                 target="_blank"
-                className="font-semibold text-center"
+                className="font-semibold text-center text-[#111111] border-[#111111]/20 bg-[#FAF8EE]/75"
                 icon={<MessageCircle className="w-4 h-4 text-[#E09290]" />}
                 iconPosition="left"
               >

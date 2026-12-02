@@ -293,7 +293,7 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
                 Interested in {project.title}?
               </h4>
               <p className="text-xs sm:text-sm text-[#111111]/85 font-sans leading-relaxed">
-                Schedule an assisted site visit with an Elite24 property advisor or visit our corporate office at U-7 Runwal Platinum in Bavdhan to review official cost sheets and sanctioned plans.
+                Schedule an assisted site visit with an Al-Barkat property advisor or visit our office at Apna Bazar Rd, Dhake Colony in Andheri West to review verified options.
               </p>
             </div>
 
@@ -301,7 +301,7 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
               <Button
                 variant="glass"
                 size="md"
-                href={getWhatsAppUrl(`Hi Elite24, I am interested in ${project.title} (${project.location}) and would like to review verified price sheets and book an assisted site visit.`)}
+                href={getWhatsAppUrl(`Hi Al-Barkat Estate Agents, I am interested in ${project.title} (${project.location}) and would like to review property details and book an assisted visit.`)}
                 target="_blank"
                 className="font-semibold text-center"
               >

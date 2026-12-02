@@ -47,41 +47,44 @@
   --color-border: rgba(17, 17, 17, 0.12);
 }
 
-html {
-  font-size: 17px;
-  scroll-behavior: smooth;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-@media (max-width: 480px) {
+@layer base {
   html {
-    font-size: 15.5px;
+    font-size: 17px;
+    scroll-behavior: smooth;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
-}
 
-@media (min-width: 1280px) {
-  html {
-    font-size: 18px;
+  @media (max-width: 480px) {
+    html {
+      font-size: 15.5px;
+    }
   }
-}
 
-h1, h2, h3, h4,
-.project-title,
-.editorial-heading {
-  font-family: var(--font-display);
-  font-weight: 400;
-}
+  @media (min-width: 1280px) {
+    html {
+      font-size: 18px;
+    }
+  }
 
-body, button, input, textarea, select {
-  font-family: var(--font-body);
-  background-color: var(--color-cream);
-  color: var(--color-ink);
-}
+  h1, h2, h3, h4,
+  .project-title,
+  .editorial-heading {
+    font-family: var(--font-display);
+    font-weight: 400;
+  }
 
-body {
-  overflow-x: hidden;
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    overflow-x: hidden;
+  }
+
+  button, input, textarea, select {
+    font-family: var(--font-body);
+  }
 }
 
 .font-serif, .font-editorial {
@@ -120,6 +123,7 @@ body {
    Reusable Button System: primary, glass, secondary & .animated-btn
    ========================================================================= */
 
+@layer components {
 .animated-btn,
 .btn {
   position: relative;
@@ -174,6 +178,7 @@ body {
 
   .animated-btn:hover,
   .glass-button:hover,
+  .glass-button-light:hover,
   .btn:hover {
     color: #11110F;
     transform: translateY(-2px);
@@ -197,6 +202,22 @@ body {
   box-shadow: 0 6px 24px rgba(17, 17, 15, 0.08);
 }
 
+.glass-button-light {
+  background: rgba(250, 248, 238, 0.82);
+  color: #111111;
+  border: 1px solid rgba(17, 17, 17, 0.16);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 14px rgba(17, 17, 15, 0.06);
+  cursor: pointer;
+  transition: transform 200ms ease, background-color 200ms ease, border-color 200ms ease;
+}
+
+.glass-button-light:hover {
+  background: #FAF8EE;
+  border-color: rgba(17, 17, 17, 0.32);
+}
+
 .btn--secondary {
   background: transparent;
   color: #11110F;
@@ -205,15 +226,18 @@ body {
 
 .animated-btn:active,
 .glass-button:active,
+.glass-button-light:active,
 .btn:active {
   transform: translateY(1px);
 }
 
 .animated-btn:focus-visible,
 .glass-button:focus-visible,
+.glass-button-light:focus-visible,
 .btn:focus-visible {
   outline: 2px solid #E09290;
   outline-offset: 3px;
+}
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -301,14 +325,16 @@ body {
 
 /* Fallbacks for browsers without backdrop-filter support */
 @supports not ((-webkit-backdrop-filter: blur(14px)) or (backdrop-filter: blur(14px))) {
-  .glass-button-primary,
   .btn--primary {
-    background: rgba(71, 47, 38, 0.96);
+    background: #E09290;
+    color: #11110F;
   }
-  .glass-button-secondary,
   .btn--glass,
   .glass-button {
-    background: rgba(250, 248, 238, 0.95);
+    background: rgba(30, 30, 28, 0.88);
+  }
+  .glass-button-light {
+    background: rgba(250, 248, 238, 0.96);
   }
   .glass-surface,
   .glass-panel {
@@ -640,5 +666,60 @@ h1, h2, h3, .font-serif {
   * {
     -webkit-tap-highlight-color: transparent;
   }
+}
+
+/* =========================================================================
+   GPU-Composited PNG Custom Cursor (All Devices, Zero-Lag)
+   ========================================================================= */
+@media (hover: hover) and (pointer: fine) {
+  html.custom-cursor-active,
+  html.custom-cursor-active * {
+    cursor: none !important;
+  }
+}
+
+.png-custom-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 99999;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  will-change: transform, opacity;
+  contain: layout style;
+  opacity: 0;
+  transition: opacity 160ms ease-out;
+  transform: translate3d(-200px, -200px, 0);
+}
+
+.png-custom-cursor[data-visible="true"] {
+  opacity: 1;
+}
+
+.png-custom-cursor__img {
+  display: block;
+  width: 52px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.28));
+  transform-origin: top left;
+  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+@media (max-width: 768px) {
+  .png-custom-cursor__img {
+    width: 44px;
+  }
+}
+
+.png-custom-cursor[data-hovered="true"] .png-custom-cursor__img {
+  transform: scale(1.16);
+}
+
+.png-custom-cursor[data-pressed="true"] .png-custom-cursor__img {
+  transform: scale(0.92);
 }
 

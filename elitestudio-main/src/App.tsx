@@ -70,7 +70,7 @@ export default function App() {
   };
 
   return (
-    <ErrorBoundary fallbackTitle="Elite24 Advisory Experience">
+    <ErrorBoundary fallbackTitle="Al-Barkat Estate Agents Advisory Experience">
       <div className="min-h-screen bg-[#F2EED8] text-[#111111] selection:bg-[#E09290] selection:text-[#111111]">
         {/* Network Handover & Connection Status Pill */}
         <NetworkStatusNotifier />

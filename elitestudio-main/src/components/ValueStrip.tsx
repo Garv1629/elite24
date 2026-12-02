@@ -6,27 +6,27 @@ export const ValueStrip: React.FC = () => {
   const credentials = [
     {
       icon: Award,
-      title: "5.0 Verified Rating",
-      subtitle: `${STUDIO_INFO.rating.count} Client Reviews`,
-      detail: "Client satisfaction across Bavdhan, Baner & Hinjawadi"
+      title: "4.7 Google Rating",
+      subtitle: `${STUDIO_INFO.rating.count} Verified Reviews`,
+      detail: "Client satisfaction across Andheri West, Azad Nagar & Lokhandwala"
     },
     {
       icon: ShieldCheck,
-      title: "100% MahaRERA",
-      subtitle: "MahaRERA: A52100003268",
-      detail: "Statutory title deed & 70% escrow account verification"
+      title: "Key Agent",
+      subtitle: "Mr Mohammed Saud",
+      detail: "Courteous conversations, smooth house hunting & landlord advocacy"
     },
     {
       icon: Clock,
-      title: "0% Brokerage",
-      subtitle: "Direct Builder Pricing",
-      detail: "Zero agency fees for homebuyers on primary inventories"
+      title: "Quick Response",
+      subtitle: "Budget-Friendly Finding",
+      detail: "Attentive flat finding tailored to your exact budget & lifestyle"
     },
     {
       icon: MapPin,
-      title: "Registered Office",
-      subtitle: "U-7 Runwal Platinum",
-      detail: "Bavdhan, Pune · In-person advisory & site coordination"
+      title: "Prime Location",
+      subtitle: "Apna Bazar Rd, Dhake Colony",
+      detail: "Andheri West, Mumbai · In-person advisory & property visits"
     }
   ];
 

@@ -10,24 +10,24 @@ interface WhyEliteProps {
 export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
   const pillars = [
     {
-      title: "Guaranteed 0% Brokerage",
-      tagline: "Direct builder transactions with ₹0 agency fee.",
-      description: "We charge zero commission to homebuyers. Our compensation is paid directly by institutional developers as authorized channel partners without adding a single rupee to your cost."
+      title: "Courteous & Pleasant Service",
+      tagline: "Rare quality in the real estate world.",
+      description: "Our clients consistently highlight Mr. Mohammed Saud and the Al-Barkat team for courteous, pleasant, and respectful conversations throughout the house hunt."
     },
     {
-      title: "100% MahaRERA Verified",
-      tagline: "Registration: A52100003268.",
-      description: "Every listed project undergoes strict statutory audits: Commencement Certificates, clear title ownership, sanction plans, and 70% escrow account compliance."
+      title: "4.7 Google Rating",
+      tagline: "102 Verified Client Reviews.",
+      description: "Highly rated by local guides and homeowners. Proven excellence in flat finding, studio apartments, and client satisfaction in Andheri West."
     },
     {
-      title: "Direct Builder Pricing",
-      tagline: "Transparent cost sheets with zero markups.",
-      description: "Gain direct access to genuine developer price sheets, launch payment schemes, and builder negotiations without intermediary interference."
+      title: "Landlord Advocacy",
+      tagline: "Speaking on your behalf with landlords.",
+      description: "We do not just show properties; we advocate for our clients with landlords to secure fair terms, smooth move-ins, and comfortable living spaces."
     },
     {
-      title: "Pune Micro-Market Focus",
-      tagline: "Bavdhan, Baner, Balewadi & Hinjawadi.",
-      description: "Deep neighborhood expertise across Western Pune. From infrastructure impacts like Pune Metro Line 3 to hyper-local capital appreciation patterns."
+      title: "Andheri West Focus",
+      tagline: "Dhake Colony, Azad Nagar & Sahakar Nagar.",
+      description: "Hyper-local micro-market knowledge across Apna Bazar Rd, Lokhandwala, DN Nagar, and Mumbai's Western Suburbs for budget-friendly homes."
     }
   ];
 
@@ -48,7 +48,7 @@ export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
               <span className="italic font-serif text-[#111111]/60">Purchased with certainty.</span>
             </h2>
             <p className="text-base sm:text-lg text-[#111111]/80 font-light leading-relaxed font-sans">
-              Elite24 Property Consulting Company pairs deep Pune micro-market intelligence with strict MahaRERA due diligence and direct builder pricing.
+              Al-Barkat Estate Agents pairs deep Andheri West micro-market intelligence with dedicated client advocacy and smooth house hunting.
             </p>
           </div>
 
@@ -75,7 +75,7 @@ export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
 
                 <div className="pt-4 border-t border-[#111111]/10 flex items-center gap-2 text-[11px] text-[#111111]/60 font-mono">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#E09290]" />
-                  <span>Guaranteed Elite24 Standard</span>
+                  <span>Guaranteed Al-Barkat Standard</span>
                 </div>
               </div>
             ))}
@@ -87,7 +87,7 @@ export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
           <div className="lg:col-span-6 space-y-6">
             <div className="space-y-2">
               <span className="text-xs uppercase tracking-[0.25em] text-[#E09290] block font-mono font-bold">
-                The Elite24 Philosophy
+                The Al-Barkat Philosophy
               </span>
               <h3 className="font-serif text-3xl sm:text-5xl text-[#111111] leading-tight">
                 Behind every home <br />
@@ -96,11 +96,11 @@ export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
             </div>
 
             <p className="text-sm sm:text-base text-[#111111]/85 font-light leading-relaxed font-sans">
-              Elite24 Property Consulting Company is a Pune-based real estate advisory firm specializing in primary residential developments, new launches, and luxury residences across West Pune. Backed by MahaRERA Registration A52100003268, we bring institutional clarity, verified developer track records, and zero-brokerage advisory together under one roof.
+              Al-Barkat Estate Agents (अल-बरकत एस्टेट एजेंट्स) is an Andheri West, Mumbai-based real estate advisory firm specializing in residential flats, studio apartments, and family house hunts across Mumbai's Western Suburbs. Rated 4.7 stars across 102 verified Google reviews, we bring courteous conversations, honest landlord negotiations, and attentive guidance under one roof.
             </p>
 
             <p className="text-xs sm:text-sm text-[#111111]/65 leading-relaxed font-sans">
-              We operate our registered office at <strong className="text-[#111111] font-semibold">U-7 Runwal Platinum, Bavdhan, Pune, 411021</strong>. Unlike unorganized brokers who push speculative projects, our certified property advisors provide unbiased comparisons across Grade-A builders including Goel Ganga, Kolte Patil, Rohan Builders, and VTP Realty.
+              We operate our office at <strong className="text-[#111111] font-semibold">Apna Bazar Rd, Dhake Colony, Sahakar Nagar, Azad Nagar, Andheri West, Mumbai 400053</strong>. Led by Mr. Mohammed Saud, our team provides attentive property hunting, smooth transitions, and reliable advice.
             </p>
 
             <div className="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -130,25 +130,25 @@ export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
               sizes="(max-width: 768px) 100vw, 600px"
               loading="lazy"
               decoding="async"
-              alt="Elite24 Property Consulting Office in Bavdhan Pune"
+              alt="Al-Barkat Estate Agents Office in Andheri West Mumbai"
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/80 via-transparent to-transparent" />
             <div className="absolute bottom-6 left-6 right-6 flex items-end justify-between">
               <div>
                 <p className="text-xs uppercase tracking-widest text-[#E09290] font-mono font-bold">
-                  Registered Corporate Office
+                  Office Location
                 </p>
                 <p className="font-serif text-xl text-[#F2EED8]">
-                  U-7 Runwal Platinum
+                  Apna Bazar Rd, Dhake Colony
                 </p>
                 <p className="text-xs text-[#F2EED8]/70 font-sans">
-                  Bavdhan, Pune, Maharashtra 411021
+                  Andheri West, Mumbai, Maharashtra 400053
                 </p>
               </div>
 
               <div className="glass-badge text-xs text-[#111111] px-4 py-1.5 font-mono font-bold rounded-full">
-                MahaRERA A52100003268
+                4.7 ★ (102 Reviews)
               </div>
             </div>
           </div>

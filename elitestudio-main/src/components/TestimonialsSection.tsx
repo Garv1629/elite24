@@ -27,6 +27,12 @@ export const TestimonialsSection: React.FC = () => {
               What our clients <br />
               <span className="italic text-[#111111]/70">remember.</span>
             </h2>
+            <div className="flex flex-wrap items-center gap-2 pt-2">
+              <span className="text-[11px] bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">budget-friendly (9)</span>
+              <span className="text-[11px] bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">beautiful house (8)</span>
+              <span className="text-[11px] bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">flat finding (5)</span>
+              <span className="text-[11px] bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">quick response (8)</span>
+            </div>
           </div>
 
           <div className="flex items-center gap-2 self-start md:self-end">

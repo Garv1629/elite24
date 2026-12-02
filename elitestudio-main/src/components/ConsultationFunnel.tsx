@@ -17,10 +17,10 @@ export const ConsultationFunnel: React.FC<ConsultationFunnelProps> = ({
   initialContext = ""
 }) => {
   const [step, setStep] = useState<number>(initialStep);
-  const [propertyType, setPropertyType] = useState<string>('3 BHK');
-  const [selectedServices, setSelectedServices] = useState<string[]>(['Zero-Brokerage Primary Advisory']);
+  const [propertyType, setPropertyType] = useState<string>('Studio Apartment');
+  const [selectedServices, setSelectedServices] = useState<string[]>(['Flat Finding & Consultation']);
   const [timeline, setTimeline] = useState<string>('Ready to Move (Immediate)');
-  const [consultationMode, setConsultationMode] = useState<string>('Office Visit (U-7 Runwal Platinum, Bavdhan)');
+  const [consultationMode, setConsultationMode] = useState<string>('Office Visit (Apna Bazar Rd, Andheri West)');
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
@@ -63,11 +63,11 @@ export const ConsultationFunnel: React.FC<ConsultationFunnelProps> = ({
   };
 
   const whatsappInquiryUrl = getWhatsAppUrl(
-    `Hello Elite24! I would like to schedule an advisory consultation for a ${propertyType} in ${formData.society || 'Pune'}.
+    `Hello Al-Barkat Estate Agents! I would like to schedule an advisory consultation for a ${propertyType} in ${formData.society || 'Andheri West, Mumbai'}.
 Scope: ${selectedServices.join(', ')}
 Timeline: ${timeline}
 Preferred Mode: ${consultationMode}
-Client: ${formData.name || 'Homebuyer'} (${formData.phone || 'Phone pending'})`
+Client: ${formData.name || 'Client'} (${formData.phone || 'Phone pending'})`
   );
 
   return (
@@ -87,14 +87,14 @@ Client: ${formData.name || 'Homebuyer'} (${formData.phone || 'Phone pending'})`
             {/* Header */}
             <div className="space-y-2">
               <div className="flex items-center justify-between text-xs text-[#111111]/60 uppercase tracking-[0.25em] font-mono font-bold">
-                <span className="text-[#E09290]">Elite24 Property Advisory</span>
+                <span className="text-[#E09290]">Al-Barkat Estate Agents</span>
                 <span className="glass-badge rounded-full px-3 py-0.5 text-[10px]">Step {step} of 4</span>
               </div>
               <h3 className="font-serif text-3xl sm:text-4xl text-[#111111]">
-                Let's find your Pune property.
+                Let's find your Mumbai property.
               </h3>
               <p className="text-xs text-[#111111]/65 font-sans">
-                U-7 Runwal Platinum, Bavdhan, Pune, Maharashtra 411021 · MahaRERA: A52100003268
+                Apna Bazar Rd, Dhake Colony, Sahakar Nagar, Azad Nagar, Andheri West, Mumbai 400053 · 4.7 ★ (102 Reviews)
               </p>
             </div>
 
@@ -270,8 +270,8 @@ Client: ${formData.name || 'Homebuyer'} (${formData.phone || 'Phone pending'})`
                   </label>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                     {[
-                      'Office Visit (U-7 Runwal Platinum, Bavdhan)',
-                      'Assisted Developer Site Tour',
+                      'Office Visit (Apna Bazar Rd, Andheri West)',
+                      'Assisted Property Tour',
                       'Virtual Video Advisory Call'
                     ].map((m) => (
                       <button
@@ -320,7 +320,7 @@ Client: ${formData.name || 'Homebuyer'} (${formData.phone || 'Phone pending'})`
                     Step 04
                   </span>
                   <h4 className="font-serif text-2xl text-[#111111]">
-                    Your Details & Preferred Pune Location
+                    Your Details & Preferred Location in Mumbai
                   </h4>
                 </div>
 
@@ -357,14 +357,14 @@ Client: ${formData.name || 'Homebuyer'} (${formData.phone || 'Phone pending'})`
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="space-y-1.5">
                     <label className="text-[11px] uppercase tracking-wider text-[#111111]/60 font-mono">
-                      Preferred Locality / Sector in Pune *
+                      Preferred Locality in Mumbai *
                     </label>
                     <input
                       type="text"
                       required
                       value={formData.society}
                       onChange={(e) => setFormData({ ...formData, society: e.target.value })}
-                      placeholder="e.g. Bavdhan, Baner, Balewadi, Hinjawadi"
+                      placeholder="e.g. Andheri West, Azad Nagar, Lokhandwala, Versova"
                       className="w-full p-3.5 rounded-xl bg-[#FAF8EE] border border-[#111111]/20 text-[#111111] text-xs focus:border-[#E09290] outline-none font-sans"
                     />
                   </div>
@@ -431,10 +431,10 @@ Client: ${formData.name || 'Homebuyer'} (${formData.phone || 'Phone pending'})`
                 Advisory Request Received
               </span>
               <h3 className="font-serif text-3xl sm:text-4xl text-[#111111]">
-                Thank you, {formData.name || 'Homebuyer'}.
+                Thank you, {formData.name || 'Client'}.
               </h3>
               <p className="text-sm text-[#111111]/70 max-w-md mx-auto font-sans">
-                Our Senior Property Advisor will contact you within 2 hours to confirm your consultation or assisted site visit.
+                Our property advisor Mr Mohammed Saud or a team member will contact you shortly to confirm your consultation or property visit.
               </p>
             </div>
 

@@ -53,11 +53,11 @@ export const StudioIntro: React.FC<StudioIntroProps> = ({ onOpenConsultation }) 
             </span>
             <span className="text-[#111111]/25">|</span>
             <span className="text-xs uppercase tracking-[0.2em] text-[#E09290] font-mono">
-              SPECIFICATION // PUNE PROPERTIES
+              SPECIFICATION // GAUR CITY 2 & NOIDA EXTENSION
             </span>
           </div>
           <span className="text-xs font-mono tracking-wider text-[#111111]/60 uppercase">
-            Bavdhan · Baner · Balewadi · Hinjawadi
+            14th Avenue · Gaur City 2 · Noida Extension · Ghaziabad
           </span>
         </div>
 
@@ -66,7 +66,7 @@ export const StudioIntro: React.FC<StudioIntroProps> = ({ onOpenConsultation }) 
           <div className="lg:col-span-8 space-y-8">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 glass-badge text-[11px] uppercase tracking-[0.25em] text-[#111111]/80 font-mono">
               <span className="text-[#E09290]">✦</span>
-              <span>Zero Brokerage × 100% MahaRERA Compliance</span>
+              <span>Real Estate Consultant × 4.8 Google Rating</span>
             </div>
             <div className="overflow-hidden">
               <h2 className="font-serif text-4xl sm:text-6xl md:text-7xl lg:text-[5.5rem] leading-[1.0] tracking-tight font-normal text-[#111111]">
@@ -75,20 +75,20 @@ export const StudioIntro: React.FC<StudioIntroProps> = ({ onOpenConsultation }) 
               </h2>
             </div>
             <p className="text-lg sm:text-2xl text-[#111111]/85 font-light max-w-2xl leading-relaxed font-sans">
-              Elite24 Property Consulting Company is a Pune-based real estate advisory firm serving discerning homebuyers across Western and Eastern Pune. We merge statutory MahaRERA due diligence, direct builder pricing, and zero-brokerage advisory into a seamless, trusted acquisition journey.
+              Bhardwaj Properties (भारद्वाज प्रोपर्टीज) is a Real Estate Consultant at 14th Avenue, Gaur City 2, Ghaziabad, Uttar Pradesh – 201009, serving the Noida Extension region. Open 24 hours and rated 4.8/5 across 202 Google reviews, we offer Residential Flat Rentals, 1 BHK Flat Rentals, Property Search Assistance, Budget-Based Property Assistance, and Office Space Assistance, with contact Piyush Bhardwaj (mentioned in customer reviews).
             </p>
           </div>
 
           <div className="lg:col-span-4 space-y-6 pt-4 lg:pt-8">
             <div className="p-8 bg-[#FAF8EE] border border-[#111111]/10 shadow-[0_4px_24px_rgba(0,0,0,0.03)] space-y-4">
               <div className="inline-block px-3 py-1 bg-[#E09290]/15 text-[#111111] text-[10px] uppercase tracking-[0.2em] font-mono font-medium rounded-full">
-                Direct Developer Pricing
+                Property Search & Client Assistance
               </div>
               <h3 className="font-serif text-2xl text-[#111111] leading-tight">
-                From Due Diligence to Key Handover
+                From Property Search to Key Handover
               </h3>
               <p className="text-xs text-[#111111]/70 leading-relaxed font-sans">
-                From title deed scrutiny and 70% escrow compliance audits to assisted developer sales lounge visits and transparent price sheet negotiations, every step is guided by our certified property advisors.
+                From residential flat rentals and 1 BHK flats to budget-based property matching and office space assistance, every step is supported round the clock.
               </p>
               <div className="pt-2">
                 <Button
@@ -106,12 +106,12 @@ export const StudioIntro: React.FC<StudioIntroProps> = ({ onOpenConsultation }) 
 
             <div className="grid grid-cols-2 gap-4 text-xs">
               <div className="p-5 bg-[#FAF8EE] border border-[#111111]/10">
-                <p className="font-serif text-2xl text-[#111111]">Registered</p>
-                <p className="text-xs text-[#111111]/65 mt-1 font-sans">U-7 Runwal Platinum, Bavdhan, Pune</p>
+                <p className="font-serif text-2xl text-[#111111]">Office</p>
+                <p className="text-xs text-[#111111]/65 mt-1 font-sans">14th Avenue, Gaur City 2, Ghaziabad – 201009</p>
               </div>
               <div className="p-5 bg-[#FAF8EE] border border-[#111111]/10">
-                <p className="font-serif text-2xl text-[#111111]">Verified</p>
-                <p className="text-xs text-[#111111]/65 mt-1 font-sans">MahaRERA Registration A52100003268</p>
+                <p className="font-serif text-2xl text-[#111111]">Rating</p>
+                <p className="text-xs text-[#111111]/65 mt-1 font-sans">Google 4.8 ★ (202 Reviews) · Open 24 hours</p>
               </div>
             </div>
           </div>
@@ -132,12 +132,12 @@ export const StudioIntro: React.FC<StudioIntroProps> = ({ onOpenConsultation }) 
               sizes="(max-width: 768px) 100vw, 1200px"
               loading="lazy"
               decoding="async"
-              alt="Elite24 Property Consulting in Pune"
+              alt="Bhardwaj Properties in Gaur City 2, Ghaziabad"
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/70 via-transparent to-transparent" />
             <div className="absolute bottom-6 left-6 lg:bottom-10 lg:left-10 text-xs text-[#F2EED8] tracking-[0.25em] uppercase font-mono px-4 py-2 bg-[#111111]/70 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
-              Kolte Patil 24K Altura · Signature Baner Sky Mansions
+              Bhardwaj Properties · 14th Avenue, Gaur City 2, Ghaziabad
             </div>
           </motion.div>
         </div>
@@ -146,33 +146,33 @@ export const StudioIntro: React.FC<StudioIntroProps> = ({ onOpenConsultation }) 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pt-8 border-t border-[#111111]/15">
           <div className="space-y-2.5">
             <span className="text-xs font-mono text-[#E09290] font-bold">01</span>
-            <h4 className="font-serif text-2xl text-[#111111]">Zero Brokerage</h4>
+            <h4 className="font-serif text-2xl text-[#111111]">Open 24 Hours</h4>
             <p className="text-xs text-[#111111]/70 leading-relaxed font-sans">
-              Guaranteed 0% commission on primary developer inventories with zero hidden markups.
+              Available round the clock for inquiries, property shortlisting, and visit coordination.
             </p>
           </div>
 
           <div className="space-y-2.5">
             <span className="text-xs font-mono text-[#E09290] font-bold">02</span>
-            <h4 className="font-serif text-2xl text-[#111111]">MahaRERA Audited</h4>
+            <h4 className="font-serif text-2xl text-[#111111]">4.8 ★ Google Rating</h4>
             <p className="text-xs text-[#111111]/70 leading-relaxed font-sans">
-              Rigorous verification of Commencement Certificates, title deeds, and 70% escrow accounts.
+              Rated 4.8 out of 5 across 202 Google reviews in Gaur City 2 & Noida Extension.
             </p>
           </div>
 
           <div className="space-y-2.5">
             <span className="text-xs font-mono text-[#E09290] font-bold">03</span>
-            <h4 className="font-serif text-2xl text-[#111111]">Direct Builder Pricing</h4>
+            <h4 className="font-serif text-2xl text-[#111111]">Budget-Based Search</h4>
             <p className="text-xs text-[#111111]/70 leading-relaxed font-sans">
-              Transparent developer cost sheets, launch benefits, and direct builder negotiations.
+              Focused residential flat and 1 BHK rental options tailored strictly to your budget.
             </p>
           </div>
 
           <div className="space-y-2.5">
             <span className="text-xs font-mono text-[#E09290] font-bold">04</span>
-            <h4 className="font-serif text-2xl text-[#111111]">Assisted Site Tours</h4>
+            <h4 className="font-serif text-2xl text-[#111111]">Office Space Assistance</h4>
             <p className="text-xs text-[#111111]/70 leading-relaxed font-sans">
-              Chaperoned visits to developer experience centers with unbiased layout and carpet analysis.
+              Dedicated assistance for commercial offices and workspaces in the Noida Extension region.
             </p>
           </div>
         </div>

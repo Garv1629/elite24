@@ -13,95 +13,95 @@ export const SERVICES_DATA: ServiceItem[] = [
   {
     id: "zero-brokerage-advisory",
     number: "01",
-    title: "Zero-Brokerage Primary Advisory",
-    tagline: "Direct builder transactions with 0% brokerage fees.",
-    summary: "We represent the homebuyer with zero consultation or advisory fees on primary developer inventories. Our compensation is paid directly by institutional developers as authorized channel partners without adding a single rupee to your purchase price.",
+    title: "Flat Finding & Property Advisory",
+    tagline: "Dedicated representation with courteous guidance.",
+    summary: "We represent clients seeking flats and studio apartments with genuine attention to requirements. Our team, led by Mr. Mohammed Saud, provides transparent property options and honest landlord negotiations.",
     deliverables: [
-      "Unbiased access to Grade-A developer inventories across West Pune",
-      "Transparent builder cost sheets with no hidden broker markups",
-      "Direct negotiations for exclusive payment plans and subvention schemes",
-      "Zero brokerage guarantee on all under-construction and new launch bookings"
+      "Attentive search for budget-friendly flats and studio apartments",
+      "Transparent price and deposit terms with no hidden surprises",
+      "Direct discussions and advocacy on your behalf with landlords",
+      "Quick response and smooth relocation into your new space"
     ],
     specs: [
-      { label: "Advisory Fee", value: "0% Commission (Guaranteed ₹0 Brokerage)" },
-      { label: "Coverage", value: "Grade-A Pune Institutional Builders" },
-      { label: "Pricing Model", value: "Direct Developer Allotment Rates" }
+      { label: "Advisory Service", value: "Dedicated Real Estate Agent" },
+      { label: "Coverage", value: "Andheri West & Mumbai Western Suburbs" },
+      { label: "Lead Advisor", value: "Mr Mohammed Saud (Saud)" }
     ],
     imageUrl: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
   },
   {
     id: "maharera-due-diligence",
     number: "02",
-    title: "MahaRERA Due Diligence & Audits",
-    tagline: "100% verified statutory compliance before you commit capital.",
-    summary: "Rigorous statutory scrutiny for absolute peace of mind. As a MahaRERA-registered consulting firm (Reg: A52100003268), we cross-reference project registrations, 70% statutory escrow account adherence, title clearance certificates, and sanctioned municipal layouts.",
+    title: "Property Verification & Documentation",
+    tagline: "Verified properties and clear terms before you commit.",
+    summary: "Rigorous verification for absolute peace of mind. Al-Barkat Estate Agents verifies title ownership, society NOC guidelines, and agreement terms so your move is seamless and worry-free.",
     deliverables: [
-      "MahaRERA project registration and sanctioned floor plan verification",
-      "70% developer escrow account compliance and utilization checks",
-      "Commencement Certificate (CC) and title search audit",
-      "Clear milestone breakdown and realistic possession schedule evaluation"
+      "Property ownership and society document verification",
+      "Clear terms for rental agreements and sale deeds",
+      "Scrutiny of maintenance, parking, and building amenities",
+      "Assistance with police verification and registered agreements"
     ],
     specs: [
-      { label: "Regulatory Status", value: "MahaRERA Registered (A52100003268)" },
-      { label: "Audit Scope", value: "Title, CC, 70% Escrow & Layout Sanctions" },
-      { label: "Buyer Assurance", value: "100% Verified Statutory Compliance" }
+      { label: "Agency", value: "Al-Barkat Estate Agents" },
+      { label: "Rating", value: "4.7 ★ (102 Google Reviews)" },
+      { label: "Client Assurance", value: "100% Attentive & Verified Service" }
     ],
     imageUrl: "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1400&q=85"
   },
   {
     id: "assisted-site-visits",
     number: "03",
-    title: "Assisted Site Visits & Layout Audits",
-    tagline: "Private developer lounge tours with an unbiased expert.",
-    summary: "Never step into a high-pressure builder sales lounge alone. An Elite24 senior property advisor coordinates your private tour, examines carpet area efficiency, inspects sample flat structural quality, and evaluates natural daylight and ventilation orientations.",
+    title: "Assisted Property Visits & Room Inspection",
+    tagline: "Chaperoned property visits with an experienced advisor.",
+    summary: "Never hunt for a house alone. An Al-Barkat real estate advisor coordinates your property visits, inspects room layout efficiency, evaluates natural light and ventilation, and assists with landlord discussions.",
     deliverables: [
-      "VIP scheduled appointments at developer experience centers",
-      "Carpet area efficiency calculation (RERA carpet vs. usable area)",
-      "Natural sunlight, ventilation, and floorplate layout inspection",
-      "Objective comparison against adjacent competing micro-market projects"
+      "Scheduled visits at your convenient time across Andheri West",
+      "Room inspection (layout, ventilation, furnishing condition)",
+      "Attention to detail in setting up your space",
+      "Landlord advocacy and courteous negotiation"
     ],
     specs: [
-      { label: "Chaperoned Visits", value: "Dedicated Senior Property Advisor" },
-      { label: "Transit Logistics", value: "Coordinated Site Logistics across Pune" },
-      { label: "Evaluation", value: "Unbiased Technical & Layout Scrutiny" }
+      { label: "Chaperoned Visits", value: "Dedicated Real Estate Agent" },
+      { label: "Transit Logistics", value: "Coordinated Visits across Andheri West" },
+      { label: "Service Quality", value: "Courteous & Pleasant Conversations" }
     ],
     imageUrl: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=85"
   },
   {
     id: "micro-market-research",
     number: "04",
-    title: "Micro-Market Capital Intelligence",
-    tagline: "Data-driven insights across Baner, Bavdhan, Balewadi & Hinjawadi.",
-    summary: "Property purchases should be guided by infrastructure fundamentals, not speculation. We provide detailed micro-market reports evaluating Pune Metro Line 3 corridors, Chandani Chowk flyover impacts, Ring Road arterial developments, and historical capital appreciation rates.",
+    title: "Micro-Market Neighborhood Intelligence",
+    tagline: "Local insights across Apna Bazar, Azad Nagar, Sahakar Nagar & Lokhandwala.",
+    summary: "House hunting should be guided by local neighborhood knowledge. We provide detailed micro-market insights covering Metro connectivity, daily markets, schools, and rental trends across Andheri West.",
     deliverables: [
-      "Micro-market price trend analysis across West & East Pune",
-      "Infrastructure impact assessments (Metro Line 3, Ring Road, arterial flyovers)",
-      "Rental yield projections for IT professional tenant corridors",
-      "5-year capital appreciation forecasts based on municipal master plans"
+      "Hyper-local market rent and price trend analysis",
+      "Proximity to Azad Nagar & D.N. Nagar Metro stations",
+      "Neighborhood livability (markets, cafes, transit, safety)",
+      "Curated options for budget-friendly homes"
     ],
     specs: [
-      { label: "Micro-Markets", value: "Bavdhan, Baner, Balewadi, Hinjawadi, Wakad" },
-      { label: "Data Modeling", value: "Infrastructure & Price Trend Analysis" },
-      { label: "Orientation", value: "Owner-Occupier & High-Yield Investors" }
+      { label: "Localities", value: "Dhake Colony, Azad Nagar, Sahakar Nagar, Lokhandwala" },
+      { label: "Focus", value: "Flat Finding & Studio Apartments" },
+      { label: "Office", value: "Apna Bazar Rd, Andheri West" }
     ],
     imageUrl: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1400&q=85"
   },
   {
     id: "loan-documentation-support",
     number: "05",
-    title: "Home Loan & Registration Support",
-    tagline: "Seamless guidance from sanction to registered sale deed.",
-    summary: "End-to-end transactional peace of mind. We connect you with top banking partners (SBI, HDFC, ICICI, Axis) for fast-track approvals and preferential interest rates, while facilitating complete Builder-Buyer Agreement review and registration at Pune sub-registrar offices.",
+    title: "Smooth Move-In & Registration Support",
+    tagline: "End-to-end assistance from property selection to move-in.",
+    summary: "Super helpful with all the work that comes along with moving into a new space. We assist with registration, society paperwork, utility setup, and seamless handover.",
     deliverables: [
-      "Direct liaison with leading national and private housing finance institutions",
-      "Assistance with loan sanction, eligibility checks, and disbursement stages",
-      "Legal drafting review of Builder-Buyer Agreements (BBA)",
-      "Full on-ground assistance during registration at Pune Sub-Registrar"
+      "Direct assistance with agreement registration in Mumbai",
+      "Support with moving in and space handover",
+      "Society approvals and landlord liaison",
+      "Ongoing advisory for all your real estate needs"
     ],
     specs: [
-      { label: "Banking Network", value: "SBI, HDFC Bank, ICICI Bank, Axis Bank" },
-      { label: "Legal Scrutiny", value: "Builder-Buyer Agreement Clause Review" },
-      { label: "Closing Service", value: "End-to-End Pune Registration Support" }
+      { label: "Phone Line", value: "083691 32945" },
+      { label: "Hours", value: "Open · Closes 7:30 pm" },
+      { label: "Support", value: "Smooth Relocation & Move-In Support" }
     ],
     imageUrl: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1400&q=85"
   }

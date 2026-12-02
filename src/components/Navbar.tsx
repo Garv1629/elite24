@@ -126,7 +126,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenEstima
             onClick={handleLogoClick}
             className="site-header__logo group"
             data-cursor="HOME"
-            aria-label="Elite24 Property Consulting — Home"
+            aria-label="Bhardwaj Properties — Home"
           >
             <span
               className={`site-header__logo-title ${
@@ -135,14 +135,14 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenEstima
                   : 'text-[#FAF8ED] group-hover:text-[#E09290]'
               }`}
             >
-              ELITE24
+              BHARDWAJ
             </span>
             <span
               className={`site-header__logo-sub ${
                 isScrolled ? 'text-[#575249]' : 'text-[#F2EED8]/85'
               }`}
             >
-              Property Consulting · Pune
+              Properties · Gaur City 2
             </span>
           </a>
 
@@ -246,7 +246,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenEstima
                   Navigation
                 </span>
                 <span className="text-[11px] tracking-wider uppercase text-[#111111]/60 font-mono">
-                  Elite24 Pune
+                  Bhardwaj Gaur City 2
                 </span>
               </div>
 
@@ -273,10 +273,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenEstima
             <div className="border-t border-[#111111]/10 pt-5 mt-6 space-y-4">
               <div className="text-xs text-[#575249] space-y-1 font-sans">
                 <p className="text-[#111111] font-semibold text-sm">
-                  U-7 Runwal Platinum
+                  14th Avenue, Gaur City 2
                 </p>
                 <p className="text-[12px] text-[#575249]">
-                  Bavdhan, Pune, Maharashtra 411021
+                  Ghaziabad, Uttar Pradesh – 201009, India (Noida Extension)
                 </p>
 
                 {/* Direct tap-to-call Phone contact */}
@@ -296,7 +296,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenEstima
                 <Button
                   variant="secondary"
                   size="md"
-                  href={getWhatsAppUrl("Hi Elite24, I would like to inquire about MahaRERA verified properties in Pune.")}
+                  href={getWhatsAppUrl("Hi Bhardwaj Properties, I would like to inquire about residential flat rentals, 1 BHK flats, or office spaces in Gaur City 2, Noida Extension.")}
                   target="_blank"
                   className="font-semibold w-full"
                   iconPosition="left"

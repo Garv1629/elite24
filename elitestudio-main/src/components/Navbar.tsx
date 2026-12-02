@@ -115,9 +115,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenEstima
     <>
       <header
         ref={headerRef}
-        className={`site-header ${
-          isScrolled ? 'site-header--scrolled' : 'site-header--unscrolled'
-        }`}
+        className={`site-header ${isScrolled ? 'site-header--scrolled' : 'site-header--unscrolled'
+          }`}
       >
         <div className="site-header__inner">
           {/* 1. Brand Logo (Anchored Left across all screen sizes) */}
@@ -126,31 +125,28 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenEstima
             onClick={handleLogoClick}
             className="site-header__logo group"
             data-cursor="HOME"
-            aria-label="Elite24 Property Consulting — Home"
+            aria-label="Al-Barkat Estate Agents — Home"
           >
             <span
-              className={`site-header__logo-title ${
-                isScrolled
+              className={`site-header__logo-title ${isScrolled
                   ? 'text-[#111111] group-hover:text-[#E09290]'
                   : 'text-[#FAF8ED] group-hover:text-[#E09290]'
-              }`}
+                }`}
             >
-              ELITE24
+              AL-BARKAT
             </span>
             <span
-              className={`site-header__logo-sub ${
-                isScrolled ? 'text-[#575249]' : 'text-[#F2EED8]/85'
-              }`}
+              className={`site-header__logo-sub ${isScrolled ? 'text-[#575249]' : 'text-[#F2EED8]/85'
+                }`}
             >
-              Property Consulting · Pune
+              Estate Agents · Andheri West
             </span>
           </a>
 
           {/* 2. Desktop Navigation Links (>= 1024px: Balanced horizontal row) */}
           <nav
-            className={`site-header__nav ${
-              isScrolled ? 'text-[#111111]/85' : 'text-[#FAF8ED]/90'
-            }`}
+            className={`site-header__nav ${isScrolled ? 'text-[#111111]/85' : 'text-[#FAF8ED]/90'
+              }`}
             aria-label="Primary Navigation"
           >
             {navLinks.map((link) => (
@@ -170,11 +166,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenEstima
             {/* Phone Contact Pill */}
             <a
               href={`tel:${STUDIO_INFO.phone}`}
-              className={`site-header__contact-link ${
-                isScrolled
+              className={`site-header__contact-link ${isScrolled
                   ? 'bg-[#FAF8EE]/90 border-[#111111]/15 text-[#575249] hover:text-[#111111] hover:border-[#111111]/30 hover:bg-[#FAF8EE]'
                   : 'bg-[#111111]/55 border-[#FAF8ED]/20 text-[#FAF8ED]/90 hover:text-[#FAF8ED] hover:border-[#FAF8ED]/40 backdrop-blur-sm'
-              }`}
+                }`}
               title="Direct Studio Phone Line"
             >
               <Phone className="w-3.5 h-3.5 text-[#E09290] shrink-0" />
@@ -202,11 +197,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenEstima
             id="mobile-menu-toggle"
             type="button"
             onClick={() => setMobileMenuOpen((prev) => !prev)}
-            className={`site-header__menu-toggle ${
-              isScrolled
+            className={`site-header__menu-toggle ${isScrolled
                 ? 'border-[#111111]/15 text-[#111111] hover:text-[#E09290] bg-[#FAF8EE]/90'
                 : 'border-[#FAF8ED]/20 text-[#FAF8ED] hover:text-[#E09290] bg-[#111111]/55 backdrop-blur-md'
-            }`}
+              }`}
             aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
             aria-expanded={mobileMenuOpen}
             aria-controls="mobile-navigation-menu"
@@ -246,7 +240,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenEstima
                   Navigation
                 </span>
                 <span className="text-[11px] tracking-wider uppercase text-[#111111]/60 font-mono">
-                  Elite24 Pune
+                  Al-Barkat Mumbai
                 </span>
               </div>
 
@@ -273,10 +267,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenEstima
             <div className="border-t border-[#111111]/10 pt-5 mt-6 space-y-4">
               <div className="text-xs text-[#575249] space-y-1 font-sans">
                 <p className="text-[#111111] font-semibold text-sm">
-                  U-7 Runwal Platinum
+                  Apna Bazar Rd, Dhake Colony
                 </p>
                 <p className="text-[12px] text-[#575249]">
-                  Bavdhan, Pune, Maharashtra 411021
+                  Sahakar Nagar, Azad Nagar, Andheri West, Mumbai 400053
                 </p>
 
                 {/* Direct tap-to-call Phone contact */}
@@ -296,7 +290,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenEstima
                 <Button
                   variant="secondary"
                   size="md"
-                  href={getWhatsAppUrl("Hi Elite24, I would like to inquire about MahaRERA verified properties in Pune.")}
+                  href={getWhatsAppUrl("Hi Al-Barkat Estate Agents, I would like to inquire about flats and properties in Andheri West.")}
                   target="_blank"
                   className="font-semibold w-full"
                   iconPosition="left"

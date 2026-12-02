@@ -7,32 +7,32 @@ export const ProcessSection: React.FC = () => {
       number: "01",
       title: "DISCOVER",
       headline: "Consultation & Budget Alignment",
-      description: "We assess your lifestyle needs, preferred micro-markets (Bavdhan, Baner, Balewadi, Hinjawadi), investment horizon, and target configurations.",
-      focus: "Requirement brief & project shortlisting",
+      description: "We assess your lifestyle needs, preferred micro-markets (Andheri West, Azad Nagar, Sahakar Nagar, Lokhandwala), budget, and target configurations.",
+      focus: "Requirement brief & property shortlisting",
       icon: Compass
     },
     {
       number: "02",
-      title: "AUDIT",
-      headline: "MahaRERA & Legal Due Diligence",
-      description: "Every shortlisted project is audited against statutory MahaRERA filings (Reg: A52100003268), Commencement Certificates, title deeds, and 70% escrow balances.",
-      focus: "MahaRERA audit & title deed scrutiny",
+      title: "VERIFY",
+      headline: "Property & Landlord Due Diligence",
+      description: "Every shortlisted flat or studio is verified for genuine ownership, fair society terms, and transparent paperwork before you commit.",
+      focus: "Property verification & title scrutiny",
       icon: Sparkles
     },
     {
       number: "03",
       title: "INSPECT",
       headline: "Chaperoned Site & Floorplan Tours",
-      description: "We accompany you on private tours to developer sales lounges, evaluating usable carpet areas, natural sunlight, construction quality, and transparent price sheets.",
-      focus: "Assisted tours & direct builder negotiations",
+      description: "We accompany you on private property viewings across Andheri West, evaluating layout efficiency, room setup, natural sunlight, and transparent agreement terms.",
+      focus: "Assisted visits & courteous landlord negotiations",
       icon: Wrench
     },
     {
       number: "04",
       title: "HANDOVER",
       headline: "Allotment, Loan & Key Handover",
-      description: "We facilitate preferred home loan sanctions, coordinate Builder-Buyer Agreements, and provide on-ground assistance during registration and final possession.",
-      focus: "Registration assistance & ₹0 brokerage delivery",
+      description: "We coordinate registered agreements, society NOC paperwork, police verification, and provide on-ground assistance during room setup and final key handover.",
+      focus: "Registration assistance & smooth relocation delivery",
       icon: KeyRound
     }
   ];
@@ -57,7 +57,7 @@ export const ProcessSection: React.FC = () => {
               <span className="italic text-[#111111]/60">key handover.</span>
             </h2>
             <p className="text-base sm:text-lg text-[#111111]/80 font-light leading-relaxed font-sans">
-              A structured, transparent four-stage advisory methodology ensuring 100% MahaRERA compliance, direct builder pricing, and zero brokerage.
+              A structured, transparent four-stage advisory methodology ensuring verified properties, landlord advocacy, and smooth relocation.
             </p>
           </div>
 
