@@ -46,17 +46,17 @@ export const ValueStrip: React.FC = () => {
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-2 text-[#111111]">
                       <Icon className="w-4 h-4 text-[#111111]" />
-                      <span className="text-[11px] uppercase tracking-[0.25em] font-bold text-[#111111] font-mono">
+                      <span className="text-xs uppercase tracking-[0.12em] font-bold text-[#111111] font-mono">
                         {cred.title}
                       </span>
                     </div>
-                    <span className="text-[10px] font-mono font-bold text-[#111111]/50">0{idx + 1}</span>
+                    <span className="text-xs font-mono font-bold text-[#111111]">0{idx + 1}</span>
                   </div>
                   <p className="text-lg font-serif font-medium text-[#111111] leading-tight">
                     {cred.subtitle}
                   </p>
                 </div>
-                <p className="text-xs text-[#111111]/80 leading-relaxed font-sans">
+                <p className="text-xs text-[#111111] leading-relaxed font-sans">
                   {cred.detail}
                 </p>
               </div>

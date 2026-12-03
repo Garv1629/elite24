@@ -197,9 +197,9 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
                   <button
                     key={room.name}
                     onClick={() => setSelectedRoomIdx(idx)}
-                    className={`text-xs uppercase tracking-wider px-4 py-2 rounded-full transition-all font-sans ${selectedRoomIdx === idx
-                      ? 'bg-[#111111] text-[#F2EED8] font-semibold shadow-sm'
-                      : 'text-[#111111]/70 hover:text-[#111111] hover:bg-[#F2EED8]'
+                    className={`btn-chip ${selectedRoomIdx === idx
+                      ? 'btn-chip--dark-active'
+                      : ''
                       }`}
                   >
                     {room.name}
@@ -224,7 +224,7 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
 
               <div className="lg:col-span-4 space-y-6">
                 <div>
-                  <span className="text-[11px] uppercase tracking-[0.25em] text-[#E09290] block font-mono font-bold">
+                  <span className="text-xs tracking-[0.15em] text-[#9E4745] block font-mono font-bold">
                     Space 0{selectedRoomIdx + 1} of 0{project.rooms.length}
                   </span>
                   <h4 className="font-serif text-2xl sm:text-3xl text-[#111111] mt-1">
@@ -303,11 +303,11 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full md:w-auto">
               <Button
-                variant="glass"
+                variant="glass-light"
                 size="md"
                 href={getWhatsAppUrl(`Hi Bhardwaj Properties, I am interested in ${project.title} (${project.location}) and would like to review details and book a visit.`)}
                 target="_blank"
-                className="font-semibold text-center text-[#111111] border-[#111111]/25 bg-[#FAF8EE]/80"
+                className="font-semibold text-center"
               >
                 Ask on WhatsApp
               </Button>

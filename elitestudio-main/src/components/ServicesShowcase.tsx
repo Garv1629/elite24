@@ -27,19 +27,19 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
           <div className="max-w-3xl space-y-3">
             <div className="flex items-center gap-3">
               <span className="w-2 h-2 rounded-full bg-[#E09290]" />
-              <span className="text-xs uppercase tracking-[0.25em] text-[#111111]/70 font-semibold font-sans">
-                CHAPTER 03 // FIVE CORE SERVICES
+              <span className="text-xs tracking-[0.12em] text-[#524D45] font-semibold font-sans">
+                Chapter 03 // Five Core Services
               </span>
-              <span className="text-[#111111]/25">|</span>
-              <span className="text-[10px] uppercase tracking-[0.2em] text-[#E09290] font-mono">
-                REAL ESTATE CONSULTANT · OPEN 24 HOURS
+              <span className="text-[#524D45]">|</span>
+              <span className="text-xs tracking-[0.08em] text-[#9E4745] font-mono">
+                Real Estate Consultant · Open 24 Hours
               </span>
             </div>
             <h2 className="font-serif text-4xl sm:text-6xl lg:text-7xl text-[#111111] font-normal leading-[1.03]">
               Advisory <br />
-              <span className="italic font-serif text-[#111111]/50">disciplines.</span>
+              <span className="italic font-serif text-[#524D45]">disciplines.</span>
             </h2>
-            <p className="text-base sm:text-lg text-[#111111]/80 font-light leading-relaxed font-sans">
+            <p className="text-base sm:text-lg text-[#111111] font-light leading-relaxed font-sans">
               From Residential Flat Rentals and 1 BHK Flat Rentals to Budget-Based Property Assistance and Office Space Assistance in Gaur City 2 and Noida Extension.
             </p>
           </div>
@@ -54,10 +54,7 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                   const el = document.getElementById(`service-chapter-${idx}`);
                   if (el) el.scrollIntoView({ behavior: 'smooth' });
                 }}
-                className={`px-4 py-2 text-xs font-mono uppercase tracking-wider transition-all border rounded-full ${activeChapter === idx
-                  ? 'bg-[#E09290] text-[#111111] font-bold border-[#E09290] shadow-sm'
-                  : 'bg-[#FAF8EE] text-[#111111]/60 hover:text-[#111111] border-[#111111]/15'
-                  }`}
+                className={`btn-chip font-mono ${activeChapter === idx ? 'btn-chip--active' : ''}`}
               >
                 0{idx + 1} · {srv.title.startsWith('1 BHK') ? '1 BHK' : srv.title.split(' ')[0]}
               </button>
@@ -72,10 +69,10 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
         <div id="service-chapter-0" className="py-24 lg:py-32 px-6 lg:px-12 bg-[#FAF8EE]">
           <div className="max-w-7xl mx-auto space-y-10">
             <div className="flex items-center justify-between border-b border-[#111111]/10 pb-4">
-              <span className="font-mono text-xs text-[#E09290] font-bold tracking-[0.25em] uppercase">
+              <span className="font-mono text-xs text-[#9E4745] font-bold tracking-[0.12em]">
                 Chapter 01 · Residential Flat Rentals
               </span>
-              <span className="text-xs text-[#111111]/60 uppercase tracking-widest font-mono">
+              <span className="text-xs text-[#524D45] tracking-wider font-mono">
                 14th Avenue · Gaur City 2
               </span>
             </div>
@@ -92,7 +89,7 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/70 via-transparent to-transparent" />
-                <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider uppercase px-4 py-2 bg-[#111111]/70 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
+                <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider px-4 py-2 bg-[#111111]/75 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
                   Gaur City 2 · Noida Extension Region
                 </div>
               </div>
@@ -101,19 +98,19 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                 <h3 className="font-serif text-3xl sm:text-5xl text-[#111111] leading-tight">
                   {turnkey.title}
                 </h3>
-                <p className="text-base text-[#111111]/70 italic font-serif">
+                <p className="text-base text-[#524D45] italic font-serif">
                   "{turnkey.tagline}"
                 </p>
-                <p className="text-sm text-[#111111]/80 font-light leading-relaxed font-sans">
+                <p className="text-sm text-[#111111] font-light leading-relaxed font-sans">
                   {turnkey.summary}
                 </p>
 
                 <div className="space-y-2 pt-2 border-t border-[#111111]/15">
-                  <p className="text-xs uppercase tracking-wider text-[#111111]/60 font-mono">Chapter Deliverables:</p>
+                  <p className="text-xs tracking-wider text-[#524D45] font-mono">Chapter deliverables:</p>
                   <div className="grid grid-cols-1 gap-2">
                     {turnkey.deliverables.map((item, i) => (
-                      <div key={i} className="flex items-center gap-2 text-xs text-[#111111]/85 font-sans">
-                        <span className="text-[#E09290] font-bold">✓</span>
+                      <div key={i} className="flex items-center gap-2 text-xs text-[#111111] font-sans">
+                        <span className="text-[#9E4745] font-bold">✓</span>
                         <span>{item}</span>
                       </div>
                     ))}
@@ -140,10 +137,10 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
         <div id="service-chapter-1" className="py-24 lg:py-32 px-6 lg:px-12 bg-[#E09290] text-[#111111]">
           <div className="max-w-7xl mx-auto space-y-10">
             <div className="flex items-center justify-between border-b border-[#111111]/15 pb-4">
-              <span className="font-mono text-xs text-[#111111] font-bold tracking-[0.25em] uppercase">
+              <span className="font-mono text-xs text-[#111111] font-bold tracking-[0.12em]">
                 Chapter 02 · 1 BHK Flat Rentals
               </span>
-              <span className="text-xs text-[#111111]/75 uppercase tracking-widest font-mono font-semibold">
+              <span className="text-xs text-[#111111] tracking-wider font-mono font-semibold">
                 Ghaziabad, UP – 201009
               </span>
             </div>
@@ -153,17 +150,17 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                 <h3 className="font-serif text-3xl sm:text-5xl text-[#111111] leading-tight">
                   {kitchen.title}
                 </h3>
-                <p className="text-base text-[#111111]/85 italic font-serif">
+                <p className="text-base text-[#111111] italic font-serif">
                   "{kitchen.tagline}"
                 </p>
-                <p className="text-sm text-[#111111]/80 font-light leading-relaxed font-sans">
+                <p className="text-sm text-[#111111] font-light leading-relaxed font-sans">
                   {kitchen.summary}
                 </p>
 
                 <div className="grid grid-cols-2 gap-3 pt-2 border-t border-[#111111]/15">
                   {kitchen.specs.map((spec, i) => (
                     <div key={i} className="p-3.5 bg-[#FAF8EE] border border-[#111111]/10 shadow-sm">
-                      <p className="text-[10px] uppercase tracking-wider text-[#111111]/60 font-mono">{spec.label}</p>
+                      <p className="text-xs tracking-wider text-[#524D45] font-mono">{spec.label}</p>
                       <p className="text-xs text-[#111111] font-semibold mt-0.5 font-sans">{spec.value}</p>
                     </div>
                   ))}
@@ -193,7 +190,7 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/70 via-transparent to-transparent" />
-                <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider uppercase px-4 py-2 bg-[#111111]/70 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
+                <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider px-4 py-2 bg-[#111111]/75 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
                   14th Avenue · Ready-to-Move 1 BHK Options
                 </div>
               </div>
@@ -205,10 +202,10 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
         <div id="service-chapter-2" className="py-24 lg:py-32 px-6 lg:px-12 bg-[#FAF8EE]">
           <div className="max-w-7xl mx-auto space-y-10">
             <div className="flex items-center justify-between border-b border-[#111111]/10 pb-4">
-              <span className="font-mono text-xs text-[#E09290] font-bold tracking-[0.25em] uppercase">
+              <span className="font-mono text-xs text-[#9E4745] font-bold tracking-[0.12em]">
                 Chapter 03 · Property Search Assistance
               </span>
-              <span className="text-xs text-[#111111]/60 uppercase tracking-widest font-mono">
+              <span className="text-xs text-[#524D45] tracking-wider font-mono">
                 Gaur City 2 · Noida Extension Region
               </span>
             </div>
@@ -225,7 +222,7 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/70 via-transparent to-transparent" />
-                <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider uppercase px-4 py-2 bg-[#111111]/70 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
+                <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider px-4 py-2 bg-[#111111]/75 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
                   Guided Property Tours · Open 24 Hours
                 </div>
               </div>
@@ -234,17 +231,17 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                 <h3 className="font-serif text-3xl sm:text-5xl text-[#111111] leading-tight">
                   {furniture.title}
                 </h3>
-                <p className="text-base text-[#111111]/70 italic font-serif">
+                <p className="text-base text-[#524D45] italic font-serif">
                   "{furniture.tagline}"
                 </p>
-                <p className="text-sm text-[#111111]/80 font-light leading-relaxed font-sans">
+                <p className="text-sm text-[#111111] font-light leading-relaxed font-sans">
                   {furniture.summary}
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2 border-t border-[#111111]/15">
                   {furniture.deliverables.map((item, i) => (
-                    <div key={i} className="p-3 bg-[#F2EED8] border border-[#111111]/10 flex items-start gap-2 text-xs text-[#111111]/85 font-sans">
-                      <span className="text-[#E09290] font-bold shrink-0 mt-0.5">✓</span>
+                    <div key={i} className="p-3 bg-[#F2EED8] border border-[#111111]/10 flex items-start gap-2 text-xs text-[#111111] font-sans">
+                      <span className="text-[#9E4745] font-bold shrink-0 mt-0.5">✓</span>
                       <span className="leading-snug break-words">{item}</span>
                     </div>
                   ))}
@@ -270,10 +267,10 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
         <div id="service-chapter-3" className="py-24 lg:py-32 px-6 lg:px-12 bg-[#F2EED8]">
           <div className="max-w-7xl mx-auto space-y-10">
             <div className="flex items-center justify-between border-b border-[#111111]/15 pb-4">
-              <span className="font-mono text-xs text-[#E09290] font-bold tracking-[0.25em] uppercase">
+              <span className="font-mono text-xs text-[#9E4745] font-bold tracking-[0.12em]">
                 Chapter 04 · Budget-Based Property Assistance
               </span>
-              <span className="text-xs text-[#111111]/60 uppercase tracking-widest font-mono">
+              <span className="text-xs text-[#524D45] tracking-wider font-mono">
                 14th Avenue · Gaur City 2 · Noida Extension
               </span>
             </div>
@@ -283,19 +280,19 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                 <h3 className="font-serif text-3xl sm:text-5xl text-[#111111] leading-tight">
                   {wardrobes.title}
                 </h3>
-                <p className="text-base text-[#111111]/70 italic font-serif">
+                <p className="text-base text-[#524D45] italic font-serif">
                   "{wardrobes.tagline}"
                 </p>
-                <p className="text-sm text-[#111111]/80 font-light leading-relaxed font-sans">
+                <p className="text-sm text-[#111111] font-light leading-relaxed font-sans">
                   {wardrobes.summary}
                 </p>
 
                 <div className="space-y-2 pt-2 border-t border-[#111111]/15">
-                  <p className="text-xs uppercase tracking-wider text-[#111111]/60 font-mono">Support Deliverables:</p>
+                  <p className="text-xs tracking-wider text-[#524D45] font-mono">Support deliverables:</p>
                   <div className="grid grid-cols-1 gap-2">
                     {wardrobes.deliverables.map((item, i) => (
-                      <div key={i} className="flex items-center gap-2 text-xs text-[#111111]/85 font-sans">
-                        <span className="text-[#E09290] font-bold">✓</span>
+                      <div key={i} className="flex items-center gap-2 text-xs text-[#111111] font-sans">
+                        <span className="text-[#9E4745] font-bold">✓</span>
                         <span>{item}</span>
                       </div>
                     ))}
@@ -326,7 +323,7 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/70 via-transparent to-transparent" />
-                <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider uppercase px-4 py-2 bg-[#111111]/70 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
+                <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider px-4 py-2 bg-[#111111]/75 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
                   Value-Aligned Properties · Transparent Terms
                 </div>
               </div>
@@ -338,10 +335,10 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
         <div id="service-chapter-4" className="py-24 lg:py-32 px-6 lg:px-12 bg-[#FAF8EE]">
           <div className="max-w-7xl mx-auto space-y-10">
             <div className="flex items-center justify-between border-b border-[#111111]/10 pb-4">
-              <span className="font-mono text-xs text-[#E09290] font-bold tracking-[0.25em] uppercase">
+              <span className="font-mono text-xs text-[#9E4745] font-bold tracking-[0.12em]">
                 Chapter 05 · Office Space Assistance
               </span>
-              <span className="text-xs text-[#111111]/60 uppercase tracking-widest font-mono">
+              <span className="text-xs text-[#524D45] tracking-wider font-mono">
                 Gaur City 2 · Techzone 4 · Noida Extension
               </span>
             </div>
@@ -358,7 +355,7 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/70 via-transparent to-transparent" />
-                <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider uppercase px-4 py-2 bg-[#111111]/70 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
+                <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider px-4 py-2 bg-[#111111]/75 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
                   Commercial & Office Suites · Noida Extension
                 </div>
               </div>
@@ -367,19 +364,19 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                 <h3 className="font-serif text-3xl sm:text-5xl text-[#111111] leading-tight">
                   {decor.title}
                 </h3>
-                <p className="text-base text-[#111111]/70 italic font-serif">
+                <p className="text-base text-[#524D45] italic font-serif">
                   "{decor.tagline}"
                 </p>
-                <p className="text-sm text-[#111111]/80 font-light leading-relaxed font-sans">
+                <p className="text-sm text-[#111111] font-light leading-relaxed font-sans">
                   {decor.summary}
                 </p>
 
                 <div className="space-y-2 pt-2 border-t border-[#111111]/15">
-                  <p className="text-xs uppercase tracking-wider text-[#111111]/60 font-mono">Research Deliverables:</p>
+                  <p className="text-xs tracking-wider text-[#524D45] font-mono">Research deliverables:</p>
                   <div className="grid grid-cols-1 gap-2">
                     {decor.deliverables.map((item, i) => (
-                      <div key={i} className="flex items-center gap-2 text-xs text-[#111111]/85 font-sans">
-                        <span className="text-[#E09290] font-bold">✓</span>
+                      <div key={i} className="flex items-center gap-2 text-xs text-[#111111] font-sans">
+                        <span className="text-[#9E4745] font-bold">✓</span>
                         <span>{item}</span>
                       </div>
                     ))}

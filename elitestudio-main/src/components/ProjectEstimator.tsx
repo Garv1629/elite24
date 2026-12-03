@@ -132,10 +132,7 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
                   <button
                     key={type}
                     onClick={() => handlePropertyChange(type)}
-                    className={`py-3 px-3 text-xs uppercase tracking-wider transition-all border font-sans rounded-full ${propertyType === type
-                        ? 'bg-[#E09290] text-[#111111] font-bold border-[#E09290] shadow-sm'
-                        : 'bg-[#F2EED8] text-[#111111]/70 border-[#111111]/10 hover:border-[#111111]/30'
-                      }`}
+                    className={`btn-chip w-full ${propertyType === type ? 'btn-chip--active' : ''}`}
                   >
                     {type === '2bhk' && '1 BHK Flat'}
                     {type === '3bhk' && '2 BHK Flat'}
@@ -149,7 +146,7 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
             {/* Step 2: Carpet Area Slider */}
             <div className="space-y-3">
               <div className="flex items-center justify-between text-xs">
-                <span className="uppercase tracking-[0.2em] text-[#E09290] font-mono font-bold">
+                <span className="tracking-[0.1em] text-[#9E4745] font-mono font-bold">
                   02 · Approximate Area
                 </span>
                 <span className="font-mono text-sm text-[#111111] font-bold">
@@ -165,7 +162,7 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
                 onChange={(e) => setCarpetArea(Number(e.target.value))}
                 className="w-full accent-[#E09290] bg-[#F2EED8] h-2 cursor-pointer rounded-full"
               />
-              <div className="flex justify-between text-[11px] text-[#111111]/60 font-mono">
+              <div className="flex justify-between text-xs text-[#524D45] font-mono">
                 <span>350 sq ft</span>
                 <span>1,200 sq ft</span>
                 <span>2,500+ sq ft</span>
@@ -174,7 +171,7 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
 
             {/* Step 3: Scope Checklist */}
             <div className="space-y-3">
-              <label className="text-xs uppercase tracking-[0.2em] text-[#E09290] block font-mono font-bold">
+              <label className="text-xs tracking-[0.1em] text-[#9E4745] block font-mono font-bold">
                 03 · Preferred Property Inclusions
               </label>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -196,16 +193,13 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
                           [item.key]: !prev[item.key as keyof typeof scope]
                         }))
                       }
-                      className={`p-3.5 text-left text-xs flex items-center justify-between border transition-all font-sans rounded-2xl ${isChecked
-                          ? 'bg-[#F2EED8] border-[#E09290] text-[#111111] font-medium shadow-sm'
-                          : 'bg-[#FAF8EE] border-[#111111]/10 text-[#111111]/60 hover:text-[#111111]'
-                        }`}
+                      className={`btn-tile flex items-center justify-between ${isChecked ? 'btn-tile--active' : ''}`}
                     >
                       <span>{item.label}</span>
                       <div
-                        className={`w-4 h-4 rounded-full flex items-center justify-center border text-[10px] ${isChecked
-                            ? 'bg-[#E09290] border-[#E09290] text-[#111111] font-bold'
-                            : 'border-[#111111]/20 text-transparent'
+                        className={`w-4 h-4 rounded-full flex items-center justify-center border text-xs ${isChecked
+                            ? 'bg-[#111111] border-[#111111] text-[#F2EED8] font-bold'
+                            : 'border-[#111111]/25 text-transparent'
                           }`}
                       >
                         ✓
@@ -218,8 +212,8 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
 
             {/* Step 4: Quality Finish Tier */}
             <div className="space-y-3">
-              <label className="text-xs uppercase tracking-[0.2em] text-[#E09290] block font-mono font-bold">
-                04 · Micro-Market & Location Tier
+              <label className="text-xs tracking-[0.1em] text-[#9E4745] block font-mono font-bold">
+                04 · Micro-Market &amp; Location Tier
               </label>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
                 {([
@@ -230,15 +224,12 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
                   <button
                     key={tier.id}
                     onClick={() => setQualityGrade(tier.id)}
-                    className={`p-4 text-left border transition-all rounded-2xl ${qualityGrade === tier.id
-                        ? 'bg-[#E09290] text-[#111111] border-[#E09290] shadow-sm'
-                        : 'bg-[#F2EED8] text-[#111111]/70 border-[#111111]/10 hover:border-[#111111]/30'
-                      }`}
+                    className={`btn-tile ${qualityGrade === tier.id ? 'btn-tile--active' : ''}`}
                   >
-                    <p className="text-xs uppercase tracking-wider font-bold font-sans">
+                    <p className="text-xs font-bold font-sans text-[#111111]">
                       {tier.title}
                     </p>
-                    <p className="text-[10px] mt-1 text-[#111111]/70 font-sans">
+                    <p className="text-xs mt-1 text-[#524D45] font-sans">
                       {tier.desc}
                     </p>
                   </button>
@@ -251,41 +242,41 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
           <div className="lg:col-span-5 bg-[#F2EED8] border border-[#111111]/15 p-6 sm:p-8 flex flex-col justify-between space-y-8 shadow-sm">
             <div className="space-y-6">
               <div className="flex items-center justify-between pb-4 border-b border-[#111111]/15">
-                <span className="text-[11px] uppercase tracking-[0.25em] text-[#E09290] font-mono font-bold">
+                <span className="text-xs tracking-[0.12em] text-[#9E4745] font-mono font-bold">
                   Property Forecast
                 </span>
-                <span className="text-xs text-[#111111]/60 font-mono">
+                <span className="text-xs text-[#524D45] font-mono">
                   {propertyLabels[propertyType]}
                 </span>
               </div>
 
               {/* Huge Price Readout */}
               <div className="space-y-2">
-                <p className="text-xs text-[#111111]/60 uppercase tracking-wider font-mono">
+                <p className="text-xs text-[#524D45] tracking-wider font-mono">
                   Estimated Monthly Budget Range
                 </p>
                 <div className="font-serif text-4xl sm:text-5xl text-[#111111]">
                   {estimate.low} – {estimate.high}
                 </div>
-                <p className="text-xs text-[#111111]/60 font-sans">
-                  *Indicative range for Gaur City 2 & Noida Extension; varies by furnishing and floor.
+                <p className="text-xs text-[#524D45] font-sans">
+                  *Indicative range for Gaur City 2 &amp; Noida Extension; varies by furnishing and floor.
                 </p>
               </div>
 
               {/* Selected Scope Summary */}
               <div className="space-y-2 pt-4 border-t border-[#111111]/15">
-                <p className="text-xs uppercase tracking-wider text-[#111111]/60 font-mono">
+                <p className="text-xs tracking-wider text-[#524D45] font-mono">
                   Included in this estimate:
                 </p>
                 <div className="space-y-1.5">
                   {activeScopeItems.slice(0, 4).map((item, idx) => (
-                    <div key={idx} className="flex items-center gap-2 text-xs text-[#111111]/85 font-sans">
-                      <span className="text-[#E09290] font-bold">✓</span>
+                    <div key={idx} className="flex items-center gap-2 text-xs text-[#111111] font-sans">
+                      <span className="text-[#9E4745] font-bold">✓</span>
                       <span>{item}</span>
                     </div>
                   ))}
                   {activeScopeItems.length > 4 && (
-                    <p className="text-xs text-[#111111]/60 font-mono">
+                    <p className="text-xs text-[#524D45] font-mono">
                       + {activeScopeItems.length - 4} more inclusions
                     </p>
                   )}
@@ -295,10 +286,10 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
               {/* Studio Guarantees */}
               <div className="p-3.5 bg-[#FAF8EE] border border-[#111111]/10 space-y-1 text-xs shadow-sm">
                 <div className="flex items-center gap-2 text-[#111111]">
-                  <ShieldCheck className="w-4 h-4 text-[#E09290]" />
+                  <ShieldCheck className="w-4 h-4 text-[#9E4745]" />
                   <span className="font-semibold font-sans">Budget-Based Assistance · Open 24 Hours</span>
                 </div>
-                <p className="text-[11px] text-[#111111]/70 pl-6 font-sans">
+                <p className="text-xs text-[#524D45] pl-6 font-sans leading-relaxed">
                   Rated 4.8/5 (202 reviews) · Call +91 85068 67107 for exact availability in 14th Avenue, Gaur City 2.
                 </p>
               </div>
@@ -317,13 +308,13 @@ export const ProjectEstimator: React.FC<ProjectEstimatorProps> = ({
               </Button>
 
               <Button
-                variant="glass"
+                variant="glass-light"
                 size="md"
                 fullWidth
                 href={getWhatsAppUrl(whatsappMessage)}
                 target="_blank"
-                className="font-semibold text-center text-[#111111] border-[#111111]/20 bg-[#FAF8EE]/75"
-                icon={<MessageCircle className="w-4 h-4 text-[#E09290]" />}
+                className="font-semibold text-center"
+                icon={<MessageCircle className="w-4 h-4 text-[#9E4745]" />}
                 iconPosition="left"
               >
                 Send Plan to WhatsApp

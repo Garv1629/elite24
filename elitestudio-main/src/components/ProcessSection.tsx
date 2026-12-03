@@ -104,7 +104,7 @@ export const ProcessSection: React.FC = () => {
                   </div>
 
                   <div className="pt-4 border-t border-[#111111]/10 space-y-1">
-                    <span className="text-[10px] uppercase tracking-wider text-[#111111]/60 block font-mono">
+                    <span className="text-xs tracking-wider text-[#524D45] block font-mono">
                       Core Scope:
                     </span>
                     <p className="text-xs text-[#111111] font-semibold font-sans">

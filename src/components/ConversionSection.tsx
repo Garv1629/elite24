@@ -28,8 +28,8 @@ export const ConversionSection: React.FC<ConversionSectionProps> = ({ onOpenCons
       <div className="relative z-10 max-w-5xl mx-auto text-center space-y-10">
         {/* Eyebrow */}
         <div className="inline-flex items-center gap-3 px-4 py-1.5 glass-badge rounded-full">
-          <span className="w-2 h-2 rounded-full bg-[#E09290]" />
-          <span className="text-[11px] uppercase tracking-[0.3em] text-[#111111] font-mono font-bold">
+          <span className="w-2 h-2 rounded-full bg-[#9E4745]" />
+          <span className="text-xs tracking-[0.15em] text-[#111111] font-mono font-bold">
             Chapter 10 · Next Steps
           </span>
         </div>
@@ -58,15 +58,15 @@ export const ConversionSection: React.FC<ConversionSectionProps> = ({ onOpenCons
           </Button>
 
           <Button
-            variant="glass"
+            variant="glass-light"
             size="lg"
             href={getWhatsAppUrl("Hello Bhardwaj Properties team, I would like property search assistance in Gaur City 2, Noida Extension.")}
             target="_blank"
-            className="w-full sm:w-auto text-[#111111] border-[#111111]/20 bg-[#FAF8EE]/75"
-            icon={<MessageCircle className="w-4 h-4 text-[#E09290]" />}
+            className="w-full sm:w-auto"
+            icon={<MessageCircle className="w-4 h-4 text-[#9E4745]" />}
             iconPosition="left"
           >
-            WHATSAPP US
+            WhatsApp Us
           </Button>
         </div>
 

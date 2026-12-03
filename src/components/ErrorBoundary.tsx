@@ -136,7 +136,7 @@ export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundarySt
               </button>
             </div>
 
-            <div className="text-[11px] text-[#111111]/40 font-mono pt-4 border-t border-[#111111]/10">
+            <div className="text-xs text-[#524D45] font-mono pt-4 border-t border-[#111111]/10">
               Bhardwaj Properties · Gaur City 2, Ghaziabad (Noida Extension)
             </div>
           </div>

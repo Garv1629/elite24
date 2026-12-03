@@ -1,6 +1,6 @@
 import React from 'react';
 
-export type ButtonVariant = 'primary' | 'glass' | 'secondary';
+export type ButtonVariant = 'primary' | 'glass' | 'glass-light' | 'secondary';
 export type ButtonSize = 'sm' | 'md' | 'lg';
 
 export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
@@ -42,6 +42,8 @@ export const Button: React.FC<ButtonProps> = ({
         return 'btn--primary';
       case 'glass':
         return 'btn--glass';
+      case 'glass-light':
+        return 'btn--glass-light';
       case 'secondary':
         return 'btn--secondary';
       default:
@@ -98,4 +100,3 @@ export const Button: React.FC<ButtonProps> = ({
     </button>
   );
 };
-

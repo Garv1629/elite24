@@ -15,23 +15,23 @@ export const TestimonialsSection: React.FC = () => {
           <div className="space-y-3 max-w-2xl">
             <div className="flex items-center gap-3">
               <span className="w-2.5 h-2.5 rounded-full bg-[#111111]" />
-              <span className="text-xs uppercase tracking-[0.25em] text-[#111111] font-bold font-mono">
+              <span className="text-xs tracking-[0.12em] text-[#111111] font-bold font-mono">
                 Chapter 08 · Verified Client Experiences
               </span>
-              <span className="text-[#111111]/40">·</span>
+              <span className="text-[#524D45]">·</span>
               <span className="text-xs text-[#111111] font-mono font-semibold">
                 {STUDIO_INFO.rating.score.toFixed(1)} / 5.0 Rating ({STUDIO_INFO.rating.count} Verified Reviews)
               </span>
             </div>
             <h2 className="font-serif text-4xl sm:text-6xl lg:text-7xl text-[#111111] font-normal leading-[1.05]">
               What our clients <br />
-              <span className="italic text-[#111111]/70">remember.</span>
+              <span className="italic text-[#524D45]">remember.</span>
             </h2>
             <div className="flex flex-wrap items-center gap-2 pt-2">
-              <span className="text-[11px] bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">Residential Flat Rentals</span>
-              <span className="text-[11px] bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">1 BHK Flat Rentals</span>
-              <span className="text-[11px] bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">Budget-Based Assistance</span>
-              <span className="text-[11px] bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">Office Space Assistance</span>
+              <span className="text-xs bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">Residential Flat Rentals</span>
+              <span className="text-xs bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">1 BHK Flat Rentals</span>
+              <span className="text-xs bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">Budget-Based Assistance</span>
+              <span className="text-xs bg-[#111111]/15 text-[#111111] px-3 py-1 rounded-full font-mono font-bold">Office Space Assistance</span>
             </div>
           </div>
 
@@ -66,10 +66,10 @@ export const TestimonialsSection: React.FC = () => {
               <p className="text-base text-[#111111] font-bold font-sans">
                 {currentReview.author}
               </p>
-              <p className="text-xs text-[#111111]/75 font-sans">
+              <p className="text-xs text-[#524D45] font-sans">
                 {currentReview.role} · <strong className="text-[#111111] font-semibold">{currentReview.society}</strong> ({currentReview.location})
               </p>
-              <p className="text-[11px] text-[#111111] pt-1 uppercase tracking-wider font-mono font-bold">
+              <p className="text-xs text-[#111111] pt-1 tracking-wider font-mono font-bold">
                 Scope: {currentReview.scope}
               </p>
             </div>
@@ -77,7 +77,7 @@ export const TestimonialsSection: React.FC = () => {
 
           {/* Review Index Badges */}
           <div className="lg:col-span-4 space-y-4">
-            <p className="text-xs uppercase tracking-[0.2em] text-[#111111]/75 font-mono font-bold">
+            <p className="text-xs tracking-[0.12em] text-[#524D45] font-mono font-bold">
               Client Highlights · Gaur City 2:
             </p>
             <div className="space-y-2">
@@ -85,20 +85,19 @@ export const TestimonialsSection: React.FC = () => {
                 <div
                   key={rev.id}
                   onClick={() => setActiveIdx(idx)}
-                  className={`p-4 rounded-2xl cursor-pointer border transition-all text-left ${
-                    activeIdx === idx
+                  className={`p-4 rounded-2xl cursor-pointer border transition-all text-left ${activeIdx === idx
                       ? 'bg-[#FAF8EE] border-[#111111] text-[#111111] shadow-sm'
-                      : 'bg-[#FAF8EE]/60 border-[#111111]/10 text-[#111111]/70 hover:bg-[#FAF8EE]'
-                  }`}
+                      : 'bg-[#FAF8EE]/60 border-[#111111]/10 text-[#524D45] hover:bg-[#FAF8EE]'
+                    }`}
                 >
                   <div className="flex items-center justify-between text-xs">
                     <span className="font-bold text-[#111111] font-sans">{rev.author}</span>
-                    <span className="text-[10px] text-[#111111] font-mono font-bold">5.0 ★</span>
+                    <span className="text-xs text-[#111111] font-mono font-bold">5.0 ★</span>
                   </div>
-                  <p className="text-xs text-[#111111]/70 truncate mt-1 font-sans">
+                  <p className="text-xs text-[#524D45] truncate mt-1 font-sans">
                     {rev.society}
                   </p>
-                  <p className="text-[11px] text-[#111111]/85 italic mt-1 font-serif">
+                  <p className="text-xs text-[#111111] italic mt-1 font-serif">
                     "{rev.highlight}"
                   </p>
                 </div>

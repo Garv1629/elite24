@@ -73,7 +73,7 @@ export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
                   </p>
                 </div>
 
-                <div className="pt-4 border-t border-[#111111]/10 flex items-center gap-2 text-[11px] text-[#111111]/60 font-mono">
+                <div className="pt-4 border-t border-[#111111]/10 flex items-center gap-2 text-xs text-[#524D45] font-mono">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#E09290]" />
                   <span>Bhardwaj Properties Standard</span>
                 </div>
@@ -114,10 +114,9 @@ export const WhyElite: React.FC<WhyEliteProps> = ({ onOpenConsultation }) => {
               </Button>
 
               <Button
-                variant="glass"
+                variant="glass-light"
                 size="md"
                 href="#studio"
-                className="text-[#111111] border-[#111111]/20 bg-[#FAF8EE]/75"
               >
                 View Office Details
               </Button>

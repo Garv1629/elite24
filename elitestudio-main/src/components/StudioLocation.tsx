@@ -55,7 +55,7 @@ export const StudioLocation: React.FC<StudioLocationProps> = ({ onOpenConsultati
                       {STUDIO_INFO.address.line1}
                     </p>
                     <p>{STUDIO_INFO.address.city}, {STUDIO_INFO.address.state} – {STUDIO_INFO.address.pincode}, India</p>
-                    <p className="text-[11px] font-mono text-[#111111]/60 pt-0.5">Region: Gaur City 2, Noida Extension region</p>
+                    <p className="text-xs font-mono text-[#524D45] pt-0.5">Region: Gaur City 2, Noida Extension region</p>
                   </div>
                 </div>
 
@@ -101,11 +101,11 @@ export const StudioLocation: React.FC<StudioLocationProps> = ({ onOpenConsultati
               </Button>
 
               <Button
-                variant="glass"
+                variant="glass-light"
                 size="md"
                 fullWidth
                 onClick={onOpenConsultation}
-                className="font-semibold text-center text-[#111111] border-[#111111]/20 bg-[#FAF8EE]/75"
+                className="font-semibold text-center"
               >
                 Book Office Consultation
               </Button>
@@ -143,7 +143,7 @@ export const StudioLocation: React.FC<StudioLocationProps> = ({ onOpenConsultati
                   </div>
                   <div className="glass-panel px-5 py-2.5 rounded-full shadow-lg">
                     <p className="font-serif text-lg text-[#111111] font-medium">Bhardwaj Properties</p>
-                    <p className="text-[11px] text-[#111111]/70 uppercase tracking-wider font-mono">
+                    <p className="text-xs text-[#524D45] tracking-wider font-mono">
                       14th Avenue, Gaur City 2 · Ghaziabad, UP – 201009
                     </p>
                   </div>
@@ -153,7 +153,7 @@ export const StudioLocation: React.FC<StudioLocationProps> = ({ onOpenConsultati
 
             {/* Service Coverage Badges */}
             <div className="space-y-2 pt-2 border-t border-[#111111]/10">
-              <p className="text-[11px] uppercase tracking-wider text-[#111111]/60 font-mono">
+              <p className="text-xs tracking-wider text-[#524D45] font-mono">
                 Primary Noida Extension & Ghaziabad Coverage:
               </p>
               <div className="flex flex-wrap gap-2">

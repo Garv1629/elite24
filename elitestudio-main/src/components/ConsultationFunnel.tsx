@@ -88,7 +88,7 @@ Client: ${formData.name || 'Client'} (${formData.phone || 'Phone pending'})`
             <div className="space-y-2">
               <div className="flex items-center justify-between text-xs text-[#111111]/60 uppercase tracking-[0.25em] font-mono font-bold">
                 <span className="text-[#E09290]">Bhardwaj Properties</span>
-                <span className="glass-badge rounded-full px-3 py-0.5 text-[10px]">Step {step} of 4</span>
+                <span className="glass-badge rounded-full px-3 py-0.5 text-xs text-[#111111]">Step {step} of 4</span>
               </div>
               <h3 className="font-serif text-3xl sm:text-4xl text-[#111111]">
                 Find your space in Gaur City 2.
@@ -134,9 +134,9 @@ Client: ${formData.name || 'Client'} (${formData.phone || 'Phone pending'})`
                       key={type}
                       type="button"
                       onClick={() => setPropertyType(type)}
-                      className={`p-4 rounded-xl text-left border transition-all text-xs uppercase tracking-wider font-sans ${propertyType === type
+                      className={`btn-tile text-xs tracking-wider ${propertyType === type
                         ? 'bg-[#E09290] text-[#111111] font-bold border-[#E09290] shadow-sm'
-                        : 'bg-[#F2EED8] text-[#111111]/70 border-[#111111]/10 hover:border-[#111111]/30'
+                        : 'bg-[#F2EED8] text-[#524D45] border-[#111111]/10 hover:border-[#111111]/30'
                         }`}
                     >
                       {type}
@@ -185,14 +185,14 @@ Client: ${formData.name || 'Client'} (${formData.phone || 'Phone pending'})`
                         key={service}
                         type="button"
                         onClick={() => toggleService(service)}
-                        className={`p-3.5 rounded-xl text-left border transition-all text-xs flex items-center justify-between font-sans ${isSelected
-                          ? 'bg-[#F2EED8] text-[#111111] border-[#E09290] font-medium shadow-sm'
-                          : 'bg-[#FAF8EE] text-[#111111]/60 border-[#111111]/10 hover:text-[#111111]'
+                        className={`btn-tile text-xs flex items-center justify-between ${isSelected
+                          ? 'btn-tile--active'
+                          : 'bg-[#FAF8EE] text-[#524D45] border-[#111111]/10 hover:text-[#111111]'
                           }`}
                       >
                         <span>{service}</span>
                         <div
-                          className={`w-4 h-4 rounded-full flex items-center justify-center text-[10px] ${isSelected
+                          className={`w-4 h-4 rounded-full flex items-center justify-center text-xs ${isSelected
                             ? 'bg-[#E09290] text-[#111111] font-bold'
                             : 'border border-[#111111]/20 text-transparent'
                             }`}
@@ -206,10 +206,9 @@ Client: ${formData.name || 'Client'} (${formData.phone || 'Phone pending'})`
 
                 <div className="pt-4 flex items-center justify-between">
                   <Button
-                    variant="glass"
+                    variant="glass-light"
                     size="sm"
                     onClick={() => setStep(1)}
-                    className="text-[#111111] border-[#111111]/20 bg-[#F2EED8]/80"
                     icon={<ArrowLeft className="w-3.5 h-3.5" />}
                     iconPosition="left"
                   >
@@ -241,7 +240,7 @@ Client: ${formData.name || 'Client'} (${formData.phone || 'Phone pending'})`
                 </div>
 
                 <div className="space-y-3">
-                  <label className="text-[11px] uppercase tracking-wider text-[#111111]/60 block font-mono">
+                  <label className="text-xs tracking-wider text-[#524D45] block font-mono">
                     Possession Status
                   </label>
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
@@ -254,9 +253,9 @@ Client: ${formData.name || 'Client'} (${formData.phone || 'Phone pending'})`
                         key={t}
                         type="button"
                         onClick={() => setTimeline(t)}
-                        className={`p-3 rounded-xl text-left border text-xs font-sans transition-all ${timeline === t
+                        className={`btn-tile text-xs ${timeline === t
                           ? 'bg-[#E09290] text-[#111111] border-[#E09290] font-bold shadow-sm'
-                          : 'bg-[#F2EED8] text-[#111111]/70 border-[#111111]/10 hover:text-[#111111]'
+                          : 'bg-[#F2EED8] text-[#524D45] border-[#111111]/10 hover:text-[#111111]'
                           }`}
                       >
                         {t}
@@ -266,7 +265,7 @@ Client: ${formData.name || 'Client'} (${formData.phone || 'Phone pending'})`
                 </div>
 
                 <div className="space-y-3 pt-2">
-                  <label className="text-[11px] uppercase tracking-wider text-[#111111]/60 block font-mono">
+                  <label className="text-xs tracking-wider text-[#524D45] block font-mono">
                     Preferred Consultation Location
                   </label>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
@@ -279,9 +278,9 @@ Client: ${formData.name || 'Client'} (${formData.phone || 'Phone pending'})`
                         key={m}
                         type="button"
                         onClick={() => setConsultationMode(m)}
-                        className={`p-3 rounded-xl text-left border text-xs font-sans transition-all ${consultationMode === m
+                        className={`btn-tile text-xs ${consultationMode === m
                           ? 'bg-[#E09290] text-[#111111] border-[#E09290] font-bold shadow-sm'
-                          : 'bg-[#F2EED8] text-[#111111]/70 border-[#111111]/10 hover:text-[#111111]'
+                          : 'bg-[#F2EED8] text-[#524D45] border-[#111111]/10 hover:text-[#111111]'
                           }`}
                       >
                         {m}
@@ -292,10 +291,9 @@ Client: ${formData.name || 'Client'} (${formData.phone || 'Phone pending'})`
 
                 <div className="pt-4 flex items-center justify-between">
                   <Button
-                    variant="glass"
+                    variant="glass-light"
                     size="sm"
                     onClick={() => setStep(2)}
-                    className="text-[#111111] border-[#111111]/20 bg-[#F2EED8]/80"
                     icon={<ArrowLeft className="w-3.5 h-3.5" />}
                     iconPosition="left"
                   >
@@ -328,7 +326,7 @@ Client: ${formData.name || 'Client'} (${formData.phone || 'Phone pending'})`
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="space-y-1.5">
-                    <label className="text-[11px] uppercase tracking-wider text-[#111111]/60 font-mono">
+                    <label className="text-xs tracking-wider text-[#524D45] font-mono">
                       Full Name *
                     </label>
                     <input
@@ -342,7 +340,7 @@ Client: ${formData.name || 'Client'} (${formData.phone || 'Phone pending'})`
                   </div>
 
                   <div className="space-y-1.5">
-                    <label className="text-[11px] uppercase tracking-wider text-[#111111]/60 font-mono">
+                    <label className="text-xs tracking-wider text-[#524D45] font-mono">
                       Phone Number (WhatsApp) *
                     </label>
                     <input
@@ -358,7 +356,7 @@ Client: ${formData.name || 'Client'} (${formData.phone || 'Phone pending'})`
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="space-y-1.5">
-                    <label className="text-[11px] uppercase tracking-wider text-[#111111]/60 font-mono">
+                    <label className="text-xs tracking-wider text-[#524D45] font-mono">
                       Preferred Area / Avenue *
                     </label>
                     <input
@@ -372,7 +370,7 @@ Client: ${formData.name || 'Client'} (${formData.phone || 'Phone pending'})`
                   </div>
 
                   <div className="space-y-1.5">
-                    <label className="text-[11px] uppercase tracking-wider text-[#111111]/60 font-mono">
+                    <label className="text-xs tracking-wider text-[#524D45] font-mono">
                       Email Address
                     </label>
                     <input
@@ -386,7 +384,7 @@ Client: ${formData.name || 'Client'} (${formData.phone || 'Phone pending'})`
                 </div>
 
                 <div className="space-y-1.5">
-                  <label className="text-[11px] uppercase tracking-wider text-[#111111]/60 font-mono">
+                  <label className="text-xs tracking-wider text-[#524D45] font-mono">
                     Budget & Specific Requirements (Optional)
                   </label>
                   <textarea
@@ -400,10 +398,9 @@ Client: ${formData.name || 'Client'} (${formData.phone || 'Phone pending'})`
 
                 <div className="pt-4 flex items-center justify-between">
                   <Button
-                    variant="glass"
+                    variant="glass-light"
                     size="sm"
                     onClick={() => setStep(3)}
-                    className="text-[#111111] border-[#111111]/20 bg-[#F2EED8]/80"
                     icon={<ArrowLeft className="w-3.5 h-3.5" />}
                     iconPosition="left"
                   >
@@ -430,27 +427,27 @@ Client: ${formData.name || 'Client'} (${formData.phone || 'Phone pending'})`
             </div>
 
             <div className="space-y-2">
-              <span className="text-xs uppercase tracking-[0.25em] text-[#E09290] font-mono font-bold">
+              <span className="text-xs tracking-[0.15em] text-[#9E4745] font-mono font-bold">
                 Advisory Request Received
               </span>
               <h3 className="font-serif text-3xl sm:text-4xl text-[#111111]">
                 Thank you, {formData.name || 'Client'}.
               </h3>
-              <p className="text-sm text-[#111111]/70 max-w-md mx-auto font-sans">
+              <p className="text-sm text-[#524D45] max-w-md mx-auto font-sans">
                 Bhardwaj Properties (Open 24 hours) will contact you shortly via +91 85068 67107 to confirm your property search or visit in Gaur City 2.
               </p>
             </div>
 
             <div className="p-5 bg-[#F2EED8] border border-[#111111]/15 rounded-2xl max-w-md mx-auto text-xs text-left space-y-2 font-sans">
-              <div className="flex justify-between text-[#111111]/60">
+              <div className="flex justify-between text-[#524D45]">
                 <span>Property</span>
                 <span className="text-[#111111] font-semibold">{propertyType} ({formData.society || 'Gaur City 2'})</span>
               </div>
-              <div className="flex justify-between text-[#111111]/60">
+              <div className="flex justify-between text-[#524D45]">
                 <span>Scope</span>
                 <span className="text-[#111111] font-semibold">{selectedServices.slice(0, 2).join(', ')}</span>
               </div>
-              <div className="flex justify-between text-[#111111]/60">
+              <div className="flex justify-between text-[#524D45]">
                 <span>Venue</span>
                 <span className="text-[#111111] font-semibold">{consultationMode}</span>
               </div>
@@ -458,12 +455,12 @@ Client: ${formData.name || 'Client'} (${formData.phone || 'Phone pending'})`
 
             <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
               <Button
-                variant="glass"
+                variant="glass-light"
                 size="md"
                 href={whatsappInquiryUrl}
                 target="_blank"
-                className="w-full sm:w-auto font-semibold text-[#111111] border-[#111111]/20 bg-[#F2EED8]/80"
-                icon={<MessageCircle className="w-4 h-4 text-[#E09290]" />}
+                className="w-full sm:w-auto font-semibold"
+                icon={<MessageCircle className="w-4 h-4 text-[#9E4745]" />}
                 iconPosition="left"
               >
                 Confirm Instantly via WhatsApp

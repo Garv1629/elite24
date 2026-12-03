@@ -18,24 +18,24 @@ export const MaterialLibrary: React.FC = () => {
           <div className="space-y-3 max-w-2xl">
             <div className="flex items-center gap-3">
               <span className="w-2 h-2 rounded-full bg-[#E09290]" />
-              <span className="text-xs uppercase tracking-[0.25em] text-[#111111]/70 font-semibold font-sans">
-                CHAPTER 04 // PRIME NOIDA EXTENSION CORRIDORS
+              <span className="text-xs tracking-[0.12em] text-[#524D45] font-semibold font-sans">
+                Chapter 04 // Prime Noida Extension Corridors
               </span>
-              <span className="text-[#111111]/25">|</span>
-              <span className="text-[10px] uppercase tracking-[0.2em] text-[#E09290] font-mono">
-                LOCALITIES & NEIGHBORHOODS
+              <span className="text-[#524D45]">|</span>
+              <span className="text-xs tracking-[0.08em] text-[#9E4745] font-mono">
+                Localities &amp; Neighborhoods
               </span>
             </div>
             <h2 className="font-serif text-4xl sm:text-6xl lg:text-7xl text-[#111111] font-normal leading-[1.03]">
               Locations <br />
-              <span className="italic font-serif text-[#111111]/50">mapped by value.</span>
+              <span className="italic font-serif text-[#524D45]">mapped by value.</span>
             </h2>
-            <p className="text-base sm:text-lg text-[#111111]/80 font-light font-sans">
-              We cover 14th Avenue, Gaur City 2, and key Noida Extension & Ghaziabad micro-markets to provide Residential Flat Rentals, 1 BHK Flats, Budget-Based Properties, and Office Spaces.
+            <p className="text-base sm:text-lg text-[#111111] font-light font-sans">
+              We cover 14th Avenue, Gaur City 2, and key Noida Extension &amp; Ghaziabad micro-markets to provide Residential Flat Rentals, 1 BHK Flats, Budget-Based Properties, and Office Spaces.
             </p>
           </div>
 
-          <div className="text-xs text-[#111111]/60 self-start md:self-end font-mono">
+          <div className="text-xs text-[#524D45] self-start md:self-end font-mono">
             Consultant Office at <br />
             <span className="text-[#111111] font-semibold">14th Avenue, Gaur City 2, Ghaziabad 201009</span>
           </div>
@@ -50,10 +50,7 @@ export const MaterialLibrary: React.FC = () => {
                 key={mat.id}
                 onClick={() => setActiveMaterialId(mat.id)}
                 data-cursor="SWATCH"
-                className={`px-7 py-3 text-xs uppercase tracking-[0.25em] whitespace-nowrap transition-all duration-300 border font-sans rounded-full ${isActive
-                  ? 'bg-[#E09290] text-[#111111] font-bold border-[#E09290] shadow-sm'
-                  : 'bg-[#FAF8EE] text-[#111111]/70 hover:text-[#111111] border-[#111111]/10'
-                  }`}
+                className={`btn-chip ${isActive ? 'btn-chip--active' : ''}`}
               >
                 {mat.label.split(' ')[0]}
               </button>
@@ -123,10 +120,10 @@ export const MaterialLibrary: React.FC = () => {
             </p>
 
             <div className="p-4 bg-[#FAF8EE] border border-[#111111]/10 space-y-1.5 shadow-sm">
-              <span className="text-[10px] uppercase tracking-wider text-[#111111]/60 font-mono">
-                Living & Investment Character:
+              <span className="text-xs tracking-wider text-[#524D45] font-mono">
+                Living &amp; Investment Character:
               </span>
-              <p className="text-xs text-[#111111] italic font-serif text-base">
+              <p className="text-base text-[#111111] italic font-serif">
                 "{activeMaterial.tactileFeel}"
               </p>
             </div>

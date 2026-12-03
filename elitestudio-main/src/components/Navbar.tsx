@@ -131,15 +131,15 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenEstima
             <span
               className={`site-header__logo-title ${
                 isScrolled
-                  ? 'text-[#111111] group-hover:text-[#E09290]'
-                  : 'text-[#FAF8ED] group-hover:text-[#E09290]'
+                  ? 'text-[#111111] group-hover:text-[#9E4745]'
+                  : 'text-[#F2EED8] group-hover:text-[#E09290]'
               }`}
             >
               BHARDWAJ
             </span>
             <span
               className={`site-header__logo-sub ${
-                isScrolled ? 'text-[#575249]' : 'text-[#F2EED8]/85'
+                isScrolled ? 'text-[#524D45]' : 'text-[#F2EED8]/75'
               }`}
             >
               Properties · Gaur City 2
@@ -149,7 +149,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenEstima
           {/* 2. Desktop Navigation Links (>= 1024px: Balanced horizontal row) */}
           <nav
             className={`site-header__nav ${
-              isScrolled ? 'text-[#111111]/85' : 'text-[#FAF8ED]/90'
+              isScrolled ? 'text-[#111111]' : 'text-[#F2EED8]'
             }`}
             aria-label="Primary Navigation"
           >
@@ -172,8 +172,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenEstima
               href={`tel:${STUDIO_INFO.phone}`}
               className={`site-header__contact-link ${
                 isScrolled
-                  ? 'bg-[#FAF8EE]/90 border-[#111111]/15 text-[#575249] hover:text-[#111111] hover:border-[#111111]/30 hover:bg-[#FAF8EE]'
-                  : 'bg-[#111111]/55 border-[#FAF8ED]/20 text-[#FAF8ED]/90 hover:text-[#FAF8ED] hover:border-[#FAF8ED]/40 backdrop-blur-sm'
+                  ? 'bg-[#FAF8EE] border-[#111111]/15 text-[#524D45] hover:text-[#111111] hover:border-[#111111]/30'
+                  : 'bg-[#111111]/55 border-[#F2EED8]/20 text-[#F2EED8] hover:border-[#F2EED8]/40 backdrop-blur-sm'
               }`}
               title="Direct Studio Phone Line"
             >
@@ -204,8 +204,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenEstima
             onClick={() => setMobileMenuOpen((prev) => !prev)}
             className={`site-header__menu-toggle ${
               isScrolled
-                ? 'border-[#111111]/15 text-[#111111] hover:text-[#E09290] bg-[#FAF8EE]/90'
-                : 'border-[#FAF8ED]/20 text-[#FAF8ED] hover:text-[#E09290] bg-[#111111]/55 backdrop-blur-md'
+                ? 'border-[#111111]/15 text-[#111111] hover:text-[#9E4745] bg-[#FAF8EE]'
+                : 'border-[#F2EED8]/20 text-[#F2EED8] hover:text-[#E09290] bg-[#111111]/55 backdrop-blur-md'
             }`}
             aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
             aria-expanded={mobileMenuOpen}
@@ -242,11 +242,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenEstima
             {/* Top: Header tag & Navigation Links */}
             <div className="space-y-6 pt-1">
               <div className="flex items-center justify-between border-b border-[#111111]/10 pb-3">
-                <span className="text-[11px] tracking-[0.24em] uppercase text-[#E09290] font-mono font-bold">
+                <span className="text-xs tracking-[0.14em] uppercase text-[#9E4745] font-mono font-bold">
                   Navigation
                 </span>
-                <span className="text-[11px] tracking-wider uppercase text-[#111111]/60 font-mono">
-                  Bhardwaj Gaur City 2
+                <span className="text-xs tracking-normal text-[#524D45] font-mono">
+                  Bhardwaj · Gaur City 2
                 </span>
               </div>
 
@@ -256,12 +256,12 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenEstima
                     key={link.label}
                     href={link.href}
                     onClick={(e) => handleNavClick(e, link.href)}
-                    className="group font-serif text-2xl sm:text-3xl text-[#111111] hover:text-[#E09290] active:text-[#E09290] transition-colors flex items-center justify-between py-2 min-h-[48px]"
+                    className="group font-serif text-2xl text-[#111111] hover:text-[#9E4745] active:text-[#9E4745] transition-colors flex items-center justify-between py-2 min-h-[48px]"
                   >
                     <span className="group-hover:translate-x-1 transition-transform">
                       {link.label}
                     </span>
-                    <span className="text-xs font-mono text-[#E09290]/80 font-semibold tracking-wider">
+                    <span className="text-xs font-mono text-[#9E4745] font-semibold tracking-wider">
                       0{idx + 1}
                     </span>
                   </a>
@@ -271,11 +271,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenEstima
 
             {/* Bottom: Studio Address, Phone Line & Action CTAs (Within thumb reach) */}
             <div className="border-t border-[#111111]/10 pt-5 mt-6 space-y-4">
-              <div className="text-xs text-[#575249] space-y-1 font-sans">
+              <div className="text-xs text-[#524D45] space-y-1 font-sans">
                 <p className="text-[#111111] font-semibold text-sm">
                   14th Avenue, Gaur City 2
                 </p>
-                <p className="text-[12px] text-[#575249]">
+                <p className="text-xs text-[#524D45]">
                   Ghaziabad, Uttar Pradesh – 201009, India (Noida Extension)
                 </p>
 

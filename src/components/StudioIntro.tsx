@@ -48,15 +48,15 @@ export const StudioIntro: React.FC<StudioIntroProps> = ({ onOpenConsultation }) 
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#111111]/15 pb-6">
           <div className="flex items-center gap-3">
             <span className="w-2 h-2 rounded-full bg-[#E09290]" />
-            <span className="text-xs uppercase tracking-[0.25em] font-semibold text-[#111111]/70 font-sans">
-              CHAPTER 01 // ADVISORY PHILOSOPHY
+            <span className="text-xs tracking-[0.12em] font-semibold text-[#524D45] font-sans">
+              Chapter 01 // Advisory Philosophy
             </span>
-            <span className="text-[#111111]/25">|</span>
-            <span className="text-xs uppercase tracking-[0.2em] text-[#E09290] font-mono">
-              SPECIFICATION // GAUR CITY 2 & NOIDA EXTENSION
+            <span className="text-[#524D45]">|</span>
+            <span className="text-xs tracking-[0.08em] text-[#9E4745] font-mono">
+              Gaur City 2 &amp; Noida Extension
             </span>
           </div>
-          <span className="text-xs font-mono tracking-wider text-[#111111]/60 uppercase">
+          <span className="text-xs font-mono tracking-normal text-[#524D45]">
             14th Avenue · Gaur City 2 · Noida Extension · Ghaziabad
           </span>
         </div>
@@ -64,30 +64,30 @@ export const StudioIntro: React.FC<StudioIntroProps> = ({ onOpenConsultation }) 
         {/* Big Editorial Statement */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
           <div className="lg:col-span-8 space-y-8">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 glass-badge text-[11px] uppercase tracking-[0.25em] text-[#111111]/80 font-mono">
-              <span className="text-[#E09290]">✦</span>
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 glass-badge text-xs tracking-[0.1em] text-[#111111] font-mono">
+              <span className="text-[#9E4745]">✦</span>
               <span>Real Estate Consultant × 4.8 Google Rating</span>
             </div>
             <div className="overflow-hidden">
-              <h2 className="font-serif text-4xl sm:text-6xl md:text-7xl lg:text-[5.5rem] leading-[1.0] tracking-tight font-normal text-[#111111]">
+              <h2 className="font-serif text-4xl sm:text-6xl lg:text-7xl leading-[1.03] tracking-tight font-normal text-[#111111]">
                 “The best property is found <br />
-                <span className="italic font-serif text-[#111111]/50">through absolute transparency.”</span>
+                <span className="italic font-serif text-[#524D45]">through absolute transparency.”</span>
               </h2>
             </div>
-            <p className="text-lg sm:text-2xl text-[#111111]/85 font-light max-w-2xl leading-relaxed font-sans">
+            <p className="text-lg sm:text-xl text-[#111111] font-light max-w-2xl leading-relaxed font-sans">
               Bhardwaj Properties (भारद्वाज प्रोपर्टीज) is a Real Estate Consultant at 14th Avenue, Gaur City 2, Ghaziabad, Uttar Pradesh – 201009, serving the Noida Extension region. Open 24 hours and rated 4.8/5 across 202 Google reviews, we offer Residential Flat Rentals, 1 BHK Flat Rentals, Property Search Assistance, Budget-Based Property Assistance, and Office Space Assistance, with contact Piyush Bhardwaj (mentioned in customer reviews).
             </p>
           </div>
 
           <div className="lg:col-span-4 space-y-6 pt-4 lg:pt-8">
             <div className="p-8 bg-[#FAF8EE] border border-[#111111]/10 shadow-[0_4px_24px_rgba(0,0,0,0.03)] space-y-4">
-              <div className="inline-block px-3 py-1 bg-[#E09290]/15 text-[#111111] text-[10px] uppercase tracking-[0.2em] font-mono font-medium rounded-full">
-                Property Search & Client Assistance
+              <div className="inline-block px-3 py-1 bg-[#E09290]/15 text-[#111111] text-xs tracking-[0.06em] font-mono font-medium rounded-full">
+                Property Search &amp; Client Assistance
               </div>
               <h3 className="font-serif text-2xl text-[#111111] leading-tight">
                 From Property Search to Key Handover
               </h3>
-              <p className="text-xs text-[#111111]/70 leading-relaxed font-sans">
+              <p className="text-xs text-[#524D45] leading-relaxed font-sans">
                 From residential flat rentals and 1 BHK flats to budget-based property matching and office space assistance, every step is supported round the clock.
               </p>
               <div className="pt-2">
@@ -97,7 +97,7 @@ export const StudioIntro: React.FC<StudioIntroProps> = ({ onOpenConsultation }) 
                   onClick={onOpenConsultation}
                   data-cursor="DISCUSS"
                   className="font-semibold"
-                  icon={<ArrowUpRight className="w-3.5 h-3.5 text-[#E09290]" />}
+                  icon={<ArrowUpRight className="w-3.5 h-3.5 text-[#9E4745]" />}
                 >
                   Schedule Advisory Visit
                 </Button>
@@ -107,11 +107,11 @@ export const StudioIntro: React.FC<StudioIntroProps> = ({ onOpenConsultation }) 
             <div className="grid grid-cols-2 gap-4 text-xs">
               <div className="p-5 bg-[#FAF8EE] border border-[#111111]/10">
                 <p className="font-serif text-2xl text-[#111111]">Office</p>
-                <p className="text-xs text-[#111111]/65 mt-1 font-sans">14th Avenue, Gaur City 2, Ghaziabad – 201009</p>
+                <p className="text-xs text-[#524D45] mt-1 font-sans">14th Avenue, Gaur City 2, Ghaziabad – 201009</p>
               </div>
               <div className="p-5 bg-[#FAF8EE] border border-[#111111]/10">
                 <p className="font-serif text-2xl text-[#111111]">Rating</p>
-                <p className="text-xs text-[#111111]/65 mt-1 font-sans">Google 4.8 ★ (202 Reviews) · Open 24 hours</p>
+                <p className="text-xs text-[#524D45] mt-1 font-sans">Google 4.8 ★ (202 Reviews) · Open 24 hours</p>
               </div>
             </div>
           </div>
@@ -136,7 +136,7 @@ export const StudioIntro: React.FC<StudioIntroProps> = ({ onOpenConsultation }) 
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/70 via-transparent to-transparent" />
-            <div className="absolute bottom-6 left-6 lg:bottom-10 lg:left-10 text-xs text-[#F2EED8] tracking-[0.25em] uppercase font-mono px-4 py-2 bg-[#111111]/70 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
+            <div className="absolute bottom-6 left-6 lg:bottom-10 lg:left-10 text-xs text-[#F2EED8] tracking-[0.08em] font-mono px-4 py-2 bg-[#111111]/70 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
               Bhardwaj Properties · 14th Avenue, Gaur City 2, Ghaziabad
             </div>
           </motion.div>
@@ -145,33 +145,33 @@ export const StudioIntro: React.FC<StudioIntroProps> = ({ onOpenConsultation }) 
         {/* 4 Studio Value Columns */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pt-8 border-t border-[#111111]/15">
           <div className="space-y-2.5">
-            <span className="text-xs font-mono text-[#E09290] font-bold">01</span>
+            <span className="text-xs font-mono text-[#9E4745] font-bold">01</span>
             <h4 className="font-serif text-2xl text-[#111111]">Open 24 Hours</h4>
-            <p className="text-xs text-[#111111]/70 leading-relaxed font-sans">
+            <p className="text-xs text-[#524D45] leading-relaxed font-sans">
               Available round the clock for inquiries, property shortlisting, and visit coordination.
             </p>
           </div>
 
           <div className="space-y-2.5">
-            <span className="text-xs font-mono text-[#E09290] font-bold">02</span>
+            <span className="text-xs font-mono text-[#9E4745] font-bold">02</span>
             <h4 className="font-serif text-2xl text-[#111111]">4.8 ★ Google Rating</h4>
-            <p className="text-xs text-[#111111]/70 leading-relaxed font-sans">
+            <p className="text-xs text-[#524D45] leading-relaxed font-sans">
               Rated 4.8 out of 5 across 202 Google reviews in Gaur City 2 & Noida Extension.
             </p>
           </div>
 
           <div className="space-y-2.5">
-            <span className="text-xs font-mono text-[#E09290] font-bold">03</span>
+            <span className="text-xs font-mono text-[#9E4745] font-bold">03</span>
             <h4 className="font-serif text-2xl text-[#111111]">Budget-Based Search</h4>
-            <p className="text-xs text-[#111111]/70 leading-relaxed font-sans">
+            <p className="text-xs text-[#524D45] leading-relaxed font-sans">
               Focused residential flat and 1 BHK rental options tailored strictly to your budget.
             </p>
           </div>
 
           <div className="space-y-2.5">
-            <span className="text-xs font-mono text-[#E09290] font-bold">04</span>
+            <span className="text-xs font-mono text-[#9E4745] font-bold">04</span>
             <h4 className="font-serif text-2xl text-[#111111]">Office Space Assistance</h4>
-            <p className="text-xs text-[#111111]/70 leading-relaxed font-sans">
+            <p className="text-xs text-[#524D45] leading-relaxed font-sans">
               Dedicated assistance for commercial offices and workspaces in the Noida Extension region.
             </p>
           </div>

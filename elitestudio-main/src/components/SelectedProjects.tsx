@@ -59,19 +59,19 @@ export const SelectedProjects: React.FC<SelectedProjectsProps> = ({
           <div className="space-y-3 max-w-2xl">
             <div className="flex items-center gap-3">
               <span className="w-2 h-2 rounded-full bg-[#E09290]" />
-              <span className="text-xs uppercase tracking-[0.25em] text-[#111111]/70 font-semibold font-sans">
-                CHAPTER 02 // VERIFIED DEVELOPMENTS
+              <span className="text-xs tracking-[0.12em] text-[#524D45] font-semibold font-sans">
+                Chapter 02 // Verified Developments
               </span>
-              <span className="text-[#111111]/25">|</span>
-              <span className="text-[10px] uppercase tracking-[0.2em] text-[#E09290] font-mono">
-                GAUR CITY 2 & NOIDA EXTENSION
+              <span className="text-[#524D45]">|</span>
+              <span className="text-xs tracking-[0.08em] text-[#9E4745] font-mono font-semibold">
+                Gaur City 2 &amp; Noida Extension
               </span>
             </div>
             <h2 className="font-serif text-4xl sm:text-6xl lg:text-7xl text-[#111111] font-normal leading-[1.03]">
               Residences shaped <br />
-              <span className="italic font-serif text-[#111111]/50">for your budget.</span>
+              <span className="italic font-serif text-[#524D45]">for your budget.</span>
             </h2>
-            <p className="text-base sm:text-lg text-[#111111]/80 font-light font-sans">
+            <p className="text-base sm:text-lg text-[#111111] font-light font-sans">
               A curated collection of Residential Flat Rentals, 1 BHK Flat Rentals, and Office Spaces across 14th Avenue, Gaur City 2 and the Noida Extension region.
             </p>
           </div>
@@ -80,30 +80,21 @@ export const SelectedProjects: React.FC<SelectedProjectsProps> = ({
           <div className="flex items-center gap-1 p-1 bg-[#FAF8EE] border border-[#111111]/15 self-start md:self-end shadow-sm rounded-full">
             <button
               onClick={() => handleFilterChange('all')}
-              className={`px-5 py-2 text-xs uppercase tracking-wider transition-all font-sans rounded-full ${filter === 'all'
-                ? 'bg-[#111111] text-[#F2EED8] font-semibold shadow-sm'
-                : 'text-[#111111]/70 hover:text-[#111111]'
-                }`}
+              className={`btn-chip border-0 ${filter === 'all' ? 'btn-chip--dark-active' : ''}`}
             >
               All Listings
             </button>
             <button
               onClick={() => handleFilterChange('apartments')}
-              className={`px-5 py-2 text-xs uppercase tracking-wider transition-all font-sans rounded-full ${filter === 'apartments'
-                ? 'bg-[#111111] text-[#F2EED8] font-semibold shadow-sm'
-                : 'text-[#111111]/70 hover:text-[#111111]'
-                }`}
+              className={`btn-chip border-0 ${filter === 'apartments' ? 'btn-chip--dark-active' : ''}`}
             >
-              1 BHK & Flats
+              1 BHK &amp; Flats
             </button>
             <button
               onClick={() => handleFilterChange('villas')}
-              className={`px-5 py-2 text-xs uppercase tracking-wider transition-all font-sans rounded-full ${filter === 'villas'
-                ? 'bg-[#111111] text-[#F2EED8] font-semibold shadow-sm'
-                : 'text-[#111111]/70 hover:text-[#111111]'
-                }`}
+              className={`btn-chip border-0 ${filter === 'villas' ? 'btn-chip--dark-active' : ''}`}
             >
-              Office & Family Spaces
+              Office &amp; Family Spaces
             </button>
           </div>
         </div>
@@ -113,8 +104,8 @@ export const SelectedProjects: React.FC<SelectedProjectsProps> = ({
           {/* Left Sticky Column: Project Selector & Editorial Meta */}
           <div className="lg:col-span-5 space-y-6 lg:sticky lg:top-28">
             <div className="space-y-3">
-              <span className="text-[10px] font-mono uppercase tracking-[0.25em] text-[#111111]/60 block">
-                Select Development
+              <span className="text-xs font-mono tracking-[0.12em] text-[#524D45] block">
+                Select development
               </span>
               <div className="space-y-2">
                 {filteredProjects.map((project, idx) => {
@@ -133,17 +124,17 @@ export const SelectedProjects: React.FC<SelectedProjectsProps> = ({
                         }`}
                     >
                       <div className="flex items-center justify-between text-xs mb-1">
-                        <span className={`font-mono font-bold ${isSelected ? 'text-[#E09290]' : 'text-[#111111]/50'}`}>
+                        <span className={`font-mono font-bold ${isSelected ? 'text-[#9E4745]' : 'text-[#524D45]'}`}>
                           0{idx + 1}
                         </span>
-                        <span className="text-[11px] text-[#111111]/60 uppercase tracking-wider font-sans">
+                        <span className="text-xs text-[#524D45] tracking-normal font-sans">
                           {project.location}
                         </span>
                       </div>
                       <h3 className="font-serif text-2xl text-[#111111]">
                         {project.title}
                       </h3>
-                      <p className="text-xs text-[#111111]/60 tracking-normal mt-1 font-sans">
+                      <p className="text-xs text-[#524D45] tracking-normal mt-1 font-sans">
                         {project.typology} · {project.area}
                       </p>
                     </div>
@@ -155,24 +146,24 @@ export const SelectedProjects: React.FC<SelectedProjectsProps> = ({
             {/* Active Project Verified Specifications */}
             <div className="p-6 bg-[#FAF8EE] border border-[#111111]/10 space-y-4">
               <div className="flex items-center justify-between">
-                <span className="text-[10px] uppercase tracking-[0.25em] text-[#E09290] font-bold font-mono">
-                  Location & Availability
+                <span className="text-xs tracking-[0.1em] text-[#9E4745] font-bold font-mono">
+                  Location &amp; Availability
                 </span>
-                <span className="text-xs font-mono text-[#111111]/60">{currentProject.year}</span>
+                <span className="text-xs font-mono text-[#524D45]">{currentProject.year}</span>
               </div>
-              <p className="text-xs text-[#111111]/80 leading-relaxed font-light font-sans">
+              <p className="text-xs text-[#111111] leading-relaxed font-light font-sans">
                 {currentProject.direction}
               </p>
 
               <div className="pt-2 border-t border-[#111111]/10">
-                <p className="text-[10px] uppercase tracking-wider text-[#111111]/60 mb-2 font-mono">
-                  Project Highlights:
+                <p className="text-xs tracking-normal text-[#524D45] mb-2 font-mono font-semibold">
+                  Project highlights:
                 </p>
                 <div className="flex flex-wrap gap-1.5">
                   {currentProject.materials.map((mat) => (
                     <span
                       key={mat}
-                      className="text-[11px] bg-[#F2EED8] border border-[#111111]/15 px-3 py-1 text-[#111111] font-sans rounded-full"
+                      className="text-xs bg-[#F2EED8] border border-[#111111]/15 px-3 py-1 text-[#111111] font-sans rounded-full"
                     >
                       {mat}
                     </span>
@@ -224,7 +215,7 @@ export const SelectedProjects: React.FC<SelectedProjectsProps> = ({
               <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/85 via-transparent to-transparent pointer-events-none" />
 
               {/* Top Quick Action */}
-              <div className="glass-badge absolute top-6 right-6 px-4 py-1.5 flex items-center gap-2 text-[10px] uppercase tracking-widest text-[#111111] font-mono group-hover:bg-[#E09290] transition-colors rounded-full">
+              <div className="glass-badge absolute top-6 right-6 px-4 py-1.5 flex items-center gap-2 text-xs tracking-wider text-[#111111] font-mono group-hover:bg-[#E09290] transition-colors rounded-full">
                 <Eye className="w-3 h-3 text-[#111111]" />
                 <span>Project Details</span>
               </div>
@@ -232,14 +223,14 @@ export const SelectedProjects: React.FC<SelectedProjectsProps> = ({
               {/* Bottom Caption */}
               <div className="absolute bottom-6 left-6 right-6 flex items-end justify-between">
                 <div>
-                  <span className="text-[10px] uppercase tracking-[0.25em] text-[#E09290] block font-mono">
+                  <span className="text-xs tracking-[0.12em] text-[#E09290] block font-mono">
                     {currentProject.title} · {currentRoom?.name}
                   </span>
-                  <p className="font-serif text-2xl sm:text-3xl text-[#F2EED8]">
+                  <p className="font-serif text-2xl text-[#F2EED8]">
                     {currentRoom?.name}
                   </p>
                 </div>
-                <div className="text-xs text-[#F2EED8]/70 font-mono">
+                <div className="text-xs text-[#F2EED8]/75 font-mono">
                   {activeRoomIndex + 1} / {currentProject.rooms.length} Spaces
                 </div>
               </div>
@@ -251,10 +242,7 @@ export const SelectedProjects: React.FC<SelectedProjectsProps> = ({
                 <button
                   key={room.name}
                   onClick={() => setActiveRoomIndex(rIdx)}
-                  className={`text-xs uppercase tracking-wider px-5 py-2.5 transition-all border font-sans rounded-full ${activeRoomIndex === rIdx
-                    ? 'bg-[#E09290] text-[#111111] font-semibold border-[#E09290] shadow-sm'
-                    : 'bg-[#FAF8EE] text-[#111111]/70 hover:text-[#111111] border-[#111111]/10'
-                    }`}
+                  className={`btn-chip ${activeRoomIndex === rIdx ? 'btn-chip--active' : ''}`}
                 >
                   <span>{room.name}</span>
                 </button>
@@ -264,17 +252,17 @@ export const SelectedProjects: React.FC<SelectedProjectsProps> = ({
             {/* Active Room Detail Narrative */}
             <div className="p-6 bg-[#FAF8EE] border border-[#111111]/10 space-y-4">
               <div className="space-y-1">
-                <span className="text-[10px] uppercase tracking-wider text-[#E09290] font-mono font-bold">
+                <span className="text-xs tracking-wider text-[#9E4745] font-mono font-bold">
                   Configuration Details
                 </span>
-                <p className="text-sm text-[#111111]/85 font-light leading-relaxed font-sans">
+                <p className="text-sm text-[#111111] font-light leading-relaxed font-sans">
                   {currentRoom?.description}
                 </p>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-2 border-t border-[#111111]/10">
                 {currentRoom?.details?.map((det, dIdx) => (
-                  <div key={dIdx} className="flex items-center gap-2 text-xs text-[#111111]/80 font-sans">
+                  <div key={dIdx} className="flex items-center gap-2 text-xs text-[#524D45] font-sans">
                     <div className="w-1.5 h-1.5 rounded-full bg-[#E09290] shrink-0" />
                     <span className="truncate">{det}</span>
                   </div>
@@ -285,13 +273,13 @@ export const SelectedProjects: React.FC<SelectedProjectsProps> = ({
             {/* Homeowner Reflection Strip */}
             {currentProject.testimonial && (
               <div className="p-6 bg-[#FAF8EE] border border-[#111111]/10 space-y-2">
-                <span className="text-[10px] uppercase tracking-[0.25em] text-[#E09290] block font-mono font-bold">
-                  Client Review & Feedback
+                <span className="text-xs tracking-[0.1em] text-[#9E4745] block font-mono font-bold">
+                  Client Review &amp; Feedback
                 </span>
                 <p className="font-serif text-lg italic text-[#111111] leading-relaxed">
                   "{currentProject.testimonial.quote}"
                 </p>
-                <p className="text-xs text-[#111111]/60 font-sans">
+                <p className="text-xs text-[#524D45] font-sans">
                   {currentProject.testimonial.client} · {currentProject.testimonial.society}
                 </p>
               </div>

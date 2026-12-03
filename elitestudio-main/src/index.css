@@ -6,12 +6,13 @@
   --color-dark-brown: #472F26;
   --color-dusty-rose: #E09290;
   --color-dusty-rose-light: #F7DCDA;
-  --color-dusty-rose-dark: #A85856;
+  --color-dusty-rose-dark: #9E4745;
   --color-cream: #F2EED8;
-  --color-cream-light: #FAF8ED;
+  --color-cream-light: #FAF8EE;
   --color-cream-dark: #E2DCC2;
   --color-ink: #111111;
-  --color-ink-muted: #575249;
+  --color-ink-muted: #524D45;
+  --color-cream-muted: rgba(242, 238, 216, 0.78);
   --color-border: rgba(17, 17, 17, 0.12);
   --color-border-rose: rgba(224, 146, 144, 0.35);
 
@@ -38,34 +39,22 @@
   --color-dark-brown: #472F26;
   --color-dusty-rose: #E09290;
   --color-dusty-rose-light: #F7DCDA;
-  --color-dusty-rose-dark: #A85856;
+  --color-dusty-rose-dark: #9E4745;
   --color-cream: #F2EED8;
-  --color-cream-light: #FAF8ED;
+  --color-cream-light: #FAF8EE;
   --color-cream-dark: #E2DCC2;
   --color-ink: #111111;
-  --color-ink-muted: #575249;
+  --color-ink-muted: #524D45;
   --color-border: rgba(17, 17, 17, 0.12);
 }
 
 @layer base {
   html {
-    font-size: 17px;
+    font-size: 16px;
     scroll-behavior: smooth;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-  }
-
-  @media (max-width: 480px) {
-    html {
-      font-size: 15.5px;
-    }
-  }
-
-  @media (min-width: 1280px) {
-    html {
-      font-size: 18px;
-    }
   }
 
   h1, h2, h3, h4,
@@ -119,8 +108,7 @@
 }
 
 /* =========================================================================
-   PREMIUM PILL-SHAPED BUTTONS & DIAGONAL SLIDING-FILL HOVER ANIMATION
-   Reusable Button System: primary, glass, secondary & .animated-btn
+   UNIFIED BUTTON & INTERACTIVE CONTROL SYSTEM (<= 5 Distinct Styles)
    ========================================================================= */
 
 @layer components {
@@ -142,7 +130,7 @@
   user-select: none;
   box-sizing: border-box;
   transition:
-    color 0.5s ease,
+    color 0.4s ease,
     transform 250ms ease,
     box-shadow 250ms ease,
     background-color 250ms ease,
@@ -167,7 +155,7 @@
   background: #F2EED8;
   transform: skewX(-45deg) scale(0, 1);
   transform-origin: center;
-  transition: transform 0.5s ease;
+  transition: transform 0.45s ease;
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -180,15 +168,15 @@
   .glass-button:hover,
   .glass-button-light:hover,
   .btn:hover {
-    color: #11110F;
+    color: #111111;
     transform: translateY(-2px);
-    box-shadow: 0 10px 30px rgba(17, 17, 15, 0.12);
+    box-shadow: 0 10px 30px rgba(17, 17, 17, 0.12);
   }
 }
 
 .btn--primary {
   background: #E09290;
-  color: #11110F;
+  color: #111111;
   border: 1px solid transparent;
 }
 
@@ -199,42 +187,115 @@
   border: 1px solid rgba(255, 255, 255, 0.28);
   -webkit-backdrop-filter: blur(16px);
   backdrop-filter: blur(16px);
-  box-shadow: 0 6px 24px rgba(17, 17, 15, 0.08);
+  box-shadow: 0 6px 24px rgba(17, 17, 17, 0.08);
 }
 
-.glass-button-light {
-  background: rgba(250, 248, 238, 0.82);
+.glass-button-light,
+.btn--glass-light {
+  background: rgba(250, 248, 238, 0.85);
   color: #111111;
-  border: 1px solid rgba(17, 17, 17, 0.16);
+  border: 1px solid rgba(17, 17, 17, 0.18);
   -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
-  box-shadow: 0 4px 14px rgba(17, 17, 15, 0.06);
+  box-shadow: 0 4px 14px rgba(17, 17, 17, 0.06);
   cursor: pointer;
   transition: transform 200ms ease, background-color 200ms ease, border-color 200ms ease;
 }
 
-.glass-button-light:hover {
+.glass-button-light:hover,
+.btn--glass-light:hover {
   background: #FAF8EE;
   border-color: rgba(17, 17, 17, 0.32);
 }
 
 .btn--secondary {
   background: transparent;
-  color: #11110F;
-  border: 1px solid rgba(17, 17, 15, 0.25);
+  color: #111111;
+  border: 1px solid rgba(17, 17, 17, 0.25);
+}
+
+/* Shared Chip & Option Tile Styles (keeps total button styles <= 5) */
+.btn-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 1.25rem;
+  min-height: 40px;
+  border-radius: 999px;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  background: #FAF8EE;
+  color: #524D45;
+  border: 1px solid rgba(17, 17, 17, 0.15);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease;
+}
+
+.btn-chip:hover {
+  color: #111111;
+  border-color: rgba(17, 17, 17, 0.35);
+}
+
+.btn-chip--active {
+  background: #E09290;
+  color: #111111;
+  border-color: #E09290;
+  font-weight: 700;
+  box-shadow: 0 1px 4px rgba(17, 17, 17, 0.08);
+}
+
+.btn-chip--dark-active {
+  background: #111111;
+  color: #F2EED8;
+  border-color: #111111;
+  font-weight: 600;
+  box-shadow: 0 1px 4px rgba(17, 17, 17, 0.12);
+}
+
+.btn-tile {
+  padding: 0.875rem 1rem;
+  border-radius: 1rem;
+  text-align: left;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  background: #FAF8EE;
+  color: #524D45;
+  border: 1px solid rgba(17, 17, 17, 0.15);
+  cursor: pointer;
+  transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease;
+}
+
+.btn-tile:hover {
+  color: #111111;
+  border-color: rgba(17, 17, 17, 0.35);
+}
+
+.btn-tile--active {
+  background: #E09290;
+  color: #111111;
+  border-color: #E09290;
+  font-weight: 600;
+  box-shadow: 0 1px 4px rgba(17, 17, 17, 0.08);
 }
 
 .animated-btn:active,
 .glass-button:active,
 .glass-button-light:active,
-.btn:active {
+.btn:active,
+.btn-chip:active,
+.btn-tile:active {
   transform: translateY(1px);
 }
 
 .animated-btn:focus-visible,
 .glass-button:focus-visible,
 .glass-button-light:focus-visible,
-.btn:focus-visible {
+.btn:focus-visible,
+.btn-chip:focus-visible,
+.btn-tile:focus-visible {
   outline: 2px solid #E09290;
   outline-offset: 3px;
 }
@@ -250,32 +311,24 @@
   }
 }
 
-/* Fallback for browsers without backdrop-filter support */
-@supports not ((-webkit-backdrop-filter: blur(16px)) or (backdrop-filter: blur(16px))) {
-  .glass-button,
-  .btn--glass {
-    background: rgba(30, 30, 28, 0.88);
-  }
-}
-
-/* Size Modifiers */
+/* Size Modifiers aligned to discrete type scale */
 .btn--sm {
   min-height: 40px;
-  padding: 0.55rem 1.3rem;
-  font-size: 0.8125rem;
+  padding: 0.55rem 1.25rem;
+  font-size: 0.75rem;
 }
 
 .btn--md {
   min-height: 48px;
-  padding: 0.85rem 1.6rem;
-  font-size: 0.9375rem;
+  padding: 0.85rem 1.5rem;
+  font-size: 0.875rem;
 }
 
 .btn--lg {
   min-height: 56px;
   padding: 1.05rem 2.25rem;
-  font-size: 1.025rem;
-  letter-spacing: 0.16em;
+  font-size: 1rem;
+  letter-spacing: 0.1em;
 }
 
 /* -------------------------------------------------------------------------
@@ -309,7 +362,7 @@
     0 4px 16px rgba(71, 47, 38, 0.06);
   padding: 0.45rem 1.1rem;
   font-family: var(--font-mono, monospace);
-  font-size: 0.8125rem;
+  font-size: 0.75rem;
 }
 
 /* Floating Glass Bar / Floating Pill Panel */
@@ -327,13 +380,14 @@
 @supports not ((-webkit-backdrop-filter: blur(14px)) or (backdrop-filter: blur(14px))) {
   .btn--primary {
     background: #E09290;
-    color: #11110F;
+    color: #111111;
   }
   .btn--glass,
   .glass-button {
     background: rgba(30, 30, 28, 0.88);
   }
-  .glass-button-light {
+  .glass-button-light,
+  .btn--glass-light {
     background: rgba(250, 248, 238, 0.96);
   }
   .glass-surface,
@@ -348,8 +402,6 @@
 
 /* -------------------------------------------------------------------------
    Mobile Glassmorphism & GPU Performance Profile (< 768px)
-   Reduces expensive multi-layer 20px+ blur passes to lightweight 6-8px blurs
-   and translucent solid fallbacks to maintain 60fps scrolling on handhelds
    ------------------------------------------------------------------------- */
 @media (max-width: 768px) {
   .site-header--unscrolled {
@@ -411,7 +463,6 @@ h1, h2, h3, .font-serif {
 
 /* =========================================================================
    Site Header & Navbar Responsive Architecture
-   Fully fluid layout with seamless adaptation across all screen widths
    ========================================================================= */
 
 .site-header {
@@ -434,9 +485,9 @@ h1, h2, h3, .font-serif {
   -webkit-backdrop-filter: blur(20px);
   backdrop-filter: blur(20px);
   border-bottom: 1px solid rgba(242, 238, 216, 0.12);
-  color: #FAF8ED;
+  color: #F2EED8;
   box-shadow: 0 4px 30px rgba(0, 0, 0, 0.35);
-  padding-block: clamp(12px, 1.4vh, 18px);
+  padding-block: 14px;
 }
 
 .site-header--scrolled {
@@ -445,8 +496,8 @@ h1, h2, h3, .font-serif {
   backdrop-filter: blur(24px);
   border-bottom: 1px solid rgba(17, 17, 17, 0.10);
   color: #111111;
-  box-shadow: 0 4px 24px rgba(17, 17, 15, 0.08);
-  padding-block: clamp(9px, 1.1vh, 13px);
+  box-shadow: 0 4px 24px rgba(17, 17, 17, 0.08);
+  padding-block: 10px;
 }
 
 .site-header__inner {
@@ -475,8 +526,8 @@ h1, h2, h3, .font-serif {
 
 .site-header__logo-title {
   font-family: var(--font-display, "DM Serif Display", Georgia, serif);
-  font-size: clamp(15.5px, 1.45vw, 22px);
-  letter-spacing: clamp(0.12em, 0.16vw, 0.18em);
+  font-size: 1.25rem;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   font-weight: 400;
   line-height: 1.1;
@@ -486,11 +537,10 @@ h1, h2, h3, .font-serif {
 
 .site-header__logo-sub {
   font-family: var(--font-mono, monospace);
-  font-size: 12px;
-  letter-spacing: clamp(0.14em, 0.18vw, 0.22em);
-  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
   margin-top: 3px;
-  line-height: 1;
+  line-height: 1.1;
   white-space: nowrap;
   transition: color 300ms ease;
 }
@@ -513,8 +563,8 @@ h1, h2, h3, .font-serif {
 
 .site-header__nav-link {
   white-space: nowrap;
-  font-size: clamp(11.5px, 0.82vw, 13px);
-  letter-spacing: clamp(0.14em, 0.16vw, 0.20em);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   font-weight: 600;
   font-family: var(--font-body, "Manrope", sans-serif);
@@ -559,9 +609,9 @@ h1, h2, h3, .font-serif {
   align-items: center;
   gap: 7px;
   font-family: var(--font-mono, monospace);
-  font-size: clamp(11px, 0.78vw, 12.5px);
-  letter-spacing: 0.05em;
-  padding: clamp(6px, 0.6vh, 8px) clamp(12px, 1vw, 16px);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  padding: 7px 14px;
   border-radius: 999px;
   white-space: nowrap;
   border-width: 1px;
@@ -617,7 +667,7 @@ h1, h2, h3, .font-serif {
   backdrop-filter: blur(28px);
   -webkit-backdrop-filter: blur(28px);
   border-top: 1px solid rgba(17, 17, 17, 0.10);
-  box-shadow: 0 16px 48px rgba(17, 17, 15, 0.25);
+  box-shadow: 0 16px 48px rgba(17, 17, 17, 0.25);
   overflow-y: auto;
   overscroll-behavior: contain;
   display: flex;
