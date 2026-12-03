@@ -26,12 +26,12 @@ export const CustomCursor: React.FC = () => {
 
     let targetX = -200;
     let targetY = -200;
-    let currentX = -200;
-    let currentY = -200;
     let rafId: number | null = null;
     let touchHideTimer: ReturnType<typeof setTimeout> | null = null;
     let isTouchInput = false;
     let isVisible = false;
+    let lastTarget: EventTarget | null = null;
+    let isHovered = false;
 
     const scheduleFrame = () => {
       if (rafId !== null) return;
@@ -40,26 +40,9 @@ export const CustomCursor: React.FC = () => {
 
     const renderFrame = () => {
       rafId = null;
-
-      if (isTouchInput) {
-        currentX = targetX;
-        currentY = targetY;
-      } else {
-        const dx = targetX - currentX;
-        const dy = targetY - currentY;
-        if (Math.abs(dx) < 0.25 && Math.abs(dy) < 0.25) {
-          currentX = targetX;
-          currentY = targetY;
-        } else {
-          currentX += dx * 0.45;
-          currentY += dy * 0.45;
-          scheduleFrame();
-        }
-      }
-
       const offsetX = isTouchInput ? -22 : 2;
       const offsetY = isTouchInput ? -38 : 2;
-      el.style.transform = `translate3d(${currentX + offsetX}px, ${currentY + offsetY}px, 0)`;
+      el.style.transform = `translate3d(${targetX + offsetX}px, ${targetY + offsetY}px, 0)`;
     };
 
     const showCursor = (x: number, y: number, touchMode: boolean) => {
@@ -68,8 +51,6 @@ export const CustomCursor: React.FC = () => {
       targetY = y;
 
       if (!isVisible) {
-        currentX = x;
-        currentY = y;
         isVisible = true;
         el.setAttribute('data-visible', 'true');
       }
@@ -79,6 +60,8 @@ export const CustomCursor: React.FC = () => {
 
     const hideCursor = () => {
       isVisible = false;
+      lastTarget = null;
+      isHovered = false;
       el.setAttribute('data-visible', 'false');
       el.removeAttribute('data-hovered');
       el.removeAttribute('data-pressed');
@@ -102,14 +85,24 @@ export const CustomCursor: React.FC = () => {
 
     const updateHoverState = (target: EventTarget | null) => {
       if (isTouchInput) {
-        el.removeAttribute('data-hovered');
+        if (isHovered) {
+          isHovered = false;
+          el.removeAttribute('data-hovered');
+        }
+        lastTarget = null;
         return;
       }
+      if (target === lastTarget) return;
+      lastTarget = target;
       const node = target as Element | null;
-      if (node && typeof node.closest === 'function' && node.closest(INTERACTIVE_SELECTOR)) {
-        el.setAttribute('data-hovered', 'true');
-      } else {
-        el.removeAttribute('data-hovered');
+      const nextHovered = Boolean(node && typeof node.closest === 'function' && node.closest(INTERACTIVE_SELECTOR));
+      if (nextHovered !== isHovered) {
+        isHovered = nextHovered;
+        if (nextHovered) {
+          el.setAttribute('data-hovered', 'true');
+        } else {
+          el.removeAttribute('data-hovered');
+        }
       }
     };
 

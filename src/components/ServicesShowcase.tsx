@@ -86,10 +86,10 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                   alt={turnkey.title}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out will-change-transform"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/70 via-transparent to-transparent" />
-                <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider px-4 py-2 bg-[#111111]/75 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
+                <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider px-4 py-2 bg-[#111111]/85 border border-[#F2EED8]/20 rounded-full">
                   Gaur City 2 · Noida Extension Region
                 </div>
               </div>
@@ -187,10 +187,10 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                   alt={kitchen.title}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out will-change-transform"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/70 via-transparent to-transparent" />
-                <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider px-4 py-2 bg-[#111111]/75 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
+                <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider px-4 py-2 bg-[#111111]/85 border border-[#F2EED8]/20 rounded-full">
                   14th Avenue · Ready-to-Move 1 BHK Options
                 </div>
               </div>
@@ -219,10 +219,10 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                   alt={furniture.title}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out will-change-transform"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/70 via-transparent to-transparent" />
-                <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider px-4 py-2 bg-[#111111]/75 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
+                <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider px-4 py-2 bg-[#111111]/85 border border-[#F2EED8]/20 rounded-full">
                   Guided Property Tours · Open 24 Hours
                 </div>
               </div>
@@ -320,10 +320,10 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                   alt={wardrobes.title}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out will-change-transform"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/70 via-transparent to-transparent" />
-                <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider px-4 py-2 bg-[#111111]/75 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
+                <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider px-4 py-2 bg-[#111111]/85 border border-[#F2EED8]/20 rounded-full">
                   Value-Aligned Properties · Transparent Terms
                 </div>
               </div>
@@ -352,10 +352,10 @@ export const ServicesShowcase: React.FC<ServicesShowcaseProps> = ({
                   alt={decor.title}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out will-change-transform"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/70 via-transparent to-transparent" />
-                <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider px-4 py-2 bg-[#111111]/75 backdrop-blur-md border border-[#F2EED8]/20 rounded-full">
+                <div className="absolute bottom-6 left-6 text-xs font-mono text-[#F2EED8] tracking-wider px-4 py-2 bg-[#111111]/85 border border-[#F2EED8]/20 rounded-full">
                   Commercial & Office Suites · Noida Extension
                 </div>
               </div>

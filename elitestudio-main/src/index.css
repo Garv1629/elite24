@@ -130,11 +130,11 @@
   user-select: none;
   box-sizing: border-box;
   transition:
-    color 0.4s ease,
-    transform 250ms ease,
-    box-shadow 250ms ease,
-    background-color 250ms ease,
-    border-color 250ms ease;
+    color 250ms ease,
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease;
 }
 
 .btn__label,
@@ -155,7 +155,7 @@
   background: #F2EED8;
   transform: skewX(-45deg) scale(0, 1);
   transform-origin: center;
-  transition: transform 0.45s ease;
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -185,18 +185,18 @@
   background: rgba(242, 238, 216, 0.16);
   color: #F2EED8;
   border: 1px solid rgba(255, 255, 255, 0.28);
-  -webkit-backdrop-filter: blur(16px);
-  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
   box-shadow: 0 6px 24px rgba(17, 17, 17, 0.08);
 }
 
 .glass-button-light,
 .btn--glass-light {
-  background: rgba(250, 248, 238, 0.85);
+  background: rgba(250, 248, 238, 0.9);
   color: #111111;
   border: 1px solid rgba(17, 17, 17, 0.18);
-  -webkit-backdrop-filter: blur(12px);
-  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
   box-shadow: 0 4px 14px rgba(17, 17, 17, 0.06);
   cursor: pointer;
   transition: transform 200ms ease, background-color 200ms ease, border-color 200ms ease;
@@ -337,9 +337,9 @@
 
 /* Glass Surface (General Container / Card) */
 .glass-surface {
-  background: rgba(255, 255, 255, 0.45);
-  backdrop-filter: blur(16px) saturate(125%);
-  -webkit-backdrop-filter: blur(16px) saturate(125%);
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   border: 1px solid rgba(255, 255, 255, 0.55);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.45),
@@ -353,9 +353,9 @@
   align-items: center;
   gap: 0.5rem;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.55);
-  backdrop-filter: blur(14px) saturate(120%);
-  -webkit-backdrop-filter: blur(14px) saturate(120%);
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.65);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.50),
@@ -367,9 +367,10 @@
 
 /* Floating Glass Bar / Floating Pill Panel */
 .glass-panel {
-  background: rgba(250, 248, 238, 0.88);
-  backdrop-filter: blur(20px) saturate(125%);
-  -webkit-backdrop-filter: blur(20px) saturate(125%);
+  background: rgba(250, 248, 238, 0.94);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transform: translateZ(0);
   border: 1px solid rgba(255, 255, 255, 0.55);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.40),
@@ -473,31 +474,31 @@ h1, h2, h3, .font-serif {
   z-index: 50;
   width: 100%;
   padding-top: env(safe-area-inset-top, 0px);
+  transform: translateZ(0);
   transition:
-    background-color 300ms cubic-bezier(0.16, 1, 0.3, 1),
-    border-color 300ms cubic-bezier(0.16, 1, 0.3, 1),
-    padding 300ms cubic-bezier(0.16, 1, 0.3, 1),
-    box-shadow 300ms cubic-bezier(0.16, 1, 0.3, 1);
+    background-color 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .site-header--unscrolled {
-  background-color: rgba(17, 17, 17, 0.92);
-  -webkit-backdrop-filter: blur(20px);
-  backdrop-filter: blur(20px);
+  background-color: rgba(17, 17, 17, 0.94);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
   border-bottom: 1px solid rgba(242, 238, 216, 0.12);
   color: #F2EED8;
-  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.35);
-  padding-block: 14px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.3);
+  padding-block: 12px;
 }
 
 .site-header--scrolled {
   background-color: rgba(242, 238, 216, 0.97);
-  -webkit-backdrop-filter: blur(24px);
-  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
   border-bottom: 1px solid rgba(17, 17, 17, 0.10);
   color: #111111;
-  box-shadow: 0 4px 24px rgba(17, 17, 17, 0.08);
-  padding-block: 10px;
+  box-shadow: 0 4px 20px rgba(17, 17, 17, 0.08);
+  padding-block: 12px;
 }
 
 .site-header__inner {
@@ -616,7 +617,7 @@ h1, h2, h3, .font-serif {
   white-space: nowrap;
   border-width: 1px;
   border-style: solid;
-  transition: all 250ms ease;
+  transition: color 200ms ease, background-color 200ms ease, border-color 200ms ease;
   text-decoration: none;
 }
 
@@ -635,7 +636,7 @@ h1, h2, h3, .font-serif {
   padding: 0;
   cursor: pointer;
   background: transparent;
-  transition: all 250ms ease;
+  transition: color 200ms ease, background-color 200ms ease, border-color 200ms ease;
   flex-shrink: 0;
   -webkit-tap-highlight-color: transparent;
 }
@@ -664,8 +665,8 @@ h1, h2, h3, .font-serif {
   bottom: 0;
   z-index: 46;
   background-color: rgba(242, 238, 216, 0.98);
-  backdrop-filter: blur(28px);
-  -webkit-backdrop-filter: blur(28px);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   border-top: 1px solid rgba(17, 17, 17, 0.10);
   box-shadow: 0 16px 48px rgba(17, 17, 17, 0.25);
   overflow-y: auto;
@@ -753,9 +754,8 @@ h1, h2, h3, .font-serif {
   height: auto;
   object-fit: contain;
   border-radius: 8px;
-  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.28));
   transform-origin: top left;
-  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 100ms cubic-bezier(0.22, 1, 0.36, 1);
   will-change: transform;
 }
 

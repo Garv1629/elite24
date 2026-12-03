@@ -71,11 +71,11 @@ export const MaterialLibrary: React.FC = () => {
                 alt={activeMaterial.label}
                 loading="lazy"
                 decoding="async"
-                initial={{ opacity: 0, scale: 1.05 }}
-                animate={{ opacity: 1, scale: 1 }}
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
-                transition={{ duration: 0.4, ease: 'easeOut' }}
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
+                transition={{ duration: 0.18, ease: 'easeOut' }}
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out will-change-transform"
               />
             </AnimatePresence>
             <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/85 via-transparent to-transparent pointer-events-none" />

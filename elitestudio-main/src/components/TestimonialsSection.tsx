@@ -38,14 +38,14 @@ export const TestimonialsSection: React.FC = () => {
           <div className="flex items-center gap-2 self-start md:self-end">
             <button
               onClick={() => setActiveIdx((prev) => (prev === 0 ? REVIEWS_DATA.length - 1 : prev - 1))}
-              className="p-3 rounded-full glass-button-light text-[#111111] transition-all shadow-sm"
+              className="p-3 rounded-full glass-button-light text-[#111111] transition-colors shadow-sm"
               aria-label="Previous Testimonial"
             >
               <ArrowLeft className="w-4 h-4" />
             </button>
             <button
               onClick={() => setActiveIdx((prev) => (prev === REVIEWS_DATA.length - 1 ? 0 : prev + 1))}
-              className="p-3 rounded-full glass-button-light text-[#111111] transition-all shadow-sm"
+              className="p-3 rounded-full glass-button-light text-[#111111] transition-colors shadow-sm"
               aria-label="Next Testimonial"
             >
               <ArrowRight className="w-4 h-4" />
@@ -85,9 +85,9 @@ export const TestimonialsSection: React.FC = () => {
                 <div
                   key={rev.id}
                   onClick={() => setActiveIdx(idx)}
-                  className={`p-4 rounded-2xl cursor-pointer border transition-all text-left ${activeIdx === idx
-                      ? 'bg-[#FAF8EE] border-[#111111] text-[#111111] shadow-sm'
-                      : 'bg-[#FAF8EE]/60 border-[#111111]/10 text-[#524D45] hover:bg-[#FAF8EE]'
+                  className={`p-4 rounded-2xl cursor-pointer border transition-colors duration-200 text-left ${activeIdx === idx
+                    ? 'bg-[#FAF8EE] border-[#111111] text-[#111111] shadow-sm'
+                    : 'bg-[#FAF8EE]/60 border-[#111111]/10 text-[#524D45] hover:bg-[#FAF8EE]'
                     }`}
                 >
                   <div className="flex items-center justify-between text-xs">

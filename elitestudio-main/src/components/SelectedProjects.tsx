@@ -118,7 +118,7 @@ export const SelectedProjects: React.FC<SelectedProjectsProps> = ({
                         setActiveRoomIndex(0);
                       }}
                       data-cursor="CASE STUDY"
-                      className={`p-5 cursor-pointer border transition-all duration-300 ${isSelected
+                      className={`p-5 cursor-pointer border transition-colors duration-200 ${isSelected
                         ? 'bg-[#FAF8EE] border-l-4 border-l-[#E09290] border-t-[#111111]/10 border-r-[#111111]/10 border-b-[#111111]/10 shadow-sm pl-6'
                         : 'bg-[#FAF8EE]/60 border-[#111111]/10 hover:border-[#111111]/30 pl-5 opacity-70 hover:opacity-100'
                         }`}
@@ -204,11 +204,11 @@ export const SelectedProjects: React.FC<SelectedProjectsProps> = ({
                   alt={currentRoom?.name || currentProject.title}
                   loading="lazy"
                   decoding="async"
-                  initial={{ opacity: 0, scale: 1.04 }}
-                  animate={{ opacity: 1, scale: 1 }}
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
                   exit={{ opacity: 0 }}
-                  transition={{ duration: 0.4, ease: 'easeOut' }}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                  transition={{ duration: 0.18, ease: 'easeOut' }}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out will-change-transform"
                 />
               </AnimatePresence>
 

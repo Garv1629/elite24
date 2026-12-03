@@ -47,7 +47,7 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-[#111111]/90 backdrop-blur-xl animate-in fade-in duration-300">
+    <div className="fixed inset-0 z-50 overflow-y-auto bg-[#111111]/92 backdrop-blur-sm animate-in fade-in duration-150">
       {/* Sticky Top Bar */}
       <div className="sticky top-0 z-20 bg-[#F2EED8] border-b border-[#111111]/15 px-6 lg:px-12 py-4 flex items-center justify-between shadow-sm">
         <div className="flex items-center gap-3">
@@ -218,7 +218,7 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
                   loading="lazy"
                   decoding="async"
                   alt={currentRoom.name}
-                  className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
+                  className="w-full h-full object-cover transition-transform duration-500 ease-out hover:scale-105 will-change-transform"
                 />
               </div>
 

@@ -27,13 +27,8 @@ export const StudioIntro: React.FC<StudioIntroProps> = ({ onOpenConsultation }) 
     offset: ['start end', 'end start'],
   });
 
-  // Expanding aperture / frame transformation (desktop only to prevent mobile clip-path rasterization)
-  const imageScale = useTransform(scrollYProgress, [0, 0.5, 1], [0.92, 1.05, 1.0]);
-  const imageClip = useTransform(
-    scrollYProgress,
-    [0, 0.4],
-    ['inset(6% 4% 6% 4% round 0px)', 'inset(0% 0% 0% 0% round 0px)']
-  );
+  // GPU-only subtle scale transformation (no clip-path re-rasterization)
+  const imageScale = useTransform(scrollYProgress, [0, 0.5, 1], [0.97, 1.02, 1.0]);
 
   return (
     <section
@@ -117,14 +112,13 @@ export const StudioIntro: React.FC<StudioIntroProps> = ({ onOpenConsultation }) 
           </div>
         </div>
 
-        {/* Cinematic Expanding Aperture Visual */}
+        {/* Cinematic GPU-Composited Visual */}
         <div className="relative aspect-[16/9] lg:aspect-[21/9] w-full overflow-hidden bg-[#111111] border border-[#111111]/10 shadow-lg">
           <motion.div
             style={{
               scale: isMobile ? 1 : imageScale,
-              clipPath: isMobile ? undefined : imageClip,
             }}
-            className="w-full h-full relative"
+            className="w-full h-full relative will-change-transform"
           >
             <img
               src={getOptimizedImageUrl("https://images.unsplash.com/photo-1618221195710-dd6b41faaea6", 1200)}
